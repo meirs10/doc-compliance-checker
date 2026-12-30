@@ -25,3 +25,5 @@
 | Text deleted with tracked changes gives a warning and is not judged | It can still be read by anyone who opens the file, but it is not part of the current text. | Judging it; ignoring it. |
 | The first table row is taken as the header | A bare "50" is useless without "Range (km)", while a wrong guess only repeats some text. The exception is a two-column table that starts with a value, such as "Range, 50 km". | Trusting Word's header setting, which is rarely set. |
 | Polling once a second for progress | Simple to build and explain. | Server-sent events. |
+| Evaluation uses real public documents with planted problems | Real documents bring the messy layouts and near-misses that invented ones lack, and planting the problems means the right answers are known. Violations already in the originals are labelled too. | Fully invented documents; or real documents labelled by hand with nothing planted, which gives few violations per rule. |
+| Evaluation labels also mark look-alikes and debatable places | Look-alikes measure false alarms. Debatable places are left out of the score, so it does not depend on one person's opinion. | Labelling violations only. |

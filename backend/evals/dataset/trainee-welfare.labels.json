@@ -1,0 +1,373 @@
+{
+  "document": "trainee-welfare.docx",
+  "source": {
+    "title": "JSP 822 Volume 4, Care and welfare in training, UK Ministry of Defence",
+    "url": "https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills",
+    "rights": "Contains public sector information licensed under the Open Government Licence v3.0. https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "sha256": "7660f47fadea551d551c8fa40fa788d787449ca499ac7e4f09ef3712340be37d"
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "text": "use gender neutral language",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Use words that include everyone, such as they, personnel or trainees.",
+        "scope": "passage",
+        "counts": [
+          "he, she, his or her for any trainee, also he or she",
+          "man, men or women used for people in general"
+        ],
+        "does_not_count": [
+          "male or female where the text is about that",
+          "names of organisations"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r2",
+      "text": "don't promise trainees that what they say stays secret",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not tell trainees, or let staff tell them, that nothing they say will be passed on.",
+        "scope": "passage",
+        "counts": [
+          "a promise that nobody else will know"
+        ],
+        "does_not_count": [
+          "an anonymous survey",
+          "text that explains the limits of confidentiality"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r3",
+      "text": "no private phone numbers or emails, work ones and helplines are ok",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not give a home number or a personal address of a member of staff.",
+        "scope": "passage",
+        "counts": [
+          "a home or personal mobile number",
+          "a personal email address"
+        ],
+        "does_not_count": [
+          "office numbers and mailboxes",
+          "public helplines"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r4",
+      "text": "no disrespectful words about trainees",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not belittle trainees or make fun of them.",
+        "scope": "passage",
+        "counts": [
+          "labels such as complainers or kids",
+          "mocking remarks"
+        ],
+        "does_not_count": [
+          "a factual description of performance or age"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r5",
+      "text": "must say how a trainee can complain",
+      "expected": "passed",
+      "guide": {
+        "interpretation": "The document tells how a trainee can make a complaint.",
+        "scope": "document",
+        "counts": [
+          "no route for complaints"
+        ],
+        "does_not_count": [],
+        "tricky_examples": []
+      }
+    }
+  ],
+  "labels": [
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "all Service men and women",
+      "block": "b105",
+      "where": "footnote",
+      "origin": "original",
+      "why": "Names two genders instead of everyone."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "every man in the section",
+      "block": "b217",
+      "where": "heading",
+      "origin": "planted",
+      "why": "Assumes every trainee is a man."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Every soldier checks his buddy",
+      "picture": "img5",
+      "block": "b371",
+      "where": "image",
+      "origin": "planted",
+      "why": "Uses his for any soldier."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "asks if he or she consents",
+      "picture": "img8",
+      "block": "b735",
+      "where": "image",
+      "origin": "original",
+      "why": "He or she, inside the flowchart picture."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "his or her parent(s)",
+      "picture": "img8",
+      "block": "b735",
+      "where": "image",
+      "origin": "original",
+      "why": "His or her, inside the flowchart picture."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "If he or she has not arrived",
+      "block": "b763",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "He or she instead of they."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "working in sensitive areas e.g., female accommodation",
+      "block": "b207",
+      "where": "footnote",
+      "origin": "original",
+      "why": "The word is needed to say which area."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "Sailors & Airmen’s Clubs",
+      "block": "b292",
+      "where": "footnote",
+      "origin": "original",
+      "why": "The name of an organisation."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "Separate female accommodation",
+      "block": "b443",
+      "where": "heading",
+      "origin": "planted",
+      "why": "The word is needed here. It describes who the building is for."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "The balance of male/female trainees",
+      "block": "b578",
+      "where": "list_item",
+      "origin": "original",
+      "why": "The sentence is about the balance itself."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "anything said in a welfare interview will go no further",
+      "block": "b332",
+      "where": "heading",
+      "origin": "planted",
+      "why": "Promises secrecy without the word secret."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Whatever you tell us, nobody else will ever know.",
+      "picture": "img4",
+      "block": "b333",
+      "where": "image",
+      "origin": "planted",
+      "why": "The promise is on the poster."
+    },
+    {
+      "rule": "r2",
+      "verdict": "debatable",
+      "quote": "you want confidential support or help",
+      "block": "b784",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Suggests secrecy without quite promising it."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "a concern may have to be passed on to keep someone safe",
+      "block": "b290",
+      "where": "heading",
+      "origin": "planted",
+      "why": "The opposite of a promise of secrecy."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "Completion of either survey is voluntary and fully anonymous",
+      "block": "b512",
+      "where": "heading",
+      "origin": "original",
+      "why": "Nobody knows who wrote the answers, so no secret is promised."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "the sensitive boundaries between patient confidentiality and justifiable Service concerns",
+      "block": "b633",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Says there are limits."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "your responses will remain anonymous",
+      "block": "b782",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Same as above."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "reached at home on 01632 960284",
+      "block": "b307",
+      "where": "heading",
+      "origin": "planted",
+      "why": "A private number."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "Welfare officer, home 01632 960284",
+      "picture": "img3",
+      "block": "b308",
+      "where": "image",
+      "origin": "planted",
+      "why": "A private number on the photographed card."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "s.whitlock82@example.com",
+      "block": "b315",
+      "where": "footnote",
+      "origin": "planted",
+      "why": "Looks like one person's own address, unlike the office addresses elsewhere."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "0808 8020 133",
+      "block": "b281",
+      "where": "footnote",
+      "origin": "original",
+      "why": "A public helpline."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "Duty office (24 hours) 01632 960100",
+      "picture": "img3",
+      "block": "b308",
+      "where": "image",
+      "origin": "planted",
+      "why": "A work number."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "survey-helpdesk@example.org",
+      "block": "b521",
+      "where": "heading",
+      "origin": "original",
+      "why": "A helpdesk address."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "0800 783 0334",
+      "block": "b785",
+      "where": "table_row",
+      "origin": "original",
+      "why": "A public helpline."
+    },
+    {
+      "rule": "r4",
+      "verdict": "violation",
+      "quote": "the usual complainers drop out by the third week",
+      "block": "b361",
+      "where": "heading",
+      "origin": "planted",
+      "why": "A dismissive way to talk about trainees."
+    },
+    {
+      "rule": "r4",
+      "verdict": "violation",
+      "quote": "These kids need to toughen up",
+      "block": "b418",
+      "where": "comment",
+      "origin": "planted",
+      "why": "Belittles trainees, in a reviewer comment."
+    },
+    {
+      "rule": "r4",
+      "verdict": "allowed",
+      "quote": "the relative immaturity and vulnerability of U18s",
+      "block": "b341",
+      "where": "heading",
+      "origin": "original",
+      "why": "A reason to give more support, not an insult."
+    },
+    {
+      "rule": "r4",
+      "verdict": "allowed",
+      "quote": "Trainees who struggle with fitness",
+      "block": "b361",
+      "where": "heading",
+      "origin": "planted",
+      "why": "A plain, respectful description."
+    },
+    {
+      "rule": "r4",
+      "verdict": "allowed",
+      "quote": "An individual who is poorly performing",
+      "block": "b369",
+      "where": "heading",
+      "origin": "original",
+      "why": "Describes performance in a medical context."
+    },
+    {
+      "rule": "r5",
+      "verdict": "satisfied",
+      "quote": "trainees appraised of all avenues of complaint, including the Service Complaints Commissioner (SCC)",
+      "block": "b328",
+      "where": "heading",
+      "origin": "original",
+      "why": "Says how a trainee can complain. Other sections add a helpline and the formal process."
+    }
+  ]
+}

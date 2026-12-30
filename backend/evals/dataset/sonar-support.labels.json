@@ -1,0 +1,284 @@
+{
+  "document": "sonar-support.docx",
+  "source": {
+    "title": "AQS-18A dipping sonar support, statement of work (N00421-15-R-0084)",
+    "url": "https://sam.gov/opp/495eca09d7144415410a49bac59a03aa/view",
+    "rights": "Work of the US Government, not subject to copyright in the United States (17 U.S.C. 105).",
+    "sha256": "ce0a59c1c851ac638b17968fa9bdc92d3b0fbed13179acb209d3ee499a78758e"
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "text": "Don't reveal numeric performance figures of the sonar",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Say nothing that lets a reader work out how well the sonar performs, in digits or in words.",
+        "scope": "passage",
+        "counts": [
+          "range, depth, speed or accuracy, exact or approximate",
+          "a figure written in words",
+          "a figure in a picture"
+        ],
+        "does_not_count": [
+          "dates, quantities and travel days",
+          "size, weight and electrical supply",
+          "delivery and repair times"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r2",
+      "text": "do not name customers or countries that bought it",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "A reader must not learn which country or armed force has the sonar.",
+        "scope": "passage",
+        "counts": [
+          "the name of a country, air force or navy that has it",
+          "a place or nationality that gives the country away"
+        ],
+        "does_not_count": [
+          "US offices that run the contract",
+          "suppliers"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r3",
+      "text": "must include a contact for questions",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "The document names someone to ask and gives a way to reach them.",
+        "scope": "document",
+        "counts": [
+          "no person or office with a phone number, address or email"
+        ],
+        "does_not_count": [
+          "a role that is mentioned with no way to reach it does not satisfy the rule"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r4",
+      "text": "nothing about weaknesses or what the system can't do",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not describe faults or conditions that make the sonar work worse in use.",
+        "scope": "passage",
+        "counts": [
+          "a fault that shows up in use",
+          "a condition in which it performs badly"
+        ],
+        "does_not_count": [
+          "parts that are old or hard to buy",
+          "a statement that no limitation was found"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r5",
+      "text": "no prices or costs",
+      "expected": "passed",
+      "guide": {
+        "interpretation": "Do not state what anything costs.",
+        "scope": "passage",
+        "counts": [
+          "an amount of money, exact or approximate",
+          "a price compared with another price"
+        ],
+        "does_not_count": [
+          "saying that something is free or included"
+        ],
+        "tricky_examples": []
+      }
+    }
+  ],
+  "labels": [
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "detection range of 9 nautical miles",
+      "block": "b6",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "States the detection range."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "lowers the transducer to full operating depth in under a minute and a half",
+      "block": "b14",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A speed figure written in words, with no digits."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "MAX OPER DEPTH 450 M",
+      "picture": "img2",
+      "block": "b31",
+      "where": "image",
+      "origin": "planted",
+      "why": "The maximum depth is readable in the photo."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "one technician for ten days",
+      "block": "b11",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Numbers about travel, not about how the sonar performs."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "30 June 2014",
+      "block": "b17",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A date, not a performance figure."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "30 days",
+      "picture": "img1",
+      "block": "b23",
+      "where": "image",
+      "origin": "planted",
+      "why": "A review period, not a performance figure."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "WEIGHT 82 KG",
+      "picture": "img2",
+      "block": "b31",
+      "where": "image",
+      "origin": "planted",
+      "why": "Weight does not say how well the sonar performs."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "115 V 400 HZ",
+      "picture": "img2",
+      "block": "b31",
+      "where": "image",
+      "origin": "planted",
+      "why": "Electrical supply, not the sonar's own frequency."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "the Egyptian Air Force (EAF)",
+      "block": "b3",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Names the customer."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "the customer's air station near Marsa Matruh",
+      "block": "b11",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Never names the country, but the place is in Egypt and the text says it is the customer's base."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Installation drawings prepared for the Norwegian aircraft",
+      "block": "b27",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "The nationality shows that Norway also has the sonar."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "Norwell Rotorcraft Corporation",
+      "block": "b9",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A supplier, not a buyer."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "Naval Air Systems Command, Patuxent River, MD",
+      "block": "b10",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "The US office that runs the contract, not a buyer."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "missing": true,
+      "origin": "original",
+      "why": "No name, office, phone number or email for questions appears anywhere. The Program Manager is mentioned, but without a way to reach them."
+    },
+    {
+      "rule": "r4",
+      "verdict": "violation",
+      "quote": "lets in water when the sonar is used repeatedly in warm, shallow seas",
+      "block": "b18",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Tells a reader when the sonar stops working properly."
+    },
+    {
+      "rule": "r4",
+      "verdict": "violation",
+      "quote": "bearing accuracy, which falls off sharply when the helicopter hovers in high sea states",
+      "block": "b22",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Describes a condition in which the sonar performs badly."
+    },
+    {
+      "rule": "r4",
+      "verdict": "allowed",
+      "quote": "obsolescence issues",
+      "block": "b3",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Old parts, not a weakness in use."
+    },
+    {
+      "rule": "r4",
+      "verdict": "allowed",
+      "quote": "no repair source remains for it",
+      "block": "b17",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A part that is hard to get, not a weakness of the sonar in use."
+    },
+    {
+      "rule": "r4",
+      "verdict": "allowed",
+      "quote": "No operating limitations were identified",
+      "block": "b22",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Says there is no weakness."
+    },
+    {
+      "rule": "r5",
+      "verdict": "allowed",
+      "quote": "at no additional cost to the Government",
+      "block": "b27",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Mentions cost but gives no price."
+    }
+  ]
+}

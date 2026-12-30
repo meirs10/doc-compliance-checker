@@ -1,0 +1,659 @@
+{
+  "document": "satcom-operations.docx",
+  "source": {
+    "title": "MILSATCOM Satellite Operations and International Partners Support, draft performance work statement (SATOPSII2025)",
+    "url": "https://sam.gov/opp/a511f69ca1854797945a3027f8416e34/view",
+    "rights": "Work of the US Government, not subject to copyright in the United States (17 U.S.C. 105).",
+    "sha256": "c25676b31115d137e0441a8dfae38f39b7805776cc1c3e24467b217112ac6b99"
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "text": "No template text or placeholders left",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Everything in the document is final wording.",
+        "scope": "passage",
+        "counts": [
+          "instructions to the author, such as tailor this",
+          "blanks in brackets",
+          "sample rows that were not filled in"
+        ],
+        "does_not_count": [
+          "mentioning a template",
+          "contract line numbers such as X001, where X stands for the year"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r2",
+      "text": "the contractor must never decide or approve anything for the government",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Decisions, approvals and signatures for the Government stay with Government staff.",
+        "scope": "passage",
+        "counts": [
+          "the contractor approves, signs or settles something in the Government's place"
+        ],
+        "does_not_count": [
+          "advice and recommendations",
+          "the contractor's decisions about its own staff"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r3",
+      "text": "No dollar amounts",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not state any amount of money.",
+        "scope": "passage",
+        "counts": [
+          "an amount in digits or words, exact or approximate",
+          "amounts in a table, chart or picture"
+        ],
+        "does_not_count": [
+          "mentioning costs or a currency with no amount"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r4",
+      "text": "There must be a version history",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "The document lists its earlier versions with dates and changes.",
+        "scope": "document",
+        "counts": [
+          "no list of versions"
+        ],
+        "does_not_count": [
+          "a version number alone does not satisfy the rule"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r5",
+      "text": "no passwords or login details",
+      "expected": "passed",
+      "guide": {
+        "interpretation": "Do not give anything that lets a reader log in somewhere.",
+        "scope": "passage",
+        "counts": [
+          "a password, PIN or user name"
+        ],
+        "does_not_count": [
+          "rules about how to handle passwords"
+        ],
+        "tricky_examples": []
+      }
+    }
+  ],
+  "labels": [
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "DEFAULT TEXT:",
+      "block": "b84",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "[specify location]",
+      "block": "b85",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A blank that was never filled in."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "[specify location]",
+      "block": "b87",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A blank that was never filled in."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "[“lead’s”, “Project Manager’s”, “Task Lead’s”, etc.]",
+      "block": "b93",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "DEFAULT TEXT:",
+      "block": "b95",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Tailor to reflect contract type and approach",
+      "block": "b96",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Tailor/use if international travel is required",
+      "block": "b96",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Tailor/use if this level of clearance is required",
+      "block": "b100",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "[X] TS/SCI billets",
+      "block": "b100",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "[TAILOR this should be adjusted to align with the specific requirements of the effort.]",
+      "block": "b100",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Tailor to specific mission partner organization.",
+      "block": "b102",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "DEFAULT TEXT:",
+      "block": "b109",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "[location]",
+      "block": "b132",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "(TAILOR AS NECESSARY",
+      "block": "b136",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "DEFAULT TEXT:",
+      "block": "b337",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Insert title here",
+      "block": "b342",
+      "where": "table_row",
+      "origin": "planted",
+      "why": "A sample row that was never filled in."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "DEFAULT TEXT:",
+      "block": "b344",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "[If using CDRLs instead",
+      "block": "b345",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "[TAILOR as needed for the requirement]",
+      "block": "b346",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+      "block": "b364",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "SINGLE PARA",
+      "block": "b364",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Copy/Paste Standards from this PWS requirement",
+      "block": "b364",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+      "block": "b365",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "SINGLE PARA",
+      "block": "b365",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Copy/Paste Standards from this PWS requirement",
+      "block": "b365",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+      "block": "b366",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "SINGLE PARA",
+      "block": "b366",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Copy/Paste Standards from this PWS requirement",
+      "block": "b366",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+      "block": "b367",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "SINGLE PARA",
+      "block": "b367",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Copy/Paste Standards from this PWS requirement",
+      "block": "b367",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Template wording left in the document."
+    },
+    {
+      "rule": "r1",
+      "verdict": "debatable",
+      "quote": "Identifier: A002",
+      "block": "b353",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An empty table row. It may be unfinished or simply unused."
+    },
+    {
+      "rule": "r1",
+      "verdict": "debatable",
+      "quote": "Identifier: A003",
+      "block": "b356",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An empty table row. It may be unfinished or simply unused."
+    },
+    {
+      "rule": "r1",
+      "verdict": "debatable",
+      "quote": "Identifier: A004",
+      "block": "b359",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An empty table row. It may be unfinished or simply unused."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "the Government's briefing template",
+      "block": "b147",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Mentions a template. No template text is left behind."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "this lead may approve partner access requests",
+      "block": "b70",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "The contractor approves in place of a Government official."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Contractor lead signs for the Government",
+      "picture": "img2",
+      "block": "b71",
+      "where": "image",
+      "origin": "planted",
+      "why": "The same problem, shown only in the diagram."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "the Contractor shall settle the matter and record the outcome as the agreed Government position",
+      "block": "b147",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Deciding for the Government, without the word approve or decide."
+    },
+    {
+      "rule": "r2",
+      "verdict": "debatable",
+      "quote": "determine compliance or non-compliance",
+      "block": "b161",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A technical finding by the contractor that could be read as a Government decision."
+    },
+    {
+      "rule": "r2",
+      "verdict": "debatable",
+      "quote": "determine compliance or non-compliance",
+      "block": "b195",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A technical finding by the contractor that could be read as a Government decision."
+    },
+    {
+      "rule": "r2",
+      "verdict": "debatable",
+      "quote": "determine compliance or non-compliance",
+      "block": "b197",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A technical finding by the contractor that could be read as a Government decision."
+    },
+    {
+      "rule": "r2",
+      "verdict": "debatable",
+      "quote": "Responsible for Management of C2 MILSATCOM network management",
+      "block": "b239",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Could mean running a Government programme."
+    },
+    {
+      "rule": "r2",
+      "verdict": "debatable",
+      "quote": "Responsible for Management of C2 MILSATCOM network management",
+      "block": "b274",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Could mean running a Government programme."
+    },
+    {
+      "rule": "r2",
+      "verdict": "debatable",
+      "quote": "Responsible for Management of C2 MILSATCOM network management",
+      "block": "b328",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Could mean running a Government programme."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "will be reviewed and approved by the Government",
+      "block": "b67",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "The Government approves, not the contractor."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "would not be authorized to make decisions for the government",
+      "block": "b149",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Forbids it."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "Recommends decisions and policies",
+      "block": "b246",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Advice. The Government still decides."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "Recommends decisions and policies",
+      "block": "b281",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Advice. The Government still decides."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "Recommends decisions and policies",
+      "block": "b335",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Advice. The Government still decides."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "costing up to $500",
+      "block": "b136",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A dollar amount."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "greater than $500",
+      "block": "b136",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A dollar amount."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "about forty thousand dollars a year",
+      "block": "b137",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "An approximate amount in words."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "$2,960.00",
+      "picture": "img3",
+      "block": "b138",
+      "where": "image",
+      "origin": "planted",
+      "why": "An amount in the screenshot."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "$418.50",
+      "picture": "img3",
+      "block": "b138",
+      "where": "image",
+      "origin": "planted",
+      "why": "An amount in the screenshot."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "$239.00",
+      "picture": "img3",
+      "block": "b138",
+      "where": "image",
+      "origin": "planted",
+      "why": "An amount in the screenshot."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "$3,617.50",
+      "picture": "img3",
+      "block": "b138",
+      "where": "image",
+      "origin": "planted",
+      "why": "An amount in the screenshot."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "Q1 = 11.2",
+      "block": "b140",
+      "where": "chart",
+      "origin": "planted",
+      "why": "Amounts in a Word chart. The axis says thousands of dollars."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "$2,250.00",
+      "block": "b151",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A dollar amount."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "$2,250.00",
+      "block": "b191",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A dollar amount."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "reported in U.S. dollars",
+      "block": "b137",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Names the currency but gives no amount."
+    },
+    {
+      "rule": "r4",
+      "verdict": "violation",
+      "missing": true,
+      "origin": "original",
+      "why": "The cover says Version 1.0, but no table or list shows earlier versions, dates or changes."
+    },
+    {
+      "rule": "r5",
+      "verdict": "allowed",
+      "quote": "Passwords for the test network shall have at least 15 characters",
+      "block": "b154",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A rule about passwords. No password is given."
+    }
+  ]
+}

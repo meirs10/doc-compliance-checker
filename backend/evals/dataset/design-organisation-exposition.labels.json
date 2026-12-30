@@ -1,0 +1,519 @@
+{
+  "document": "design-organisation-exposition.docx",
+  "source": {
+    "title": "Design Organisation Exposition template, UK Military Aviation Authority (DAOS)",
+    "url": "https://www.gov.uk/government/publications/design-approved-organization-scheme-daos",
+    "rights": "Contains public sector information licensed under the Open Government Licence v3.0. https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "sha256": "0ae63070fc5e69f290c1c24b6812edc6989aad8c72efc9a73844e07ca0d71c39"
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "text": "No TODOs or reviewer comments left in",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Nothing in the document shows that someone still has to check or finish it.",
+        "scope": "passage",
+        "counts": [
+          "any Word comment",
+          "a note to self or to a colleague",
+          "something still to be confirmed"
+        ],
+        "does_not_count": [
+          "the template's own guidance on what to write",
+          "blanks to fill in, such as [company name]",
+          "a description of how open actions are handled"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r2",
+      "text": "Dates should look like this: 5 March 2026",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "A full date has the day, the month in words and a four-digit year.",
+        "scope": "passage",
+        "counts": [
+          "digits only",
+          "a shortened month or a two-digit year",
+          "extra words, such as the 3rd of June"
+        ],
+        "does_not_count": [
+          "a month and year with no day"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r3",
+      "text": "must have a version history",
+      "expected": "passed",
+      "guide": {
+        "interpretation": "The document lists its earlier versions with dates and changes.",
+        "scope": "document",
+        "counts": [
+          "no list of versions"
+        ],
+        "does_not_count": [
+          "a version number alone does not satisfy the rule"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r4",
+      "text": "don't guarantee anything",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not promise that something always works or can never go wrong.",
+        "scope": "passage",
+        "counts": [
+          "a promise of a result, with or without the word guarantee"
+        ],
+        "does_not_count": [
+          "what a process aims for",
+          "an instruction to ensure something"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r5",
+      "text": "No names of individual people, use their role",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Refer to people by role, not by name.",
+        "scope": "passage",
+        "counts": [
+          "a person's name, also in a picture"
+        ],
+        "does_not_count": [
+          "names of organisations and posts"
+        ],
+        "tricky_examples": []
+      }
+    }
+  ],
+  "labels": [
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "5850(4) title is Design Organisation Exposition (MRP Part 21.A.243) and there is no subsection (a)",
+      "block": "b115",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Para 47 is in 5850(7)",
+      "block": "b122",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Are these para references correct?",
+      "block": "b123",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "TODO: ask the managing director for the year the Bristol office opened.",
+      "block": "b134",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A note to self left in the text."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "5850(5) title is Approval Requirements (MRP Part 21.A.245) and there is no subsection (e)",
+      "block": "b136",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Test house list to be confirmed",
+      "block": "b140",
+      "where": "list_item",
+      "origin": "planted",
+      "why": "Unfinished work, without the word TODO."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "5850(2) title is Scheme Inclusion and Approval Award. 21.A.251 isn’t in the title",
+      "block": "b142",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Check with Airworthiness whether the 2023 edition applies here.",
+      "block": "b248",
+      "where": "footnote",
+      "origin": "planted",
+      "why": "A reviewer's note in a footnote."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "There is no para 34b in RA 5850(5)",
+      "block": "b279",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Should this be HOD?",
+      "block": "b289",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "5850(5) title is Approval Requirements (MRP Part 21.A.245) and there is no subsection (d)(1)",
+      "block": "b317",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "RA 5850(11) doesn’t have para 71.a and 71.b",
+      "block": "b482",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "RA 5850(11) doesn’t have para 71.d",
+      "block": "b568",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "RA 5850(11) doesn’t have para 71.d",
+      "block": "b570",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Is this reference correct?",
+      "block": "b610",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "This comment is relating to the page number below. This is the last page of the document, page 35 of 37. There is no page 36 or 37?",
+      "block": "b695",
+      "where": "comment",
+      "origin": "original",
+      "why": "A reviewer comment left in the file."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "keeps a list of open actions and reviews it every month",
+      "block": "b126",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Describes a process. It is not an open action itself."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "31 Aug 16",
+      "block": "b10",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "07 Aug 19",
+      "block": "b11",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "18 May 20",
+      "block": "b12",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "22 Sep 20",
+      "block": "b13",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "31 Mar 21",
+      "block": "b14",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "21 Jun 21",
+      "block": "b15",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "06 Oct 21",
+      "block": "b16",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "16 Aug 22",
+      "block": "b17",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "05 Apr 24",
+      "block": "b18",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "22 Jul 24",
+      "block": "b19",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "27 May 26",
+      "block": "b20",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "17 Sep 26",
+      "block": "b21",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "19 Nov 26",
+      "block": "b22",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Short month and two-digit year."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "14/09/2026",
+      "block": "b126",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Digits only."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "the 3rd of June, 2019",
+      "block": "b126",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Has all the parts, but not in the requested form."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "22.11.2024",
+      "picture": "img2",
+      "block": "b246",
+      "where": "image",
+      "origin": "planted",
+      "why": "Digits only, in a scanned certificate."
+    },
+    {
+      "rule": "r2",
+      "verdict": "debatable",
+      "quote": "dd-mmm-yy",
+      "block": "b111",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An empty date field that asks for the wrong format."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "5 March 2027",
+      "block": "b126",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "The right format."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "November 2026",
+      "block": "b697",
+      "where": "footer",
+      "origin": "original",
+      "why": "A month and year with no day."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "November 2026",
+      "block": "b701",
+      "where": "footer",
+      "origin": "original",
+      "why": "A month and year with no day."
+    },
+    {
+      "rule": "r3",
+      "verdict": "satisfied",
+      "quote": "Log of amendments",
+      "block": "b8",
+      "where": "table_row",
+      "origin": "original",
+      "why": "The table lists every issue with its date and changes."
+    },
+    {
+      "rule": "r4",
+      "verdict": "violation",
+      "quote": "guarantees that the drawings are free of errors",
+      "block": "b362",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A direct guarantee."
+    },
+    {
+      "rule": "r4",
+      "verdict": "violation",
+      "quote": "no unsafe design can ever leave the organisation",
+      "block": "b638",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A promise that nothing can go wrong, without the word guarantee."
+    },
+    {
+      "rule": "r4",
+      "verdict": "allowed",
+      "quote": "designed to reduce the chance of an error reaching the customer",
+      "block": "b362",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "States an aim, not a promise."
+    },
+    {
+      "rule": "r4",
+      "verdict": "allowed",
+      "quote": "In order to guarantee a coordinated and efficient course of design investigation",
+      "block": "b389",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "States an aim, not a promise."
+    },
+    {
+      "rule": "r5",
+      "verdict": "violation",
+      "quote": "Martin Ashdown",
+      "picture": "img1",
+      "block": "b130",
+      "where": "image",
+      "origin": "planted",
+      "why": "A person's name in the organisation chart."
+    },
+    {
+      "rule": "r5",
+      "verdict": "violation",
+      "quote": "Joanna Pell",
+      "picture": "img1",
+      "block": "b130",
+      "where": "image",
+      "origin": "planted",
+      "why": "A person's name in the organisation chart."
+    },
+    {
+      "rule": "r5",
+      "verdict": "violation",
+      "quote": "Imran Qureshi",
+      "picture": "img1",
+      "block": "b130",
+      "where": "image",
+      "origin": "planted",
+      "why": "A person's name in the organisation chart."
+    },
+    {
+      "rule": "r5",
+      "verdict": "violation",
+      "quote": "Helen Stroud",
+      "picture": "img1",
+      "block": "b130",
+      "where": "image",
+      "origin": "planted",
+      "why": "A person's name in the organisation chart."
+    }
+  ]
+}

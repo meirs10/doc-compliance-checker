@@ -14,7 +14,8 @@ The app runs end to end, but two components still return labelled sample data. D
 | DOCX handling, including images | `backend/app/documents` | Built and unit tested; not yet tried on a real document or with a real vision model | [2-documents](docs/sessions/2-documents.md) |
 | Judging logic | `backend/app/judging`, `frontend/src/features/report` | Placeholder | [3-judging](docs/sessions/3-judging.md) |
 | API, storage, LLM client, run handling, UI shell | `backend/app`, `frontend/src` | Working; LLM client not yet tried with a real key | |
-| Evaluation, Agent Skill | not created | Planned, after the three components | |
+| Evaluation | `backend/evals/dataset` | Dataset ready: 7 documents, 35 rules, 163 labelled violations. Not yet run with a real model | [dataset](backend/evals/dataset/README.md) |
+| Agent Skill | not created | Planned, after the three components | |
 
 ## Architecture
 

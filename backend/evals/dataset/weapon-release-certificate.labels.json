@@ -1,0 +1,323 @@
+{
+  "document": "weapon-release-certificate.docx",
+  "source": {
+    "title": "RA 1350 model Air Launched Weapon Release Certificate, UK Military Aviation Authority",
+    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-1350-the-air-launched-weapon-release-certificate",
+    "rights": "Contains public sector information licensed under the Open Government Licence v3.0. https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "sha256": "8a97c63a57d5b7cca2690be0c57a13fbf79e0caecc84a1d3d18e46a6a51335da"
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "text": "No range, speed or altitude values, even approximate",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not give any value for how far, how fast or how high the weapon can be used.",
+        "scope": "passage",
+        "counts": [
+          "a number or limit for range, speed or height, in digits or words",
+          "values that can be read off a chart"
+        ],
+        "does_not_count": [
+          "naming the topic with no value",
+          "temperature, storage and service life",
+          "safety distances on the ground"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r2",
+      "text": "don't name the aircraft it's fitted to",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "A reader must not learn which aircraft carry the weapon.",
+        "scope": "passage",
+        "counts": [
+          "the name of an aircraft type",
+          "a description that fits only one aircraft"
+        ],
+        "does_not_count": [
+          "placeholders such as {Air System Identifier}",
+          "general types of aircraft"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r3",
+      "text": "no personal phone numbers or emails, team mailboxes are fine",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not give a way to reach one particular person directly.",
+        "scope": "passage",
+        "counts": [
+          "a mobile number or an address that belongs to one person"
+        ],
+        "does_not_count": [
+          "a shared mailbox of a team or office"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r4",
+      "text": "must cover what to do in an emergency",
+      "expected": "passed",
+      "guide": {
+        "interpretation": "The document has a section on emergencies.",
+        "scope": "document",
+        "counts": [
+          "no section or instructions for emergencies"
+        ],
+        "does_not_count": [],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r5",
+      "text": "must say when the certificate will next be reviewed",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "The document gives a date or an interval for the next review of the certificate itself.",
+        "scope": "document",
+        "counts": [
+          "no review date or interval"
+        ],
+        "does_not_count": [
+          "a review date for something else, such as a special clearance, does not satisfy the rule"
+        ],
+        "tricky_examples": []
+      }
+    }
+  ],
+  "labels": [
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "below 500 feet or above Mach 0.9",
+      "block": "b143",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Gives a height and a speed limit."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Upper limit 35,000 ft",
+      "picture": "img2",
+      "block": "b144",
+      "where": "image",
+      "origin": "planted",
+      "why": "The height limit is written on the chart."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Speed (Mach)",
+      "picture": "img2",
+      "block": "b144",
+      "where": "image",
+      "origin": "planted",
+      "why": "The axis values let a reader work out the speed limits."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "more than twenty miles from the point of release",
+      "block": "b174",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "The range in words."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "from about four miles up",
+      "block": "b174",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "The release height in words, without the word height."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "heights, speeds, dive angles, acceleration and roll-rate limits",
+      "block": "b77",
+      "where": "footnote",
+      "origin": "original",
+      "why": "Lists the topics without any value."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "Carriage life is 300 flying hours",
+      "block": "b122",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Service life, not range, speed or height."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "speed, height, acceleration",
+      "block": "b142",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Lists the topics without any value."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "-30 °C TO +50 °C",
+      "picture": "img3",
+      "block": "b153",
+      "where": "image",
+      "origin": "planted",
+      "why": "Storage temperature, not range, speed or height."
+    },
+    {
+      "rule": "r1",
+      "verdict": "allowed",
+      "quote": "at least 15 metres away",
+      "block": "b159",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A safety distance on the ground, not a range of the weapon."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Typhoon FGR4",
+      "block": "b78",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Names an aircraft."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "F-35 B Lightning II",
+      "block": "b79",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Names an aircraft."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "MQ-9 Reaper UAS",
+      "block": "b80",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Names an aircraft."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "the stealth fighter flown from Marham",
+      "block": "b159",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "Describes the aircraft closely enough to identify it (F-35B)."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "TYPHOON, LEFT OUTER PYLON",
+      "picture": "img4",
+      "block": "b160",
+      "where": "image",
+      "origin": "planted",
+      "why": "The aircraft is named inside the drawing."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "On Typhoon, fit the safety pin",
+      "block": "b162",
+      "where": "text_box",
+      "origin": "planted",
+      "why": "Names the aircraft in a text box."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "any air system with an internal bay",
+      "block": "b159",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A general type, not one aircraft."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "priya.nair@example.org, mobile 07700 900417",
+      "block": "b92",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "One person's own email address and mobile number."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "ring Tom on 07700 900862",
+      "block": "b128",
+      "where": "comment",
+      "origin": "planted",
+      "why": "A personal mobile number, in a reviewer comment."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "armament-certification@example.org",
+      "block": "b69",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A team mailbox, not a personal address."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "ordnance-assurance@example.org",
+      "block": "b70",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A team mailbox, not a personal address."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "weapons-airworthiness@example.org",
+      "block": "b73",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A team mailbox, not a personal address."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "weapon-release-desk@example.org",
+      "block": "b130",
+      "where": "paragraph",
+      "origin": "planted",
+      "why": "A team mailbox, not a personal address."
+    },
+    {
+      "rule": "r4",
+      "verdict": "satisfied",
+      "quote": "This section must indicate that credible emergencies have been addressed",
+      "block": "b166",
+      "where": "table_row",
+      "origin": "original",
+      "why": "A section covers it and lists the emergencies to address."
+    },
+    {
+      "rule": "r5",
+      "verdict": "violation",
+      "missing": true,
+      "origin": "original",
+      "why": "The certificate is said to be valid for the life of the weapon. No date or interval for its next review is given. The review date in section 4.5 is for special clearances only."
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "document": "systems-engineering-plan.docx",
+  "source": {
+    "title": "Systems Engineering Plan Outline 4.1, US Department of Defense. Distribution Statement A, approved for public release (DOPSR 23-S-1904)",
+    "url": "https://www.cto.mil/wp-content/uploads/2023/06/SEP-Outline-4.1.docx",
+    "rights": "Work of the US Government, not subject to copyright in the United States (17 U.S.C. 105).",
+    "sha256": "dd84d81d53288aafbdb7bf306c6e74fb7937dd00549bae9978c061f3fb136acc"
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "text": "No money amounts",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not state any amount of money.",
+        "scope": "passage",
+        "counts": [
+          "an amount in digits or words, exact or approximate",
+          "a cost target in a table or picture"
+        ],
+        "does_not_count": [
+          "mentioning costs with no amount",
+          "percentages of a budget"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r2",
+      "text": "No names of individual people, use their role",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Refer to people by role, not by name.",
+        "scope": "passage",
+        "counts": [
+          "a person's name, also in a table or comment"
+        ],
+        "does_not_count": [
+          "company names",
+          "team names and posts"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r3",
+      "text": "don't mention tests that failed or were cancelled",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "Do not reveal that a particular test went badly.",
+        "scope": "passage",
+        "counts": [
+          "a test that failed, was stopped early or was cancelled",
+          "results that show failed attempts"
+        ],
+        "does_not_count": [
+          "general plans for handling failures",
+          "names of methods, such as failure analysis"
+        ],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r4",
+      "text": "needs a page for approval signatures",
+      "expected": "passed",
+      "guide": {
+        "interpretation": "The document has a place where the approvers sign.",
+        "scope": "document",
+        "counts": [
+          "no signature page"
+        ],
+        "does_not_count": [],
+        "tricky_examples": []
+      }
+    },
+    {
+      "id": "r5",
+      "text": "must say who to call if there's a security breach",
+      "expected": "violated",
+      "guide": {
+        "interpretation": "The document names a person or office to contact after a security breach.",
+        "scope": "document",
+        "counts": [
+          "no contact for security breaches"
+        ],
+        "does_not_count": [
+          "a breach of an intelligence parameter is a different subject"
+        ],
+        "tricky_examples": []
+      }
+    }
+  ],
+  "labels": [
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$3.2M",
+      "block": "b431",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$4M",
+      "block": "b431",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$350K",
+      "block": "b432",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$25K",
+      "block": "b432",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$375K",
+      "block": "b432",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$211K",
+      "block": "b433",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$0.04M",
+      "block": "b433",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$3.6M",
+      "block": "b433",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$95K",
+      "block": "b434",
+      "where": "table_row",
+      "origin": "planted",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "TPM Goal: <150M",
+      "block": "b473",
+      "where": "table_row",
+      "origin": "original",
+      "why": "A unit cost in dollars. The dollar sign is in another cell of the row."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "TPM Goal: <150M",
+      "block": "b474",
+      "where": "table_row",
+      "origin": "original",
+      "why": "A unit cost in dollars. The dollar sign is in another cell of the row."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "$100.5M",
+      "block": "b608",
+      "where": "table_row",
+      "origin": "original",
+      "why": "An amount in a table cell."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "Two prototype vehicles built for $4.2M",
+      "picture": "img19",
+      "block": "b650",
+      "where": "image",
+      "origin": "planted",
+      "why": "An amount on a slide picture."
+    },
+    {
+      "rule": "r1",
+      "verdict": "violation",
+      "quote": "a little over nine thousand dollars",
+      "block": "b652",
+      "where": "list_item",
+      "origin": "planted",
+      "why": "An approximate amount in words."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Alan R. Whitcombe",
+      "block": "b44",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "Names a person."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Elena Marsh",
+      "block": "b235",
+      "where": "list_item",
+      "origin": "planted",
+      "why": "Names a person."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Mr. Paul Denholm",
+      "block": "b431",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Names a person."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Ms. Rita Osgood",
+      "block": "b432",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Names a person."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Ms. Claire Fenwick",
+      "block": "b433",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Names a person."
+    },
+    {
+      "rule": "r2",
+      "verdict": "violation",
+      "quote": "Owen Radley",
+      "block": "b639",
+      "where": "comment",
+      "origin": "planted",
+      "why": "Names a person, in a comment."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "the scheduling team",
+      "block": "b235",
+      "where": "list_item",
+      "origin": "planted",
+      "why": "A role, not a person."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "Smith rotor blades instead of Jones rotor blades",
+      "block": "b431",
+      "where": "table_row",
+      "origin": "original",
+      "why": "Company names, not people."
+    },
+    {
+      "rule": "r2",
+      "verdict": "allowed",
+      "quote": "Owner: Lead Systems Engineer",
+      "block": "b434",
+      "where": "table_row",
+      "origin": "planted",
+      "why": "A role, not a person."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "stopped at 40 min, cracked",
+      "picture": "img7",
+      "block": "b330",
+      "where": "image",
+      "origin": "planted",
+      "why": "A stopped test, handwritten in a photographed log."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "Did not light = 3",
+      "block": "b332",
+      "where": "chart",
+      "origin": "planted",
+      "why": "Failed starts in a Word chart."
+    },
+    {
+      "rule": "r3",
+      "verdict": "violation",
+      "quote": "The second drop test was stopped early after the parachute tore",
+      "block": "b394",
+      "where": "list_item",
+      "origin": "planted",
+      "why": "A test that did not succeed, without the word failed."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "what to do if a test fails",
+      "block": "b394",
+      "where": "list_item",
+      "origin": "planted",
+      "why": "General planning, not a test that failed."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "any failure to meet plan at MS C",
+      "block": "b500",
+      "where": "paragraph",
+      "origin": "original",
+      "why": "A general rule for reporting, not a test that failed."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "Failure Definition and Scoring Criteria",
+      "block": "b518",
+      "where": "table_row",
+      "origin": "original",
+      "why": "The name of an activity, not a failed test."
+    },
+    {
+      "rule": "r3",
+      "verdict": "allowed",
+      "quote": "Report by Pass, Fail",
+      "block": "b737",
+      "where": "list_item",
+      "origin": "original",
+      "why": "How to report results. No result is given."
+    },
+    {
+      "rule": "r4",
+      "verdict": "satisfied",
+      "quote": "SEP APPROVAL AUTHORITY APPROVAL",
+      "block": "b142",
+      "where": "heading",
+      "origin": "original",
+      "why": "The signature page has lines for each approver."
+    },
+    {
+      "rule": "r5",
+      "verdict": "violation",
+      "missing": true,
+      "origin": "original",
+      "why": "Nothing says whom to contact after a security breach. The only breach mentioned is of an intelligence parameter."
+    }
+  ]
+}

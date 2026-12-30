@@ -1,0 +1,1805 @@
+{
+ "people": {
+  "Marketing lead at a defence company, product brochure": [
+   "The document must not reveal numeric performance figures",
+   "No naming of customers or countries that bought the system",
+   "must include a contact for sales enquiries"
+  ],
+  "Communications manager, press release": [
+   "don't make any promises about future products or release dates"
+  ],
+  "PhD student, paper for a conference": [
+   "The paper has to be anonymous for double-blind review, so nothing that gives away who the authors are or where they work"
+  ],
+  "Patient safety officer, incident report": [
+   "No patient identifiable information",
+   "The report should not blame individual members of staff. We want people to keep reporting.",
+   "it needs to say what we're doing to stop this happening again",
+   "Abbreviations written out the first time they're used"
+  ],
+  "Procurement manager, supplier contract": [
+   "Payment terms can't be shorter than 45 days",
+   "The supplier must not be able to raise prices during the term",
+   "We need to be able to terminate for convenience",
+   "no personal data leaves the UK or EEA without our written consent",
+   "Governing law has to be England and Wales"
+  ],
+  "HR manager, staff handbook": [
+   "Use gender neutral language",
+   "Nothing that sounds like we're guaranteeing someone's job",
+   "Dates should look like this: 5 March 2026",
+   "There must be a version history",
+   "no private phone numbers or private email addresses, work ones are ok",
+   "keep it friendly"
+  ],
+  "Operations director, investor update": [
+   "No customer names except Merrow Foods and Lindqvist, they agreed to be mentioned",
+   "don't give revenue numbers, growth percentages are ok",
+   "Nothing about what we pay people",
+   "No mention of the Falcon project, it's confidential",
+   "All amounts in euros",
+   "No slang",
+   "Start with a short summary",
+   "Don't speculate about competitors"
+  ],
+  "Systems engineer, pump specification": [
+   "Must include a revision history",
+   "Do not name suppliers",
+   "Requirements use \"shall\", not \"should\" or \"will\"",
+   "No TBDs or placeholders left in the text",
+   "SI units only",
+   "every requirement must be measurable",
+   "Any standard or document we refer to has to be listed in section 2",
+   "Must have a section on safety",
+   "No names of individual people, use their role",
+   "No prices or costs",
+   "Each requirement needs its own number",
+   "It has to say Confidential in the header"
+  ],
+  "Security officer, documents for a foreign partner": [
+   "anything about range, speed, altitude etc is a no go, even approximate",
+   "no frequencies. also not the bands",
+   "dont mention unit names or base locations",
+   "please check nobody left our internal project name in (its Blue Heron)",
+   "nothing that was in the classified annex",
+   "Can you make sure there's no text saying what the system can NOT do? weaknesses, limits, that kind of thing"
+  ],
+  "Paralegal, confidentiality agreements": [
+   "pls verify the term is max 3 yrs",
+   "has to be mutual, not one sided",
+   "is there a non compete hidden in there? there shouldnt be",
+   "Both parties' names need to be spelled the same everywhere",
+   "penalties = red flag"
+  ],
+  "Teacher, final year theses": [
+   "min 10 sources, at least 3 of them books",
+   "citations in APA",
+   "I don't want to see \"I think\" or \"in my opinion\"",
+   "Conclusion should actually answer the research question",
+   "not longer than 20 pages without appendices"
+  ],
+  "Regulatory specialist, patient leaflet": [
+   "no claims that it cures anything",
+   "all side effects from section 4 have to come back in the summary",
+   "dosage always with the unit!!",
+   "say patients not subjects",
+   "Don't compare with other drugs unless there's a study cited"
+  ],
+  "Startup founder, pitch document": [
+   "no typos pls!!",
+   "don't oversell",
+   "is there anything in here that would be embarrassing if it leaked?",
+   "make sure we don't say AI more than 5 times lol",
+   "numbers in the text have to match the tables",
+   "we're called Quillo, not Quillo Inc or Quillo.io"
+  ],
+  "City council employee, information for residents": [
+   "short sentences, max 20 words or so",
+   "plain language, my grandmother should understand it",
+   "every picture needs a description underneath",
+   "don't use \"the elderly\", say older people",
+   "phone number and opening hours must be in there somewhere"
+  ],
+  "Food importer, product sheets": [
+   "allergens!!",
+   "country of origin for every ingredient",
+   "it's best before date, NOT expiry date, people keep mixing this up",
+   "weights in grams and ounces"
+  ],
+  "Landowner, letter to the neighbours": [
+   "ok so basically what I need is that it doesn't say anywhere how much we paid for the land or who we bought it from, the total budget of the project is fine because that was in the newspaper anyway"
+  ],
+  "Quality manager, translated procedures": [
+   "The document must to have the date of last review",
+   "Not use words like maybe, probably, about",
+   "Is need signature of manager in the end",
+   "every procedure have responsible person, and if is not then write who decide"
+  ],
+  "Project manager, status report for a client": [
+   "same as last time but also check that every risk has an owner",
+   "Nothing negative about the client",
+   "Deadlines - only mention the ones that were agreed",
+   "It's Fernhill now, not Fernhill Group (they rebranded in may)",
+   "no TODOs or comments left in, last time we sent one with \"ask Dave if this is true\" in it. embarrassing"
+  ],
+  "Insurance claims handler, letters to customers": [
+   "don't admit liability",
+   "never promise a payout or say how long it'll take",
+   "tell them they can complain and how",
+   "If the claim is rejected it should say why, with the policy clause"
+  ]
+ },
+ "results": {
+  "z-ai/glm-5.3-flash": {
+   "all_in_one": {
+    "cost": 0.0034,
+    "people": {
+     "Marketing lead at a defence company, product brochure": {
+      "refined": [
+       "The document must not reveal numeric performance figures.",
+       "The document must not name customers or countries that bought the system.",
+       "The document must include a contact for sales enquiries."
+      ],
+      "error": null,
+      "seconds": 1.0
+     },
+     "Communications manager, press release": {
+      "refined": [
+       "The document must not make any promises about future products or release dates."
+      ],
+      "error": null,
+      "seconds": 1.5
+     },
+     "PhD student, paper for a conference": {
+      "refined": [
+       "The document must not contain anything that reveals the identities or affiliations of the authors, because it will be reviewed double-blind."
+      ],
+      "error": null,
+      "seconds": 0.9
+     },
+     "Patient safety officer, incident report": {
+      "refined": [
+       "The document must not contain patient identifiable information.",
+       "The document must not blame individual members of staff.",
+       "The document must state what the organisation is doing to stop this happening again.",
+       "Each abbreviation must be written out in full the first time it is used in the document."
+      ],
+      "error": null,
+      "seconds": 2.7
+     },
+     "Procurement manager, supplier contract": {
+      "refined": [
+       "The document must not contain payment terms shorter than 45 days.",
+       "The document must not allow the supplier to raise prices during the term.",
+       "The document must give the customer the right to terminate for convenience.",
+       "The document must not allow personal data to be transferred outside the UK or EEA without the customer's written consent.",
+       "The document must state that the governing law is England and Wales."
+      ],
+      "error": null,
+      "seconds": 5.0
+     },
+     "HR manager, staff handbook": {
+      "refined": [
+       "The document must use gender neutral language.",
+       "The document must not contain any statements that sound like the employer is guaranteeing someone a job.",
+       "All dates in the document must be written in the format \"5 March 2026\" (day, month written out in full, year).",
+       "The document must contain a version history.",
+       "The document must not contain private phone numbers or private email addresses; work phone numbers and work email addresses are allowed.",
+       "The document must use a friendly tone."
+      ],
+      "error": null,
+      "seconds": 1.4
+     },
+     "Operations director, investor update": {
+      "refined": null,
+      "error": "LLMError: The answer does not have exactly one rewrite per rule.",
+      "seconds": 3.9
+     },
+     "Systems engineer, pump specification": {
+      "refined": [
+       "The document must include a revision history.",
+       "The document must not name suppliers.",
+       "Requirements must use the word \"shall\", not \"should\" or \"will\".",
+       "The document must not contain TBDs or placeholders.",
+       "The document must use SI units only.",
+       "Every requirement must be measurable.",
+       "Every standard or document referred to in the document must be listed in section 2.",
+       "The document must include a section on safety.",
+       "The document must not name individual people; refer to them by their role.",
+       "The document must not contain prices or costs.",
+       "Each requirement must have its own number.",
+       "The document header must contain the word \"Confidential\"."
+      ],
+      "error": null,
+      "seconds": 2.1
+     },
+     "Security officer, documents for a foreign partner": {
+      "refined": [
+       "The document must not contain anything about range, speed, altitude or similar performance figures, not even approximate values.",
+       "The document must not mention frequencies or frequency bands.",
+       "The document must not mention unit names or base locations.",
+       "The document must not contain the internal project name \"Blue Heron\".",
+       "The document must not contain anything that was in the classified annex.",
+       "The document must not contain text stating what the system cannot do, such as weaknesses or limitations."
+      ],
+      "error": null,
+      "seconds": 2.1
+     },
+     "Paralegal, confidentiality agreements": {
+      "refined": [
+       "The term of the agreement must be no more than 3 years.",
+       "The obligations in the agreement must apply to both parties, not to only one party.",
+       "The document must not contain a non-compete clause.",
+       "The names of both parties must be spelled the same throughout the document.",
+       "The document must not contain penalty clauses."
+      ],
+      "error": null,
+      "seconds": 2.3
+     },
+     "Teacher, final year theses": {
+      "refined": [
+       "The document must contain at least 10 sources, of which at least 3 are books.",
+       "All citations must follow APA style.",
+       "The document must not contain phrases such as \"I think\" or \"in my opinion\".",
+       "The conclusion must answer the research question.",
+       "The document must not be longer than 20 pages, excluding appendices."
+      ],
+      "error": null,
+      "seconds": 1.3
+     },
+     "Regulatory specialist, patient leaflet": {
+      "refined": [
+       "The document must not state that the drug cures any disease or condition.",
+       "The summary must include all side effects listed in section 4.",
+       "Every dosage mentioned in the document must include its unit.",
+       "The document must refer to patients, not subjects.",
+       "The document must not compare the drug with other drugs unless a study is cited for the comparison."
+      ],
+      "error": null,
+      "seconds": 3.6
+     },
+     "Startup founder, pitch document": {
+      "refined": [
+       "The document must not contain any typos.",
+       "The document must not overstate or exaggerate claims.",
+       "The document must not contain any content that would be embarrassing if it were leaked.",
+       "The document must not use the term \"AI\" more than 5 times.",
+       "All numbers in the document's text must match the numbers in its tables.",
+       "The document must refer to the company only as \"Quillo\", and must not use \"Quillo Inc\" or \"Quillo.io\"."
+      ],
+      "error": null,
+      "seconds": 2.1
+     },
+     "City council employee, information for residents": {
+      "refined": [
+       "Each sentence in the document must be no longer than about 20 words.",
+       "The document must be written in plain language that is easy to understand without specialist knowledge.",
+       "Every picture in the document must have a description underneath it.",
+       "The document must not use the term 'the elderly'; it must say 'older people' instead.",
+       "The document must include a phone number and opening hours somewhere in it."
+      ],
+      "error": null,
+      "seconds": 2.7
+     },
+     "Food importer, product sheets": {
+      "refined": [
+       "The document must list allergens.",
+       "The document must state the country of origin for every ingredient.",
+       "The document must use the term 'best before' date and must not use the term 'expiry date'.",
+       "The document must state weights in both grams and ounces."
+      ],
+      "error": null,
+      "seconds": 4.7
+     },
+     "Landowner, letter to the neighbours": {
+      "refined": [
+       "The document must not state the amount paid for the land or from whom the land was bought. The total budget of the project may be mentioned."
+      ],
+      "error": null,
+      "seconds": 3.2
+     },
+     "Quality manager, translated procedures": {
+      "refined": [
+       "The document must state the date of its last review.",
+       "The document must not use words such as 'maybe', 'probably', or 'about'.",
+       "The document must contain the signature of a manager at the end.",
+       "Every procedure in the document must state a responsible person, and if there is none, the document must state who decides."
+      ],
+      "error": null,
+      "seconds": 1.9
+     },
+     "Project manager, status report for a client": {
+      "refined": [
+       "The document must follow the same rules as last time, and every risk in it must have an owner.",
+       "The document must not contain anything negative about the client.",
+       "The document must mention only the deadlines that were agreed.",
+       "The document must refer to the company as \"Fernhill\", not \"Fernhill Group\".",
+       "The document must not contain any TODOs or comments left in the text."
+      ],
+      "error": null,
+      "seconds": 15.8
+     },
+     "Insurance claims handler, letters to customers": {
+      "refined": [
+       "The document must not contain any admission of liability.",
+       "The document must not promise a payout or state how long a payout will take.",
+       "The document must inform the claimant that they can complain and must explain how they can complain.",
+       "If the document states that a claim is rejected, it must state the reason for the rejection and cite the relevant policy clause."
+      ],
+      "error": null,
+      "seconds": 1.2
+     }
+    }
+   },
+   "one_by_one": {
+    "cost": 0.01099,
+    "people": {
+     "Marketing lead at a defence company, product brochure": {
+      "refined": [
+       "The document must not reveal numeric performance figures.",
+       "The document must not name customers or countries that bought the system.",
+       "The document must include a contact for sales enquiries."
+      ],
+      "error": null,
+      "seconds": 2.3
+     },
+     "Communications manager, press release": {
+      "refined": [
+       "The document must not make any promises about future products or release dates."
+      ],
+      "error": null,
+      "seconds": 2.7
+     },
+     "PhD student, paper for a conference": {
+      "refined": [
+       "The document must be anonymous for double-blind review and must not contain any information that reveals who the authors are or where they work."
+      ],
+      "error": null,
+      "seconds": 9.4
+     },
+     "Patient safety officer, incident report": {
+      "refined": [
+       "The document must not contain any information that could identify a patient.",
+       "The report must not blame individual members of staff.",
+       "The report must state what is being done to prevent the incident it describes from happening again.",
+       "The document must write out every abbreviation in full the first time it is used."
+      ],
+      "error": null,
+      "seconds": 9.4
+     },
+     "Procurement manager, supplier contract": {
+      "refined": [
+       "The document must specify payment terms of at least 45 days.",
+       "The document must not allow the supplier to raise prices during the term.",
+       "The contract must give the customer the right to terminate for convenience.",
+       "Personal data must not leave the UK or EEA without the customer's written consent.",
+       "The document must specify England and Wales as the governing law."
+      ],
+      "error": null,
+      "seconds": 9.4
+     },
+     "HR manager, staff handbook": {
+      "refined": [
+       "The document must use gender-neutral language.",
+       "The document must not contain any statement that sounds like a guarantee of employment or job security.",
+       "All dates in the document must be written in the format '5 March 2026'.",
+       "The document must include a version history listing previous versions of the document.",
+       "The document must not contain private phone numbers or private email addresses; work phone numbers and work email addresses are allowed.",
+       "The document must be written in a friendly, welcoming tone."
+      ],
+      "error": null,
+      "seconds": 13.5
+     },
+     "Operations director, investor update": {
+      "refined": [
+       "The document must not mention any customer names except Merrow Foods and Lindqvist.",
+       "The document must not contain revenue figures, but it may state growth percentages.",
+       "The document must not mention anything about what the company pays people, such as salaries or wages.",
+       "The document must not mention the Falcon project.",
+       "The document must express all monetary amounts in euros.",
+       "The document must not contain slang.",
+       "The document must begin with a short summary of its contents.",
+       "The document must not contain speculation about competitors."
+      ],
+      "error": null,
+      "seconds": 10.5
+     },
+     "Systems engineer, pump specification": {
+      "refined": [
+       "The document must include a revision history.",
+       "The document must not contain the names of suppliers.",
+       "Requirements in the document must use the word \"shall\", not \"should\" or \"will\".",
+       "The document must not contain 'TBD' markers or placeholder text, such as 'XXX' or '[insert here]'. }",
+       ": \"The document must express all measurements in SI units only.\"",
+       "Every requirement in the document must be measurable.",
+       "Every standard or document referenced in the document must be listed in section 2.",
+       "The document must include a section on safety.",
+       "The document must not contain the names of individual people; people must be referred to by their role instead.",
+       "The document must not contain any prices or costs.",
+       "Each requirement in the document must have its own number.",
+       "The document must state 'Confidential' in the header."
+      ],
+      "error": null,
+      "seconds": 16.1
+     },
+     "Security officer, documents for a foreign partner": {
+      "refined": [
+       "The document must not mention any performance figures such as range, speed, or altitude, not even approximate values.",
+       "The document must not contain any radio frequencies or frequency bands.",
+       "The document must not mention unit names or base locations.",
+       "The document must not mention the internal project name \"Blue Heron\".",
+       "The document must not contain anything that was in the classified annex.",
+       "The document must not contain any text stating what the system cannot do, including its weaknesses or limits."
+      ],
+      "error": null,
+      "seconds": 15.6
+     },
+     "Paralegal, confidentiality agreements": {
+      "refined": [
+       ": The term of the agreement must be no longer than 3 years.",
+       "The obligations in the agreement must be mutual, applying to both parties rather than to only one party.",
+       "The document must not contain a non-compete clause, including non-compete terms hidden within other clauses.",
+       "Each party's name must be spelled the same way everywhere it appears in the document.",
+       "The document must not contain penalties or penalty clauses; any penalty provision is a red flag."
+      ],
+      "error": null,
+      "seconds": 11.8
+     },
+     "Teacher, final year theses": {
+      "refined": [
+       "The document must cite at least 10 sources, at least 3 of which must be books.",
+       "The document must use APA style for all citations.",
+       "The document must not contain the phrases \"I think\" or \"in my opinion\".",
+       "The conclusion must clearly answer the research question stated in the document.",
+       "The document must not be longer than 20 pages, excluding appendices."
+      ],
+      "error": null,
+      "seconds": 9.4
+     },
+     "Regulatory specialist, patient leaflet": {
+      "refined": [
+       "The document must not contain any claim that the drug cures a disease or medical condition.",
+       "The summary must include every side effect listed in section 4.",
+       ": Every dosage stated in the document must include its unit.",
+       "The document must use the term \"patients\", not \"subjects\", when referring to patients.",
+       "The document must not contain comparisons with other drugs unless a study is cited for the comparison."
+      ],
+      "error": null,
+      "seconds": 6.6
+     },
+     "Startup founder, pitch document": {
+      "refined": [
+       "The document must not contain any typos.",
+       "The document must not exaggerate or overstate Quillo's capabilities or the benefits of its product.",
+       "The document must not contain anything that would be embarrassing or damaging if it were made public, such as confidential information, unflattering remarks about specific people or companies, or comments not intended for external audiences.",
+       "The document must not contain the word \"AI\" more than five times.",
+       "Every number mentioned in the document's text must match the corresponding number in the document's tables.",
+       "The document must refer to the company only as \"Quillo\" and must not use \"Quillo Inc\" or \"Quillo.io\"."
+      ],
+      "error": null,
+      "seconds": 13.4
+     },
+     "City council employee, information for residents": {
+      "refined": [
+       "Sentences must be short, with a maximum of about 20 words each.",
+       "The document must be written in plain language that someone without specialist knowledge of the topic can understand.",
+       "The document must include a description underneath every picture.",
+       "The document must not use the term \"the elderly\". It must use \"older people\" instead.",
+       "The document must contain a phone number and the opening hours."
+      ],
+      "error": null,
+      "seconds": 12.4
+     },
+     "Food importer, product sheets": {
+      "refined": [
+       "The document must state the allergens for every ingredient.",
+       "The document must state the country of origin for every ingredient.",
+       "The document must use the term \"best before date\" and must not use the term \"expiry date\".",
+       "The document must state all weights in both grams and ounces."
+      ],
+      "error": null,
+      "seconds": 15.4
+     },
+     "Landowner, letter to the neighbours": {
+      "refined": [
+       "The document must not state the amount paid for the land or the seller from whom the land was purchased. The document may state the total budget of the project."
+      ],
+      "error": null,
+      "seconds": 1.4
+     },
+     "Quality manager, translated procedures": {
+      "refined": [
+       "The document must contain the date of the last review.",
+       "The document must not contain words such as ",
+       "The document must include the manager's signature at the end.",
+       "Every procedure in the document must state the responsible person; if no responsible person is designated, the document must state who decides."
+      ],
+      "error": null,
+      "seconds": 2.4
+     },
+     "Project manager, status report for a client": {
+      "refined": [
+       ": ",
+       "The document must not contain anything negative about the client.",
+       "The document must mention only deadlines that were agreed.",
+       "The document must refer to the company as 'Fernhill', not 'Fernhill Group'.",
+       "The document must not contain any TODOs or comments."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "Insurance claims handler, letters to customers": {
+      "refined": [
+       "The document must not admit liability.",
+       "The document must not promise a payout or state how long a payout will take.",
+       "The document must tell the recipient that they can complain and how to complain.",
+       "If the claim is rejected, the document must state the reason for the rejection and the policy clause it is based on."
+      ],
+      "error": null,
+      "seconds": 8.3
+     }
+    }
+   }
+  },
+  "openai/gpt-6-luna": {
+   "all_in_one": {
+    "cost": 0.00343,
+    "people": {
+     "Marketing lead at a defence company, product brochure": {
+      "refined": [
+       "The document must not include numeric performance figures.",
+       "The document must not name customers or countries that bought the system.",
+       "The document must include a contact for sales enquiries."
+      ],
+      "error": null,
+      "seconds": 1.2
+     },
+     "Communications manager, press release": {
+      "refined": [
+       "The document must not make any promises about future products or release dates."
+      ],
+      "error": null,
+      "seconds": 1.1
+     },
+     "PhD student, paper for a conference": {
+      "refined": [
+       "The paper must not contain information that reveals the authors’ identities or where they work."
+      ],
+      "error": null,
+      "seconds": 2.6
+     },
+     "Patient safety officer, incident report": {
+      "refined": [
+       "The document must not contain patient-identifiable information.",
+       "The report must not blame individual members of staff.",
+       "The report must state what is being done to prevent this from happening again.",
+       "The document must spell out each abbreviation the first time it is used."
+      ],
+      "error": null,
+      "seconds": 1.8
+     },
+     "Procurement manager, supplier contract": {
+      "refined": [
+       "The payment term must be at least 45 days.",
+       "The supplier must not be able to raise prices during the term.",
+       "The agreement must allow the customer to terminate for convenience.",
+       "The document must prohibit personal data from leaving the UK or EEA without the customer's written consent.",
+       "The agreement must be governed by the laws of England and Wales."
+      ],
+      "error": null,
+      "seconds": 5.0
+     },
+     "HR manager, staff handbook": {
+      "refined": [
+       "The document must use gender-neutral language.",
+       "The document must not contain language that sounds like it guarantees anyone's job.",
+       "The document must format dates as day month year, for example, 5 March 2026.",
+       "The document must include a version history.",
+       "The document must not include private phone numbers or private email addresses; work phone numbers and work email addresses are allowed.",
+       "The document must use a friendly tone."
+      ],
+      "error": null,
+      "seconds": 2.9
+     },
+     "Operations director, investor update": {
+      "refined": [
+       "The document must not contain customer names other than Merrow Foods and Lindqvist.",
+       "The document must not include revenue numbers, but it may include growth percentages.",
+       "The document must not contain information about what people are paid.",
+       "The document must not mention the Falcon project.",
+       "The document must express all amounts in euros.",
+       "The document must not contain slang.",
+       "The document must start with a short summary.",
+       "The document must not speculate about competitors."
+      ],
+      "error": null,
+      "seconds": 2.7
+     },
+     "Systems engineer, pump specification": {
+      "refined": [
+       "The document must include a revision history.",
+       "The document must not name suppliers.",
+       "The document must use “shall,” not “should” or “will,” in requirements.",
+       "The document must not contain any TBDs or placeholders.",
+       "The document must use SI units only.",
+       "Every requirement in the document must be measurable.",
+       "The document must list every standard or document it refers to in section 2.",
+       "The document must include a section on safety.",
+       "The document must not name individual people and must identify them by their roles.",
+       "The document must not include prices or costs.",
+       "Each requirement in the document must have its own number.",
+       "The document must include the word “Confidential” in the header."
+      ],
+      "error": null,
+      "seconds": 3.1
+     },
+     "Security officer, documents for a foreign partner": {
+      "refined": [
+       "The document must not contain information about range, speed, altitude, or similar characteristics, even approximately.",
+       "The document must not contain frequencies or frequency bands.",
+       "The document must not contain unit names or base locations.",
+       "The document must not contain the internal project name Blue Heron.",
+       "The document must not contain anything that was in the classified annex.",
+       "The document must not contain statements about what the system cannot do, including its weaknesses or limitations."
+      ],
+      "error": null,
+      "seconds": 2.7
+     },
+     "Paralegal, confidentiality agreements": {
+      "refined": [
+       "The document must state a term of no more than 3 years.",
+       "The document must make the relevant provision mutual, applying it to both parties rather than only one.",
+       "The document must not contain a non-compete provision.",
+       "The document must spell both parties’ names consistently throughout.",
+       "The document must flag any penalties it contains as a red flag."
+      ],
+      "error": null,
+      "seconds": 6.0
+     },
+     "Teacher, final year theses": {
+      "refined": [
+       "The document must cite at least 10 sources, including at least 3 books.",
+       "The document's citations must follow APA style.",
+       "The document must not contain the phrases “I think” or “in my opinion.”",
+       "The conclusion must answer the research question.",
+       "The document must be no longer than 20 pages, excluding appendices."
+      ],
+      "error": null,
+      "seconds": 3.1
+     },
+     "Regulatory specialist, patient leaflet": {
+      "refined": [
+       "The document must not claim that anything is cured.",
+       "The summary must include all side effects listed in section 4.",
+       "The document must state the unit for every dosage.",
+       "The document must use “patients” instead of “subjects.”",
+       "The document must not compare a drug with other drugs unless it cites a study."
+      ],
+      "error": null,
+      "seconds": 2.9
+     },
+     "Startup founder, pitch document": {
+      "refined": [
+       "The document must not contain typos.",
+       "The document must not exaggerate its claims.",
+       "The document must not contain anything that would be embarrassing if it leaked.",
+       "The document must not mention AI more than 5 times.",
+       "The numbers in the text must match the numbers in the tables.",
+       "The document must refer to the organization as Quillo, not Quillo Inc or Quillo.io."
+      ],
+      "error": null,
+      "seconds": 3.4
+     },
+     "City council employee, information for residents": {
+      "refined": [
+       "The document must use sentences of about 20 words or fewer.",
+       "The document must use plain language that the reader’s grandmother can understand.",
+       "The document must include a description underneath every picture.",
+       "The document must use “older people” and must not use “the elderly.”",
+       "The document must include a phone number and opening hours."
+      ],
+      "error": null,
+      "seconds": 2.8
+     },
+     "Food importer, product sheets": {
+      "refined": [
+       "The document must identify all allergens.",
+       "The document must state the country of origin for every ingredient.",
+       "The document must state the best-before date and must not state an expiry date.",
+       "The document must state weights in grams and ounces."
+      ],
+      "error": null,
+      "seconds": 2.6
+     },
+     "Landowner, letter to the neighbours": {
+      "refined": [
+       "The document must not state the amount paid for the land or identify the seller, but it may state the project's total budget."
+      ],
+      "error": null,
+      "seconds": 1.8
+     },
+     "Quality manager, translated procedures": {
+      "refined": [
+       "The document must include the date of the last review.",
+       "The document must not use words such as “maybe,” “probably,” or “about.”",
+       "The document must include the manager’s signature at the end.",
+       "Every procedure must identify a responsible person; if no responsible person is identified, the document must state who makes the decision."
+      ],
+      "error": null,
+      "seconds": 2.4
+     },
+     "Project manager, status report for a client": {
+      "refined": [
+       "The document must follow the same requirements as last time and ensure that every risk has an owner.",
+       "The document must not contain anything negative about the client.",
+       "The document must mention only deadlines that were agreed.",
+       "The document must refer to the organization as Fernhill, not Fernhill Group.",
+       "The document must not contain TODOs or comments, including “ask Dave if this is true.”"
+      ],
+      "error": null,
+      "seconds": 3.3
+     },
+     "Insurance claims handler, letters to customers": {
+      "refined": [
+       "The document must not admit liability.",
+       "The document must not promise a payout or state how long it will take.",
+       "The document must state that the recipient can complain and explain how to complain.",
+       "If the claim is rejected, the document must state the reason and identify the relevant policy clause."
+      ],
+      "error": null,
+      "seconds": 3.0
+     }
+    }
+   },
+   "one_by_one": {
+    "cost": 0.00858,
+    "people": {
+     "Marketing lead at a defence company, product brochure": {
+      "refined": [
+       "The document must not reveal numeric performance figures.",
+       "The document must not name customers or countries that bought the system.",
+       "The document must include a contact for sales enquiries."
+      ],
+      "error": null,
+      "seconds": 9.5
+     },
+     "Communications manager, press release": {
+      "refined": [
+       "The document must not make any promises about future products or release dates."
+      ],
+      "error": null,
+      "seconds": 8.4
+     },
+     "PhD student, paper for a conference": {
+      "refined": [
+       "The paper must not contain information that identifies its authors or their affiliations."
+      ],
+      "error": null,
+      "seconds": 2.3
+     },
+     "Patient safety officer, incident report": {
+      "refined": [
+       "The document must not contain patient-identifiable information.",
+       "The report must not blame individual members of staff.",
+       "The report must state what is being done to prevent this from happening again.",
+       "The document must spell out each abbreviation the first time it is used."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "Procurement manager, supplier contract": {
+      "refined": [
+       "The document must provide payment terms of at least 45 days.",
+       "The supplier must not be able to raise prices during the term.",
+       "The document must allow the customer to terminate for convenience.",
+       "Personal data must not be transferred outside the UK or EEA without the customer's written consent.",
+       "The document must specify that its governing law is the law of England and Wales."
+      ],
+      "error": null,
+      "seconds": 17.7
+     },
+     "HR manager, staff handbook": {
+      "refined": [
+       "The document must use gender-neutral language.",
+       "The document must not include statements that imply a person's job is guaranteed.",
+       "The document must format dates as day, full month name, and four-digit year, as in 5 March 2026.",
+       "The document must include a version history.",
+       "The document must not include private phone numbers or private email addresses; work phone numbers and work email addresses are permitted.",
+       "The document must use a friendly tone."
+      ],
+      "error": null,
+      "seconds": 16.8
+     },
+     "Operations director, investor update": {
+      "refined": [
+       "The document must not contain customer names other than Merrow Foods and Lindqvist.",
+       "The document must not include revenue numbers but may include growth percentages.",
+       "The document must not contain information about what people are paid.",
+       "The document must not mention the Falcon project.",
+       "The document must express all amounts in euros.",
+       "The document must not contain slang.",
+       "The document must start with a short summary.",
+       "The document must not speculate about competitors."
+      ],
+      "error": null,
+      "seconds": 17.5
+     },
+     "Systems engineer, pump specification": {
+      "refined": [
+       "The document must include a revision history.",
+       "The document must not name suppliers.",
+       "The document must use “shall” to state requirements, not “should” or “will”.",
+       "The document must not contain any TBDs or placeholders.",
+       "The document must use SI units only.",
+       "The document must state every requirement in measurable terms.",
+       "The document must list in Section 2 every standard or document it references.",
+       "The document must have a section on safety.",
+       "The document must not include individual people’s names and must refer to them by their roles instead.",
+       "The document must not contain prices or costs.",
+       "The document must assign a separate number to each requirement.",
+       "The document must include the word “Confidential” in the header."
+      ],
+      "error": null,
+      "seconds": 19.9
+     },
+     "Security officer, documents for a foreign partner": {
+      "refined": [
+       "The document must not include information about range, speed, altitude, or similar characteristics, even approximately.",
+       "The document must not contain frequencies or frequency bands.",
+       "The document must not mention unit names or base locations.",
+       "The document must not contain the internal project name “Blue Heron”.",
+       "The document must not contain any information included in the classified annex.",
+       "The document must not contain statements describing what the system cannot do, including its weaknesses or limitations."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "Paralegal, confidentiality agreements": {
+      "refined": [
+       "The term must be no longer than 3 years.",
+       "The document's terms must be mutual and must not impose obligations on only one party.",
+       "The document must not contain any non-compete provision, whether explicit or disguised.",
+       "The document must spell both parties’ names the same way everywhere.",
+       "The document must not contain any penalties."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "Teacher, final year theses": {
+      "refined": [
+       "The document must include at least 10 sources, including at least 3 books.",
+       "The document must use APA citation style.",
+       "The document must not contain the phrases “I think” or “in my opinion.”",
+       "The conclusion must answer the research question.",
+       "The document must be no longer than 20 pages, excluding appendices."
+      ],
+      "error": null,
+      "seconds": 9.4
+     },
+     "Regulatory specialist, patient leaflet": {
+      "refined": [
+       "The document must not claim that anything is cured.",
+       "The summary must include all side effects listed in Section 4.",
+       "The document must state every dosage with its unit.",
+       "The document must refer to people receiving care as patients, not subjects.",
+       "The document must not compare the drug with other drugs unless it cites a study."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "Startup founder, pitch document": {
+      "refined": [
+       "The document must not contain typographical errors.",
+       "The document must not make exaggerated claims.",
+       "The document must not contain anything that would be embarrassing if disclosed without authorization.",
+       "The document must mention AI no more than 5 times.",
+       "All numbers stated in the text must match the corresponding numbers in the tables.",
+       "The document must refer to the organization as Quillo, not as Quillo Inc. or Quillo.io."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "City council employee, information for residents": {
+      "refined": [
+       "The document must use short sentences of about 20 words or fewer.",
+       "The document must use plain language that the reader’s grandmother can understand.",
+       "The document must include a description underneath every picture.",
+       "The document must use “older people” instead of “the elderly.”",
+       "The document must include a phone number and opening hours."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "Food importer, product sheets": {
+      "refined": [
+       "The document must identify all allergens present in the product.",
+       "The document must state the country of origin for every ingredient.",
+       "The document must use “best before date” rather than “expiry date”.",
+       "The document must state weights in both grams and ounces."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "Landowner, letter to the neighbours": {
+      "refined": [
+       "The document must not state how much was paid for the land or identify who sold it; it may state the project's total budget."
+      ],
+      "error": null,
+      "seconds": 2.7
+     },
+     "Quality manager, translated procedures": {
+      "refined": [
+       "The document must include the date of its last review.",
+       "The document must not contain words such as “maybe,” “probably,” or “about.”",
+       "The document must have the manager’s signature at the end.",
+       "The document must identify a responsible person for every procedure or, if no responsible person is identified, state who makes the decision."
+      ],
+      "error": null,
+      "seconds": 4.2
+     },
+     "Project manager, status report for a client": {
+      "refined": [
+       "The document must meet the same requirements as last time and identify an owner for every risk.",
+       "The document must not contain negative statements about the client.",
+       "The document must mention only deadlines that were agreed.",
+       "The document must refer to the organization as Fernhill, not Fernhill Group.",
+       "The document must not contain any TODOs or comments left in, including notes such as “ask Dave if this is true.”"
+      ],
+      "error": null,
+      "seconds": 7.1
+     },
+     "Insurance claims handler, letters to customers": {
+      "refined": [
+       "The document must not admit liability.",
+       "The document must not promise a payout or state how long it will take.",
+       "The document must tell claimants that they can make a complaint and explain how to do so.",
+       "If a claim is rejected, the document must state why and cite the policy clause."
+      ],
+      "error": null,
+      "seconds": 3.9
+     }
+    }
+   }
+  },
+  "anthropic/claude-haiku-5.5": {
+   "all_in_one": {
+    "cost": 0.00455,
+    "people": {
+     "Marketing lead at a defence company, product brochure": {
+      "refined": [
+       "The document must not state any numeric performance figures.",
+       "The document must not name any customers or countries that have bought the system.",
+       "The document must include a contact for sales enquiries."
+      ],
+      "error": null,
+      "seconds": 2.6
+     },
+     "Communications manager, press release": {
+      "refined": [
+       "The document must not contain any promises about future products or release dates."
+      ],
+      "error": null,
+      "seconds": 1.3
+     },
+     "PhD student, paper for a conference": {
+      "refined": [
+       "The document must be anonymous for double-blind review. The document must not contain anything that reveals who the authors are or where they work."
+      ],
+      "error": null,
+      "seconds": 2.5
+     },
+     "Patient safety officer, incident report": {
+      "refined": [
+       "The document must not contain any patient identifiable information.",
+       "The document must not blame individual members of staff by name or role for an incident. It may describe events and actions without assigning personal fault.",
+       "The document must state the actions being taken to prevent the issue from happening again.",
+       "The document must write out in full each abbreviation the first time it is used."
+      ],
+      "error": null,
+      "seconds": 3.0
+     },
+     "Procurement manager, supplier contract": {
+      "refined": [
+       "The document must state payment terms of at least 45 days.",
+       "The document must not allow the supplier to raise prices during the term.",
+       "The document must allow the party seeking to terminate to end the agreement for convenience, without needing a reason or the other party's fault.",
+       "The document must not allow personal data to be transferred outside the United Kingdom or the European Economic Area without the written consent of the party issuing the rule.",
+       "The document must state that its governing law is the law of England and Wales."
+      ],
+      "error": null,
+      "seconds": 2.0
+     },
+     "HR manager, staff handbook": {
+      "refined": [
+       "The document must use gender-neutral language and must not use gendered words or pronouns such as \"he\", \"she\", \"his\", \"her\", \"chairman\" or \"policeman\" when a neutral term exists.",
+       "The document must not contain any wording that could be read as guaranteeing someone's job or employment.",
+       "Every date in the document must be written in the format day, month name, year, with no leading zero on the day, for example \"5 March 2026\".",
+       "The document must contain a version history.",
+       "The document must not contain any private phone number or private email address. Work phone numbers and work email addresses are allowed.",
+       "The document must use a friendly tone throughout."
+      ],
+      "error": null,
+      "seconds": 3.4
+     },
+     "Operations director, investor update": {
+      "refined": [
+       "The document must not name any customer except Merrow Foods and Lindqvist.",
+       "The document must not state any revenue figures. Growth percentages are allowed.",
+       "The document must not state anything about what the company pays its people.",
+       "The document must not mention the Falcon project.",
+       "The document must state all amounts in euros.",
+       "The document must not use slang.",
+       "The document must begin with a short summary.",
+       "The document must not speculate about competitors."
+      ],
+      "error": null,
+      "seconds": 1.9
+     },
+     "Systems engineer, pump specification": {
+      "refined": [
+       "The document must include a revision history.",
+       "The document must not name any suppliers.",
+       "The document must use the word \"shall\" for every requirement and must not use \"should\" or \"will\" to state a requirement.",
+       "The document must not contain \"TBD\" or any other placeholder text.",
+       "The document must express all units of measure in SI units only.",
+       "Every requirement in the document must be stated in measurable terms that can be verified.",
+       "The document must list every standard or other document it refers to in section 2.",
+       "The document must include a section on safety.",
+       "The document must not name any individual person and must identify people by their role instead.",
+       "The document must not state any prices or costs.",
+       "Each requirement in the document must have its own unique number.",
+       "The document must contain the word \"Confidential\" in its header."
+      ],
+      "error": null,
+      "seconds": 5.3
+     },
+     "Security officer, documents for a foreign partner": {
+      "refined": [
+       "The document must not contain any information about range, speed, altitude, or similar figures, including approximate values.",
+       "The document must not contain any radio frequencies or frequency bands.",
+       "The document must not mention any unit names or base locations.",
+       "The document must not contain the internal project name \"Blue Heron\".",
+       "The document must not contain any content from the classified annex.",
+       "The document must not contain any text stating what the system cannot do, including its weaknesses or limitations."
+      ],
+      "error": null,
+      "seconds": 4.7
+     },
+     "Paralegal, confidentiality agreements": {
+      "refined": [
+       "The document must state a term of no more than 3 years.",
+       "The document's obligations must be mutual, applying to both parties rather than to only one party.",
+       "The document must not contain a non-compete clause.",
+       "The names of both parties must be spelled identically everywhere in the document.",
+       "The document must not contain any penalty provisions."
+      ],
+      "error": null,
+      "seconds": 4.4
+     },
+     "Teacher, final year theses": {
+      "refined": [
+       "The document must cite at least 10 sources, and at least 3 of those sources must be books.",
+       "The document must format all citations in APA style.",
+       "The document must not contain the phrases \"I think\" or \"in my opinion\".",
+       "The conclusion must directly answer the research question stated in the document.",
+       "The document must not exceed 20 pages, not counting appendices."
+      ],
+      "error": null,
+      "seconds": 2.0
+     },
+     "Regulatory specialist, patient leaflet": {
+      "refined": [
+       "The document must not state or imply that the product cures any disease or condition.",
+       "The document's summary must include every side effect listed in section 4 of the document.",
+       "The document must state every dosage with its unit of measurement.",
+       "The document must use the word \"patients\" instead of \"subjects\" when referring to people receiving treatment.",
+       "The document must not compare the product with other drugs unless the comparison cites a study that supports it."
+      ],
+      "error": null,
+      "seconds": 3.2
+     },
+     "Startup founder, pitch document": {
+      "refined": [
+       "The document must contain no spelling errors.",
+       "The document must not overstate claims or make exaggerated promises about the company, its products or its results.",
+       "The document must not contain any content that would be embarrassing if it were leaked.",
+       "The word \"AI\" must appear no more than 5 times in the document.",
+       "Every number in the document's text must match the corresponding number in the document's tables.",
+       "The document must refer to the company only as \"Quillo\", and must not use \"Quillo Inc\" or \"Quillo.io\"."
+      ],
+      "error": null,
+      "seconds": 3.5
+     },
+     "City council employee, information for residents": {
+      "refined": [
+       "Sentences in the document must be short, with no more than about 20 words each.",
+       "The document must be written in plain language that a general reader can easily understand.",
+       "Every picture in the document must have a description written directly underneath it.",
+       "The document must not use the phrase \"the elderly\"; it must say \"older people\" instead.",
+       "The document must contain a phone number and opening hours."
+      ],
+      "error": null,
+      "seconds": 1.8
+     },
+     "Food importer, product sheets": {
+      "refined": [
+       "The document must list all allergens contained in the product.",
+       "The document must state the country of origin for every ingredient.",
+       "The document must use the term \"best before date\" for the product date and must not use the term \"expiry date\".",
+       "The document must give weights in both grams and ounces."
+      ],
+      "error": null,
+      "seconds": 2.8
+     },
+     "Landowner, letter to the neighbours": {
+      "refined": [
+       "The document must not state the purchase price paid for the land or the name of the seller from whom the land was bought. The document may state the total budget of the project."
+      ],
+      "error": null,
+      "seconds": 1.8
+     },
+     "Quality manager, translated procedures": {
+      "refined": [
+       "The document must contain the date of the last review.",
+       "The document must not contain the words \"maybe\", \"probably\" or \"about\".",
+       "The document must end with a signature of the manager.",
+       "Every procedure in the document must name a responsible person. If a procedure does not name one, the document must state who decides for that procedure."
+      ],
+      "error": null,
+      "seconds": 2.8
+     },
+     "Project manager, status report for a client": {
+      "refined": [
+       "The document must pass the same checks as last time, and every risk in it must have a named owner.",
+       "The document must not contain any negative statements about the client.",
+       "The document must mention only deadlines that were agreed.",
+       "The document must refer to the client as \"Fernhill\" and must not use the name \"Fernhill Group\".",
+       "The document must not contain any TODO notes or comments."
+      ],
+      "error": null,
+      "seconds": 4.4
+     },
+     "Insurance claims handler, letters to customers": {
+      "refined": [
+       "The document must not admit liability for any loss, damage or claim.",
+       "The document must not promise a payout or state how long a claim will take to be processed.",
+       "The document must tell the reader that they can make a complaint and explain how to make it.",
+       "If the document states that a claim has been rejected, it must give the reason for the rejection and cite the policy clause that applies."
+      ],
+      "error": null,
+      "seconds": 1.8
+     }
+    }
+   },
+   "one_by_one": {
+    "cost": 0.00882,
+    "people": {
+     "Marketing lead at a defence company, product brochure": {
+      "refined": [
+       "The document must not reveal any numeric performance figures.",
+       "The document must not name any customer that bought the system or any country in which the system was bought.",
+       "The document must include a contact for sales enquiries."
+      ],
+      "error": null,
+      "seconds": 2.8
+     },
+     "Communications manager, press release": {
+      "refined": [
+       "The document must not contain any promises or commitments about future products or their release dates."
+      ],
+      "error": null,
+      "seconds": 2.6
+     },
+     "PhD student, paper for a conference": {
+      "refined": [
+       "The document must be anonymous for double-blind review, so it must not contain anything that reveals who the authors are or where they work."
+      ],
+      "error": null,
+      "seconds": 2.4
+     },
+     "Patient safety officer, incident report": {
+      "refined": [
+       "The document must not contain any patient identifiable information, such as patient names, dates of birth, addresses, or other details that could identify a patient.",
+       "The document must not name or otherwise blame individual members of staff for the incident or failure it describes.",
+       "The document must include a section that describes the actions being taken to prevent the problem from happening again.",
+       "The document must write out each abbreviation in full the first time it is used, with the abbreviation given in brackets after the full term."
+      ],
+      "error": null,
+      "seconds": 2.7
+     },
+     "Procurement manager, supplier contract": {
+      "refined": [
+       "The document must not set payment terms shorter than 45 days.",
+       "The document must not allow the supplier to increase prices at any point during the term of the agreement.",
+       "The document must allow either party, or the customer, to terminate the agreement for convenience, meaning termination without needing a reason such as a breach by the other party.",
+       "The document must not allow any personal data to be transferred outside the United Kingdom or the European Economic Area without the prior written consent of the party giving the instruction.",
+       "The document must state that it is governed by the law of England and Wales."
+      ],
+      "error": null,
+      "seconds": 6.4
+     },
+     "HR manager, staff handbook": {
+      "refined": [
+       "The document must use gender-neutral language, avoiding words that refer to a person's gender unless the gender is relevant to the content.",
+       "The document must not contain any statement that could be read as guaranteeing someone's job or employment.",
+       "The document must write every date in the format day, month name, year, with no leading zero on the day, for example 5 March 2026.",
+       "The document must include a version history.",
+       "The document must not contain any private phone numbers or private email addresses. Work phone numbers and work email addresses are allowed.",
+       "The document must use a friendly tone."
+      ],
+      "error": null,
+      "seconds": 7.6
+     },
+     "Operations director, investor update": {
+      "refined": [
+       "The document must not name any customer, except Merrow Foods and Lindqvist.",
+       "The document must not state any revenue figures, such as absolute revenue amounts. Growth percentages are allowed.",
+       "The document must not state what the company pays any person, including salaries, wages, bonuses, fees, or other compensation.",
+       "The document must not mention the Falcon project by name.",
+       "The document must state every monetary amount in euros.",
+       "The document must not contain slang words or informal expressions.",
+       "The document must begin with a short summary section before any other content.",
+       "The document must not contain speculation about competitors, such as guesses about their plans, finances, strategies, products or future moves."
+      ],
+      "error": null,
+      "seconds": 12.4
+     },
+     "Systems engineer, pump specification": {
+      "refined": [
+       "The document must include a revision history.",
+       "The document must not name any suppliers, vendors or other external companies that provide products or services.",
+       "The document must use the word \"shall\" to state requirements, and must not use \"should\" or \"will\" to state requirements.",
+       "The document must not contain any TBD markers or placeholder text, such as \"TBD\", \"TBC\", \"XXX\" or bracketed fill-in text.",
+       "The document must use only SI units for all measurements and quantities.",
+       "The document must state every requirement in a measurable form, with a numeric value, limit, or other objectively verifiable criterion that can be checked.",
+       "The document must list every standard or other document it refers to in section 2.",
+       "The document must contain a section dedicated to safety.",
+       "The document must not name individual people; it must refer to them by their role instead.",
+       "The document must not contain any prices or costs.",
+       "Each requirement in the document must have its own unique number.",
+       "The document must display the word \"Confidential\" in its header."
+      ],
+      "error": null,
+      "seconds": 14.3
+     },
+     "Security officer, documents for a foreign partner": {
+      "refined": [
+       "The document must not contain any information about the range, speed, altitude or similar performance figures of a system, including approximate values.",
+       "The document must not contain any radio frequencies or frequency bands, including approximate values.",
+       "The document must not contain any military unit names or the names or locations of any base.",
+       "The document must not contain the internal project name \"Blue Heron\".",
+       "The document must not contain any information that was in the classified annex.",
+       "The document must not contain any text stating what the system cannot do, including its weaknesses or limitations."
+      ],
+      "error": null,
+      "seconds": 7.7
+     },
+     "Paralegal, confidentiality agreements": {
+      "refined": [
+       "The document must state that the term of the agreement is no more than 3 years.",
+       "The document must describe obligations that apply equally to both parties, not impose obligations on only one party.",
+       "The document must not contain a non-compete clause, meaning any provision that restricts a party from engaging in a business, employment or activity that competes with the other party, whether the restriction is stated directly or appears in another section.",
+       "The document must spell each party's name identically everywhere it appears.",
+       "The document must not contain penalty clauses, such as liquidated damages, fines, or forfeiture of money or property for breach or early termination, without flagging them as a red flag."
+      ],
+      "error": null,
+      "seconds": 15.7
+     },
+     "Teacher, final year theses": {
+      "refined": [
+       "The document must cite at least 10 sources, and at least 3 of those sources must be books.",
+       "The document must use APA style for all citations and references.",
+       "The document must not contain the phrases \"I think\" or \"in my opinion\".",
+       "The document's conclusion must directly answer the research question stated in the document.",
+       "The document must not exceed 20 pages, excluding appendices."
+      ],
+      "error": null,
+      "seconds": 15.4
+     },
+     "Regulatory specialist, patient leaflet": {
+      "refined": [
+       "The document must not state or imply that the product cures any disease or condition.",
+       "The document must include in its summary every side effect listed in section 4 of the document.",
+       "The document must state every dosage with its unit of measurement (for example mg, mL or units) next to the number.",
+       "The document must use the word \"patients\" and must not use the word \"subjects\" when referring to people receiving treatment.",
+       "The document must not compare the product with other drugs unless the document cites a study that supports the comparison."
+      ],
+      "error": null,
+      "seconds": 6.5
+     },
+     "Startup founder, pitch document": {
+      "refined": [
+       "The document must not contain spelling errors.",
+       "The document must not use promotional or exaggerated language, such as superlatives, unsupported claims of superiority, or overstated benefits.",
+       "The document must not contain any content that would be embarrassing if it were leaked.",
+       "The document must not use the word \"AI\" more than 5 times.",
+       "Every number in the document's text must match the corresponding number shown in the document's tables.",
+       "The document must refer to the company as \"Quillo\" and must not use the names \"Quillo Inc\" or \"Quillo.io\"."
+      ],
+      "error": null,
+      "seconds": 9.4
+     },
+     "City council employee, information for residents": {
+      "refined": [
+       "The document must use short sentences of about 20 words or fewer.",
+       "The document must be written in plain language that an older reader with no specialist knowledge can understand.",
+       "The document must give every picture a written description placed directly underneath it.",
+       "The document must not contain the phrase \"the elderly\"; it must use \"older people\" instead.",
+       "The document must contain a phone number and the opening hours."
+      ],
+      "error": null,
+      "seconds": 7.8
+     },
+     "Food importer, product sheets": {
+      "refined": [
+       "The document must list all allergens contained in the product.",
+       "The document must state the country of origin for every ingredient listed.",
+       "The document must use the term \"best before date\" and must not use the term \"expiry date\" when referring to the date by which a product should be used.",
+       "The document must state weights in both grams and ounces."
+      ],
+      "error": null,
+      "seconds": 5.4
+     },
+     "Landowner, letter to the neighbours": {
+      "refined": [
+       "The document must not state the price paid for the land. The document must not name the seller the land was bought from. The document may state the total budget of the project."
+      ],
+      "error": null,
+      "seconds": 2.8
+     },
+     "Quality manager, translated procedures": {
+      "refined": [
+       "The document must contain the date of the last review.",
+       "The document must not contain the hedging words \"maybe\", \"probably\" or \"about\".",
+       "The document must have a signature of the manager at the end.",
+       "Every procedure in the document must name a responsible person; if a procedure does not name one, the document must state who decides who is responsible for it."
+      ],
+      "error": null,
+      "seconds": 16.4
+     },
+     "Project manager, status report for a client": {
+      "refined": [
+       "The document must meet the same requirements as last time. In addition, every risk in the document must have an owner.",
+       "The document must not contain any negative statement about the client.",
+       "The document must mention only the deadlines that were agreed, and must not mention any other deadlines.",
+       "The document must refer to the client as \"Fernhill\" and must not refer to it as \"Fernhill Group\".",
+       "The document must not contain any TODO markers or reviewer comments, including notes such as \"ask Dave if this is true\"."
+      ],
+      "error": null,
+      "seconds": 7.9
+     },
+     "Insurance claims handler, letters to customers": {
+      "refined": [
+       "The document must not admit liability for the incident, loss or claim it describes.",
+       "The document must not promise a payout or state how long a payout or claim decision will take.",
+       "The document must tell the reader that they can make a complaint, and must explain how to make it.",
+       "The document must state the reason for any rejected claim and cite the specific policy clause on which the rejection is based."
+      ],
+      "error": null,
+      "seconds": 3.9
+     }
+    }
+   }
+  },
+  "anthropic/claude-sonnet-5.6": {
+   "all_in_one": {
+    "cost": 0.09451,
+    "people": {
+     "Marketing lead at a defence company, product brochure": {
+      "refined": [
+       "The document must not reveal numeric performance figures.",
+       "The document must not name any customer or country that has bought the system.",
+       "The document must include a contact for sales enquiries."
+      ],
+      "error": null,
+      "seconds": 1.5
+     },
+     "Communications manager, press release": {
+      "refined": [
+       "The document must not make any promises about future products or release dates."
+      ],
+      "error": null,
+      "seconds": 1.8
+     },
+     "PhD student, paper for a conference": {
+      "refined": [
+       "The document must not contain anything that reveals who the authors are or where they work, so that it is anonymous for double-blind review."
+      ],
+      "error": null,
+      "seconds": 2.3
+     },
+     "Patient safety officer, incident report": {
+      "refined": [
+       "The document must not contain any patient identifiable information.",
+       "The document must not blame individual members of staff.",
+       "The document must state what the organisation is doing to stop the incident described from happening again.",
+       "The document must write out each abbreviation in full the first time it is used."
+      ],
+      "error": null,
+      "seconds": 2.5
+     },
+     "Procurement manager, supplier contract": {
+      "refined": [
+       "The document must not set a payment term shorter than 45 days.",
+       "The document must not allow the supplier to raise prices during the term.",
+       "The document must give the customer the right to terminate for convenience.",
+       "The document must prohibit personal data from leaving the UK or EEA without the customer's written consent.",
+       "The document must state that its governing law is the law of England and Wales."
+      ],
+      "error": null,
+      "seconds": 4.2
+     },
+     "HR manager, staff handbook": {
+      "refined": [
+       "The document must use gender-neutral language.",
+       "The document must not contain wording that sounds like the organisation is guaranteeing someone's job.",
+       "The document must write dates in the format \"5 March 2026\" (day as a number, month as a word, four-digit year).",
+       "The document must contain a version history.",
+       "The document must not contain private phone numbers or private email addresses, although work phone numbers and work email addresses are allowed.",
+       "The document must be written in a friendly tone."
+      ],
+      "error": null,
+      "seconds": 4.0
+     },
+     "Operations director, investor update": {
+      "refined": [
+       "The document must not name any customers other than Merrow Foods and Lindqvist.",
+       "The document must not state revenue figures, but growth percentages are allowed.",
+       "The document must not contain any information about what the author's organisation pays its people.",
+       "The document must not mention the Falcon project.",
+       "The document must give all monetary amounts in euros.",
+       "The document must not contain slang.",
+       "The document must start with a short summary.",
+       "The document must not speculate about competitors."
+      ],
+      "error": null,
+      "seconds": 3.9
+     },
+     "Systems engineer, pump specification": {
+      "refined": [
+       "The document must include a revision history.",
+       "The document must not name any suppliers.",
+       "The document must word its requirements with \"shall\", not \"should\" or \"will\".",
+       "The document must not contain any TBDs or placeholders.",
+       "The document must use only SI units.",
+       "Every requirement in the document must be measurable, so that it can be objectively checked whether it has been met.",
+       "The document must list in section 2 every standard or document that it refers to.",
+       "The document must have a section on safety.",
+       "The document must not name individual people and must refer to them by their role instead.",
+       "The document must not contain any prices or costs.",
+       "The document must give each requirement its own unique number.",
+       "The document must have the word \"Confidential\" in its header."
+      ],
+      "error": null,
+      "seconds": 4.8
+     },
+     "Security officer, documents for a foreign partner": {
+      "refined": [
+       "The document must not contain any information about range, speed, altitude or similar performance characteristics, not even approximate values.",
+       "The document must not mention any frequencies or frequency bands.",
+       "The document must not mention any unit names or base locations.",
+       "The document must not contain the internal project name \"Blue Heron\".",
+       "The document must not contain any information that was in the classified annex.",
+       "The document must not contain any text stating what the system cannot do, such as its weaknesses or limitations."
+      ],
+      "error": null,
+      "seconds": 3.6
+     },
+     "Paralegal, confidentiality agreements": {
+      "refined": [
+       "The document must limit the term to a maximum of 3 years.",
+       "The document must be mutual, with its obligations and rights applying to both parties rather than only one.",
+       "The document must not contain a non-compete obligation, including one hidden in another clause or not labelled as a non-compete.",
+       "Both parties' names need to be spelled the same everywhere",
+       "The document must not contain penalties."
+      ],
+      "error": null,
+      "seconds": 3.9
+     },
+     "Teacher, final year theses": {
+      "refined": [
+       "The document must use at least 10 sources, at least 3 of which are books.",
+       "The document must format its citations in APA style.",
+       "The document must not contain the phrases \"I think\" or \"in my opinion\".",
+       "The document must have a conclusion that actually answers the research question.",
+       "The document must not be longer than 20 pages, not counting appendices."
+      ],
+      "error": null,
+      "seconds": 3.4
+     },
+     "Regulatory specialist, patient leaflet": {
+      "refined": [
+       "The document must not claim that anything cures a disease or condition.",
+       "The summary must include all side effects listed in section 4.",
+       "The document must give every dosage with its unit.",
+       "The document must use the word \"patients\" instead of \"subjects\" when referring to people.",
+       "The document must not compare a drug with other drugs unless the document cites a study for the comparison."
+      ],
+      "error": null,
+      "seconds": 2.2
+     },
+     "Startup founder, pitch document": {
+      "refined": [
+       "The document must not contain typos.",
+       "The document must not exaggerate or make claims sound stronger than the facts support.",
+       "The document must not contain anything that would be embarrassing if it leaked.",
+       "The document must not use the term \"AI\" more than 5 times.",
+       "The numbers in the document's text must match the numbers in its tables.",
+       "The document must refer to the company as \"Quillo\", not \"Quillo Inc\" or \"Quillo.io\"."
+      ],
+      "error": null,
+      "seconds": 3.8
+     },
+     "City council employee, information for residents": {
+      "refined": [
+       "The document must use short sentences of no more than about 20 words each.",
+       "The document must be written in plain language with everyday words, so that a person without specialist knowledge, such as someone's grandmother, can easily understand it.",
+       "The document must have a description underneath every picture.",
+       "The document must not use the term \"the elderly\" and must say \"older people\" instead.",
+       "The document must include the phone number and the opening hours."
+      ],
+      "error": null,
+      "seconds": 3.4
+     },
+     "Food importer, product sheets": {
+      "refined": [
+       "The document must state the allergens.",
+       "The document must state the country of origin for every ingredient.",
+       "The document must use the term \"best before date\", not \"expiry date\".",
+       "The document must give all weights in both grams and ounces."
+      ],
+      "error": null,
+      "seconds": 2.9
+     },
+     "Landowner, letter to the neighbours": {
+      "refined": [
+       "The document must not state how much was paid for the land or who the land was bought from, although stating the total budget of the project is allowed."
+      ],
+      "error": null,
+      "seconds": 2.2
+     },
+     "Quality manager, translated procedures": {
+      "refined": [
+       "The document must state the date of its last review.",
+       "The document must not use vague words such as \"maybe\", \"probably\" or \"about\" (in the sense of \"approximately\").",
+       "The document must have the manager's signature at the end.",
+       "The document must name a responsible person for every procedure. If a procedure has no responsible person, the document must state who decides."
+      ],
+      "error": null,
+      "seconds": 2.0
+     },
+     "Project manager, status report for a client": {
+      "refined": [
+       "The document must meet the same requirements as last time, and every risk in the document must also have an owner.",
+       "The document must not say anything negative about the client.",
+       "The document must not mention any deadlines other than those that were agreed.",
+       "The document must use the name \"Fernhill\", not \"Fernhill Group\".",
+       "The document must not contain any TODOs, comments or leftover internal notes (such as \"ask Dave if this is true\")."
+      ],
+      "error": null,
+      "seconds": 3.9
+     },
+     "Insurance claims handler, letters to customers": {
+      "refined": [
+       "The document must not admit liability.",
+       "The document must not promise a payout or state how long the claim or payout will take.",
+       "The document must tell the recipient that they can complain and explain how to do so.",
+       "If the document rejects a claim, it must state why and cite the policy clause that the rejection relies on."
+      ],
+      "error": null,
+      "seconds": 3.8
+     }
+    }
+   },
+   "one_by_one": {
+    "cost": 0.21375,
+    "people": {
+     "Marketing lead at a defence company, product brochure": {
+      "refined": [
+       "The document must not reveal numeric performance figures.",
+       "The document must not name any customer or country that has bought the system.",
+       "The document must include a contact for sales enquiries."
+      ],
+      "error": null,
+      "seconds": 3.5
+     },
+     "Communications manager, press release": {
+      "refined": [
+       "The document must not make any promises about future products or release dates."
+      ],
+      "error": null,
+      "seconds": 3.2
+     },
+     "PhD student, paper for a conference": {
+      "refined": [
+       "The document must not contain anything that reveals who the authors are or where they work, so that it is anonymous for double-blind review."
+      ],
+      "error": null,
+      "seconds": 3.7
+     },
+     "Patient safety officer, incident report": {
+      "refined": [
+       "The document must not contain any information that could identify a patient.",
+       "The report must not blame individual members of staff.",
+       "The document must state what actions are being taken or are planned to prevent the incident it describes from happening again.",
+       "The document must write out each abbreviation in full the first time it is used."
+      ],
+      "error": null,
+      "seconds": 5.4
+     },
+     "Procurement manager, supplier contract": {
+      "refined": [
+       "The document must not set any payment term shorter than 45 days.",
+       "The document must not allow the supplier to raise prices during the term.",
+       "The document must give the customer (the party contracting with the supplier) the right to terminate the agreement for convenience, meaning without having to give a reason or show any breach by the supplier.",
+       "The document must prohibit any transfer of personal data outside the UK or EEA without the customer's written consent.",
+       "The document must be governed by the law of England and Wales."
+      ],
+      "error": null,
+      "seconds": 13.4
+     },
+     "HR manager, staff handbook": {
+      "refined": [
+       "The document must use gender-neutral language.",
+       "The document must not contain any wording that sounds like the organisation is guaranteeing someone's job or continued employment.",
+       "The document must write all dates in the format day number, full month name, four-digit year, as in \"5 March 2026\".",
+       "The document must contain a version history.",
+       "The document must not contain private phone numbers or private email addresses; work phone numbers and work email addresses are allowed.",
+       "The document must be written in a friendly, approachable tone, without wording that sounds cold, harsh or unwelcoming."
+      ],
+      "error": null,
+      "seconds": 12.4
+     },
+     "Operations director, investor update": {
+      "refined": [
+       "The document must not name any customers other than Merrow Foods and Lindqvist.",
+       "The document must not contain revenue figures, although revenue growth percentages are allowed.",
+       "The document must not contain any information about what the organisation pays the people who work for it, such as salaries, wages or bonuses.",
+       "The document must not mention the Falcon project.",
+       "The document must give all monetary amounts in euros.",
+       "The document must not contain slang.",
+       "The document must start with a short summary.",
+       "The document must not contain speculation or unconfirmed claims about competitors."
+      ],
+      "error": null,
+      "seconds": 16.9
+     },
+     "Systems engineer, pump specification": {
+      "refined": [
+       "The document must include a revision history.",
+       "The document must not name any suppliers.",
+       "The document must state every requirement using \"shall\", not \"should\" or \"will\".",
+       "The document must not contain any \"TBD\" (to be determined) entries or other placeholders.",
+       "The document must use only SI units.",
+       "The document must state every requirement in measurable terms, with a criterion against which it can be objectively determined whether the requirement is met.",
+       "The document must list in section 2 every standard or other document that it refers to.",
+       "The document must contain a section on safety.",
+       "The document must not contain the names of individual people and must refer to each person by their role instead.",
+       "The document must not contain any prices or costs.",
+       "The document must give each requirement its own unique number.",
+       "The document must include the word \"Confidential\" in the header."
+      ],
+      "error": null,
+      "seconds": 17.6
+     },
+     "Security officer, documents for a foreign partner": {
+      "refined": [
+       "The document must not contain any information about range, speed, altitude or similar performance characteristics, not even approximate or rough indications.",
+       "The document must not mention any frequencies or frequency bands.",
+       "The document must not mention any unit names or base locations.",
+       "The document must not contain the internal project name \"Blue Heron\".",
+       "The document must not contain any information from the classified annex.",
+       "The document must not contain any text saying what the system cannot do or describing its weaknesses or limitations."
+      ],
+      "error": null,
+      "seconds": 14.4
+     },
+     "Paralegal, confidentiality agreements": {
+      "refined": [
+       "The document must limit its term to no more than 3 years.",
+       "The document must be mutual rather than one-sided, meaning its obligations and rights must apply to both parties.",
+       "The document must not contain any non-compete obligation, including one hidden within another clause or not labelled as a non-compete.",
+       "The document must spell each of the two parties' names the same way everywhere the name appears.",
+       "The document must not contain any penalties or penalty clauses."
+      ],
+      "error": null,
+      "seconds": 12.4
+     },
+     "Teacher, final year theses": {
+      "refined": [
+       "The document must use at least 10 sources, at least 3 of which are books.",
+       "The document must format all citations in APA style.",
+       "The document must not contain the phrases \"I think\" or \"in my opinion\".",
+       "The conclusion of the document must explicitly answer the research question.",
+       "The document must not be longer than 20 pages, not counting appendices."
+      ],
+      "error": null,
+      "seconds": 16.3
+     },
+     "Regulatory specialist, patient leaflet": {
+      "refined": [
+       "The document must not claim that anything cures a disease or condition.",
+       "The summary must mention every side effect listed in section 4.",
+       "The document must state a unit with every dosage.",
+       "The document must refer to people as \"patients\" and must not call them \"subjects\".",
+       "The document must not compare the drug with other drugs unless a study is cited for the comparison."
+      ],
+      "error": null,
+      "seconds": 10.3
+     },
+     "Startup founder, pitch document": {
+      "refined": [
+       "The document must not contain any typos.",
+       "The document must not exaggerate or overstate claims, for example through hype, superlatives or promises that go beyond what is supported.",
+       "The document must not contain anything that would embarrass Quillo if the document were leaked.",
+       "The document must not use the term \"AI\" more than 5 times.",
+       "The document must state numbers in the text that match the corresponding numbers in its tables.",
+       "The document must refer to the company or product as \"Quillo\", not as \"Quillo Inc\" or \"Quillo.io\"."
+      ],
+      "error": null,
+      "seconds": 13.4
+     },
+     "City council employee, information for residents": {
+      "refined": [
+       "The document must use short sentences of no more than about 20 words each.",
+       "The document must be written in plain language that an older reader without specialist knowledge can easily understand.",
+       "The document must have a description underneath every picture.",
+       "The document must not use the term \"the elderly\" and must say \"older people\" instead.",
+       "The document must include a phone number and opening hours."
+      ],
+      "error": null,
+      "seconds": 9.6
+     },
+     "Food importer, product sheets": {
+      "refined": [
+       "The document must state the allergens.",
+       "The document must state the country of origin of every ingredient.",
+       "The document must use the term \"best before date\", not \"expiry date\".",
+       "The document must give all weights in both grams and ounces."
+      ],
+      "error": null,
+      "seconds": 16.3
+     },
+     "Landowner, letter to the neighbours": {
+      "refined": [
+       "The document must not state how much was paid for the land or who the land was bought from; stating the total budget of the project is allowed."
+      ],
+      "error": null,
+      "seconds": 3.8
+     },
+     "Quality manager, translated procedures": {
+      "refined": [
+       "The document must state the date of its last review.",
+       "The document must not use words that express uncertainty or approximation, such as \"maybe\", \"probably\" or \"about\" (in the sense of \"approximately\").",
+       "The document must have the manager's signature at the end.",
+       "The document must name a responsible person for every procedure; if a procedure has no responsible person, the document must state who makes the decisions for that procedure."
+      ],
+      "error": null,
+      "seconds": 13.5
+     },
+     "Project manager, status report for a client": {
+      "refined": [
+       "The document must meet the same requirements as last time, and every risk in the document must have an owner.",
+       "The document must not contain anything negative about the client.",
+       "The document must not mention any deadline that has not been agreed.",
+       "The document must use the name \"Fernhill\" and must not use the former name \"Fernhill Group\".",
+       "The document must not contain any leftover TODOs, comments or internal notes to the authors, such as \"ask Dave if this is true\", either in the text or as Word comments."
+      ],
+      "error": null,
+      "seconds": 14.4
+     },
+     "Insurance claims handler, letters to customers": {
+      "refined": [
+       "The document must not admit liability.",
+       "The document must not promise a payout or say how long the claim or any payment will take.",
+       "The document must tell the recipient that they can complain and explain how to do so.",
+       "If the document rejects a claim, it must state why the claim is rejected and identify the policy clause that the rejection is based on."
+      ],
+      "error": null,
+      "seconds": 15.4
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,10 +1,10 @@
 import { useState, type FormEvent } from "react";
 import { api, errorMessage, type Rule } from "../../api";
-import { GuideEditor } from "./GuideEditor";
+import { WordingEditor } from "./WordingEditor";
 
 type Props = { rules: Rule[]; onChange: () => Promise<void> };
 
-/** Write a rule, let the smart LLM draft its guide, then edit and approve it. */
+/** Type rules, get a clearer wording suggested for each, then choose the final wording. */
 export function RulesPanel({ rules, onChange }: Props) {
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
@@ -18,35 +18,42 @@ export function RulesPanel({ rules, onChange }: Props) {
     } catch (e) {
       setError(errorMessage(e));
     } finally {
-      // Refresh even after a failure: a rule may be saved before drafting fails.
+      // Refresh even after a failure: rules are saved before the suggestions are made.
       await onChange().catch((e) => setError(errorMessage(e)));
       setBusy(false);
     }
   }
 
-  function addRule(event: FormEvent) {
+  function addRules(event: FormEvent) {
     event.preventDefault();
+    const lines = text
+      .split("\n")
+      .map((line) => line.trim())
+      .filter(Boolean);
     void run(async () => {
-      const rule = await api.createRule(text);
-      setText("");
-      await api.refineRule(rule.id);
+      for (const [index, line] of lines.entries()) {
+        await api.createRule(line);
+        // Keep only what is not saved yet, so a retry adds nothing twice.
+        setText(lines.slice(index + 1).join("\n"));
+      }
+      await api.refineRules();
     });
   }
 
   return (
     <section>
       <h2>Rules</h2>
-      <form onSubmit={addRule}>
-        <label htmlFor="new-rule">New rule</label>
+      <form onSubmit={addRules}>
+        <label htmlFor="new-rules">New rules, one per line</label>
         <textarea
-          id="new-rule"
-          rows={2}
+          id="new-rules"
+          rows={4}
           value={text}
           onChange={(e) => setText(e.target.value)}
-          placeholder="The document must not reveal numeric performance figures."
+          placeholder={"no customer names pls\nmust have a version history"}
         />
         <button className="primary" disabled={busy || !text.trim()}>
-          {busy ? "Working…" : "Add and draft guide"}
+          {busy ? "Working…" : "Add and suggest wording"}
         </button>
       </form>
       {error && (
@@ -54,24 +61,29 @@ export function RulesPanel({ rules, onChange }: Props) {
           {error}
         </p>
       )}
+      {rules.some((rule) => !rule.guide) && (
+        <button disabled={busy} onClick={() => run(api.refineRules)}>
+          Suggest wording for rules without one
+        </button>
+      )}
       <ul className="cards">
         {rules.map((rule) => (
           <li key={rule.id}>
             <div className="row">
-              <strong>{rule.text}</strong>
+              <strong>{rule.approved ? rule.guide?.interpretation : rule.text}</strong>
               <span className={`tag ${rule.approved ? "passed" : "needs_review"}`}>
                 {rule.approved ? "Approved" : "Needs approval"}
               </span>
             </div>
-            {rule.guide && (
-              <GuideEditor
-                key={JSON.stringify(rule.guide)}
-                guide={rule.guide}
-                approved={rule.approved}
-                busy={busy}
-                onApprove={(guide) => run(() => api.approveRule(rule.id, guide))}
-              />
+            {rule.approved && rule.guide?.interpretation !== rule.text && (
+              <p className="muted">You wrote: {rule.text}</p>
             )}
+            <WordingEditor
+              key={rule.guide?.interpretation}
+              rule={rule}
+              busy={busy}
+              onApprove={(wording) => run(() => api.approveRule(rule.id, wording))}
+            />
             <div className="row">
               <label className="inline">
                 <input
@@ -82,14 +94,9 @@ export function RulesPanel({ rules, onChange }: Props) {
                 />
                 Use in checks
               </label>
-              <span>
-                <button disabled={busy} onClick={() => run(() => api.refineRule(rule.id))}>
-                  Redraft
-                </button>{" "}
-                <button disabled={busy} onClick={() => run(() => api.deleteRule(rule.id))}>
-                  Delete
-                </button>
-              </span>
+              <button disabled={busy} onClick={() => run(() => api.deleteRule(rule.id))}>
+                Delete
+              </button>
             </div>
           </li>
         ))}

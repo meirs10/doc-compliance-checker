@@ -15,9 +15,12 @@
    - The small LLM checks every chunk against every rule and returns the IDs of blocks that might break it, even at low confidence.
    - Merge duplicates caused by the overlap and set `candidate_count`.
    - Look up the original blocks by ID and send them, with the surrounding text, to the smart LLM.
-   - `passage` rules: judge the candidates. `document` rules: collect the evidence from all chunks, then judge it together in one call.
+   - Rules carry no label for how they can be broken. "Must include a version history" is broken by something missing, so a rule must not pass only because no block was flagged.
 4. **Verdicts.** The smart LLM returns block ID, quote, explanation and whether it is sure. Sure becomes `confirmed`, unsure becomes `needs_review`, and a rejected candidate becomes `dismissed`.
-5. **Validate quotes.** Normalize spaces, quotation marks and dashes, then look for the quote in its block. If it is not there, set the finding to `needs_review` and say so. Never drop it: our own check must not hide a real violation.
+5. **Validate quotes.** Normalize spaces, quotation marks and dashes, then look for the quote in its block. If it is not there, search the other blocks:
+   - Found in exactly one: correct the block ID and keep the verdict.
+   - Found in several or none: set the finding to `needs_review` and say so. Never drop it: our own check must not hide a real violation.
+   - `missing` findings have no quote, so they skip this step.
 6. **Images.** For a finding in an `image` block, send the original picture from `images_dir` along with its text, because code cannot confirm what a picture shows.
 
 ## Failures
@@ -40,6 +43,6 @@ Extend `features/report` as needed, for example filtering by outcome and showing
 
 ## Done when
 
-- Tests with a fake LLM cover both paths, both scopes, a quote that does not match, and a failed or refused call.
+- Tests with a fake LLM cover both paths, a rule broken by something missing, a quote that does not match, a quote cited to the wrong block, and a failed or refused call.
 - With a real key, "The maximum detection range is 50 km" is flagged, and dates and section numbers are not.
 - The checks in `CLAUDE.md` pass.

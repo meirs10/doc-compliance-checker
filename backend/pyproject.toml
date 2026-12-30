@@ -24,7 +24,7 @@ package = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["."]
+pythonpath = [".", "../.claude/skills/check-document/scripts"]
 
 [tool.ruff]
 line-length = 100

@@ -11,7 +11,7 @@ from evals.verdict.score import lower_bound, outcomes, score, sign_test
 def make_case(labels: list[dict], expected: str = "violated") -> Case:
     blocks = [Block(id=f"b{n}", kind="paragraph", text=f"text {n}") for n in range(5)]
     guide = RuleGuide(
-        interpretation="x", scope="passage", counts=[], does_not_count=[], tricky_examples=[]
+        interpretation="x", counts=[], does_not_count=[], tricky_examples=[]
     )
     return Case(
         document=ParsedDocument(id="d", filename="d", blocks=blocks, token_count=5),

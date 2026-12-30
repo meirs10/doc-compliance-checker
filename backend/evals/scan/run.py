@@ -102,7 +102,6 @@ def smoke_case() -> Case:
     blocks = [Block(id=f"b{n}", kind="paragraph", text=text) for n, text in enumerate(texts, 1)]
     guide = RuleGuide(
         interpretation="Do not state how fast, far or strong the product is.",
-        scope="passage",
         counts=[],
         does_not_count=[],
         tricky_examples=[],

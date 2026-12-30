@@ -25,3 +25,7 @@
 | Text deleted with tracked changes gives a warning and is not judged | It can still be read by anyone who opens the file, but it is not part of the current text. | Judging it; ignoring it. |
 | The first table row is taken as the header | A bare "50" is useless without "Range (km)", while a wrong guess only repeats some text. The exception is a two-column table that starts with a value, such as "Range, 50 km". | Trusting Word's header setting, which is rarely set. |
 | Polling once a second for progress | Simple to build and explain. | Server-sent events. |
+| In the Agent Skill, the agent is the judge | The skill has to work in any standard agent, without our app, server or key. The agent is already a strong model. | A skill that calls the app. |
+| The skill contains copies of the DOCX reader, and a test compares them | The folder has to work on its own, and exact copies of one source cannot drift apart unnoticed. | Importing from `backend`, which works only inside this repo; a separate, simpler reader, which would miss content. |
+| The agent writes one answer file per part, with an entry for every rule | Code can then see what was not answered. Asked only for a final list, an agent could skip a part unnoticed. | One list of findings at the end. |
+| In the skill, only the answer about the whole document may say that something is missing | One part cannot show it, and would report it falsely. | Allowing it in every part. |

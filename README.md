@@ -14,7 +14,8 @@ The app runs end to end, but two components still return labelled sample data. D
 | DOCX handling, including images | `backend/app/documents` | Built and unit tested; not yet tried on a real document or with a real vision model | [2-documents](docs/sessions/2-documents.md) |
 | Judging logic | `backend/app/judging`, `frontend/src/features/report` | Placeholder | [3-judging](docs/sessions/3-judging.md) |
 | API, storage, LLM client, run handling, UI shell | `backend/app`, `frontend/src` | Working; LLM client not yet tried with a real key | |
-| Evaluation, Agent Skill | not created | Planned, after the three components | |
+| Agent Skill | `.claude/skills/check-document` | Working. In a first blind test, a fresh agent was given only the skill folder and a three-part document. It reported all 19 planted violations, two of them as potential problems, with two false alarms, both potential. Not yet tried on long documents or loaded by name in a fresh session | |
+| Evaluation | not created | Planned, after the three components | |
 
 ## Architecture
 
@@ -92,6 +93,17 @@ All settings live in `.env`; see [.env.example](.env.example).
 | `DIRECT_PATH_MAX_TOKENS` | `10000` | Size limit of the direct path. A starting guess, to be tuned by evaluation |
 | `OPENROUTER_DATA_COLLECTION` | `deny` | Uses only providers that do not collect prompts |
 
+## Agent Skill
+
+The folder `.claude/skills/check-document` lets an AI agent check a document without this app. The agent itself is the judge, so no OpenRouter key is needed. Scripts read the DOCX file, look up every quote and decide the outcome: a rule passes only if there is an answer for every part of the document and every picture was looked at.
+
+- **In this repo**, Claude Code finds the skill by itself. Ask, for example: `Check brochure.docx: it must not reveal numeric performance figures.`
+- **Anywhere else**, copy the folder to where your agent looks for skills. For Claude Code that is `~/.claude/skills/`. The agent has to be able to run commands and look at pictures, and [uv](https://docs.astral.sh/uv/) must be installed.
+
+The results are saved in `compliance-checks/` in the folder the agent works in. `report.md` is the report.
+
+The skill contains copies of the DOCX reader, so that it works on its own. After changing one of the files listed in `backend/sync_skill.py`, run `uv run python sync_skill.py` in `backend`. A test fails if this is forgotten.
+
 ## Code map
 
 ```
@@ -111,6 +123,7 @@ frontend/src/
   api-types.ts    Generated from the backend; do not edit
   features/       rules, check (upload and history), report
 docs/             Decisions and session briefs
+.claude/skills/   Agent Skill
 ai-transcripts/   Exported AI conversations
 ```
 
@@ -163,7 +176,8 @@ After all three are merged: evaluation set, then the Agent Skill, then final che
 - EMF and WMF pictures cannot be read. One of them stops every rule from passing.
 - OCR reads Latin scripts, Chinese and Japanese. Other scripts come out as nonsense, so only the vision model covers them.
 - Files embedded in the document, such as a spreadsheet, are not opened. Numbers that Word generates for headings and lists are not part of the text.
-- Text is sent to OpenRouter and the model provider. Do not upload documents that may not leave your network.
+- The Agent Skill can prove that the agent gave an answer for every part, not that it read carefully.
+- Text is sent to OpenRouter and the model provider, or with the Agent Skill to the provider of the agent. Do not upload documents that may not leave your network.
 
 ## Before submitting
 

@@ -1,0 +1,1474 @@
+{
+ "name": "threat-simulator-maintenance",
+ "token_count": 10066,
+ "blocks": [
+  {
+   "id": "b1",
+   "kind": "text_box",
+   "text": "DRAFT",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b2",
+   "kind": "paragraph",
+   "text": "STATEMENT OF WORK FOR",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b3",
+   "kind": "paragraph",
+   "text": "MAINTENANCE SUPPORT OF THE SYSTEMS AND SUBSYSTEMS FOR",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b4",
+   "kind": "paragraph",
+   "text": "THE ADVANCED MULTIPLE EMITTER SIMULATOR (AMES),",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b5",
+   "kind": "paragraph",
+   "text": "THE COMBAT ELECTROMAGNETIC ENVIRONMENT SIMULATORS (CEESIM), AND",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b6",
+   "kind": "paragraph",
+   "text": "THE RADIO FREQUENCY GENERATOR (RFGEN) SECTION OF THE NEXT-GENERATION ELECTRONIC WARFARE ENVIRONMENT GENERATOR (NEWEG)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b7",
+   "kind": "paragraph",
+   "text": "02/12/2020",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b8",
+   "kind": "paragraph",
+   "text": "1.0 SCOPE:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b9",
+   "kind": "paragraph",
+   "text": "This Statement of Work (SOW) defines the effort required for maintenance support of the Advanced Multiple Emitter Simulator (AMES), the Combat Electromagnetic Environment Simulator (CEESIM) systems and subsystems, and the Radio Frequency Generator (RFGEN) section of the Next Electronic Warfare Electronic Generator (NEWEG). The requirement is for the Naval Air Warfare Center Weapons Division (NAWCWD) and its customers (including Foreign Military Sales (FMS), e.g. South Korea, Italy, Canada, and Finland).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b10",
+   "kind": "paragraph",
+   "text": "The AMES system for this effort includes AMES II, MicroAMES, and PicoAMES.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b11",
+   "kind": "paragraph",
+   "text": "The CEESIM systems for this effort are: 1) Verification and Validation System (VVS) CEESIM Radio Frequency (RF) Threat Simulator system that includes the Synchronization and Control System (SCS), Advanced Compact Signal Measurement System (ACSMS), and Environment Generation and Analysis (EGA) Workstations; and",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b12",
+   "kind": "paragraph",
+   "text": "2) Mission Emitter Development Station (MEDS) CEESIM RF Threat Simulator system that includes an EGA Workstation.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b13",
+   "kind": "paragraph",
+   "text": "The RFGEN section for this effort includes the RFGEN Threat System Simulator portion of the NEWEG.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b14",
+   "kind": "paragraph",
+   "text": "1.1 Introduction:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b15",
+   "kind": "paragraph",
+   "text": "This effort will provide scheduled preventive maintenance, remedial maintenance support on-site and at vendor location, system and software upgrade support on-site and at vendor location, on-call support, parts repair evaluation to include parts repair and/or replacement, CEESIM spare parts and training for hardware and software for the AMES and CEESIMs systems and sub-systems and RFGEN section cited above.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b16",
+   "kind": "paragraph",
+   "text": "1.2 Background:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b17",
+   "kind": "paragraph",
+   "text": "The purpose of this effort is to support dynamic, interactive environment simulation facilities to evaluate the effectiveness of Electronic Warfare (EW) equipment in support of hardware and software changes for deployed systems, and the developmental test and evaluation in the following laboratories:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b18",
+   "kind": "paragraph",
+   "text": "-Electronic Combat Simulation Evaluation Laboratory (ECSEL) and its FMS customers;",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b19",
+   "kind": "paragraph",
+   "text": "-Reprogramming Center West (RC West) Laboratory;",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b20",
+   "kind": "paragraph",
+   "text": "-United States Reprogramming Laboratory (USRL); and the",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b21",
+   "kind": "paragraph",
+   "text": "-Weapons Systems Support Laboratory (WSSL).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b22",
+   "kind": "paragraph",
+   "text": "The ECSEL provides a RF environment used in the development and integration of the onboard self-defensive EW systems used on tactical aircraft.  EW products are built and tested for their ability to warn the aircrew and protect the aircraft from radar guided missiles and anti-aircraft artillery.  RC West was established to support the F-35 capability.  RC West provides engineering support necessary to sustain airborne EW systems; support validation and integration of the systems performance and capabilities of all variants of the F-35; perform routine and emergency hardware and software updates to fielded EW systems in response to user requirements and changes in the EW threat.  The RC West Threat Simulator CEESIMs, VVS CEESIM and MEDS CEESIM, are assets that shall be used to execute, verify and validate radar emitter simulations for F-35 development and to provide RF stimulus to EW systems located in the RC West. The systems tested at NAWCWD are highly sophisticated EW systems that require an equally sophisticated threat generator system to simulate the electromagnetic environment in which they are designed to operate.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b23",
+   "kind": "paragraph",
+   "text": "The RC West Threat Simulator CEESIMs address the operational Mission Data (MD) reprogramming for the F-35 and the ability to perform mission data verification. The objective is for the F-35 customer base, including Foreign Military Sales (FMS) and partner nations as determined by the Joint Programming Office (JPO), to have a reprogramming capability for the development and sustainment of operational MD.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b24",
+   "kind": "paragraph",
+   "text": "The systems and subsystems cited in paragraph 1.0 are essential for simulations to support the missions of the Navy and its FMS customers. Therefore, it is critical that complete and timely maintenance support of this equipment is provided.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b25",
+   "kind": "paragraph",
+   "text": "The RFGEN originated from the same purpose and need for the AMES systems and CEESIM simulators. Amherst’s RFGEN is another RF Threat Simulator that was procured by Headquarters for Mugu based on the NEWEG architecture and IDD requirements being set by DOD standards. The original source of these systems bought EWIL several RFGEN’s in order to support several platforms weapon systems (EA18G, F35, etc.)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b26",
+   "kind": "paragraph",
+   "text": "2.0 APPLICABLE DOCUMENTS:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b27",
+   "kind": "table_row",
+   "text": "Document Number | Date | Title | Requirement or Guidance",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b28",
+   "kind": "table_row",
+   "text": "Document Number: DoD 5230.25 | Date: 18 Aug 1995 | Title: Withholding of Unclassified Technical Data from Public Disclosure | Requirement or Guidance: Guidance",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b29",
+   "kind": "table_row",
+   "text": "Document Number: GEIA-STD-0007 | Date: 4 August 2007 | Title: Logistics Product Data | Requirement or Guidance: Requirement",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b30",
+   "kind": "paragraph",
+   "text": "3.0 REQUIREMENTS:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b31",
+   "kind": "paragraph",
+   "text": "The Contractor shall perform the tasks described below for the systems and subsystems cited in paragraph 1.0, in accordance with present manufacturer specifications. The Contractor shall provide a Contractor’s Progress, Status and Management Report in accordance with (IAW) the Contractor’s Progress, Status and Management Report. (CDRL A001)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b32",
+   "kind": "paragraph",
+   "text": "3.1 Preventive Maintenance:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b33",
+   "kind": "paragraph",
+   "text": "3.1.1 The Contractor shall provide scheduled preventive maintenance. These visits will be scheduled at mutually agreed upon times. Preventive maintenance support shall include systems evaluation as well as software updates.  Should the equipment malfunction within a one-half (1/2) hour period of operation immediately following completion of scheduled preventive maintenance, the Contractor shall restore the equipment to operational condition.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b34",
+   "kind": "paragraph",
+   "text": "3.1.1.1 Each visit shall include a retest of the receiver drawers across the upper half of X-band, with the results recorded on the data sheet. Visits shall be made at a frequency of two per year for each site.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b35",
+   "kind": "paragraph",
+   "text": "3.1.2 The Contractor shall provide Preventive Maintenance data sheets that will state when Preventive Maintenance was performed, what work was accomplished, and what parts were replaced and/or repaired. (CDRL A002)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b36",
+   "kind": "paragraph",
+   "text": "3.2 Remedial Maintenance:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b37",
+   "kind": "paragraph",
+   "text": "3.2.1 The Contractor shall provide on-call support after telephone or email notification by the Contracting Officer Representative (COR) or TPOC that equipment is inoperative. The Contractor shall evaluate the inoperative equipment and inform the COR of the problem(s) with the equipment and the proposed solution with a time frame for repair, if repairable. (CDRL A003)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b38",
+   "kind": "paragraph",
+   "text": "3.2.1.1 If the fault stops a scheduled test, the Contractor shall begin remote diagnosis as soon as practicable. Outside working hours, call Dale Hutchens, who holds the laboratory keys.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b39",
+   "kind": "paragraph",
+   "text": "3.2.2 The Contractor shall make site visits to NAWCWD and NAWCWD customer's sites (including FMS customer’s sites) to assess the condition and perform on-site repairs, as required, no later than fifteen (15) working days after telephone or electronic mail (email) notification for remedial maintenance at Point Mugu and China Lake. Response time for other sites; i.e., FMS countries, shall be no later than 45 days after telephone or email notification, or as specified in task orders.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b40",
+   "kind": "paragraph",
+   "text": "3.2.3 The Contractor shall repair and/or replace failed assemblies and sub-assemblies as stated in the individual Task Orders (TO). All Beyond-Economical-Repair (BER) items will be reported to the Government when known by the Contractor. BER is the condition of a repairable item where the contractor estimates that the repair cost significantly exceeds 75% of its replacement value. The Contractor shall have 30 calendar days to notify the Government after receipt of the failed material stating whether they can repair the item or if the item is BER. The Contractor shall repair and/or replace defective software media or firmware for the aforementioned equipment as stated in the TO. (CDRL A003)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b41",
+   "kind": "paragraph",
+   "text": "3.2.4 The contractor shall notify the Government if the contractor receives a supplier quote that:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b42",
+   "kind": "list_item",
+   "text": "Has a substantial price increase- substantial price increase is defined as regular product lines by qualified suppliers for components or parts that is priced more than 15% (fifteen percent) or $10,000 (ten thousand) dollars, whichever is less, as compared to the prime contractor’s price estimate or the most recent verifiable historical record.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b43",
+   "kind": "paragraph",
+   "text": "and/or",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b44",
+   "kind": "list_item",
+   "text": "Has an unacceptable delivery schedule extension- Unacceptable delivery schedule extension is where time from order to delivery quoted by qualified suppliers for components or parts exceedsthe prime  contractor’s most recent verifiable historical records and shall cause contract delivery date delinquencies by 30 number of days. This includes delay attributable to Diminished Manufacturing Sources (DMS) (i.e. components or parts essential for the manufacture, repair or support of equipment that are no longer stocked or manufactured as a regular product lines by qualified suppliers).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b45",
+   "kind": "paragraph",
+   "text": "In considering the supplier quote, the contractor shall take into consideration supplier startup costs, cost and time to re-qualify other manufacturing sources, software upgrades and the feasibility of substituting parts meeting form, fit and function requirements.  Additionally, the prime contractor shall provide a recommendation on how to resolve the DMS issue.  Upon review of the issue and contractor’s recommendation, the Government will provide the contractor direction on how to proceed that may include further analysis of the supplier quote, or approval to proceed with the repair or replacement of parts/components, or to not continue and return the system. If the contractor learns that the Government technical direction will change the Terms & Conditions of the contract, the contractor shall notify the Contracting Officer.  The change(s) may be implement using FAR Clause 52.243-2 Changes-Cost-Reimbursement Alt II or other clauses deemed appropriate by the Contracting Officer.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b46",
+   "kind": "paragraph",
+   "text": "3.2.5 The Contractor shall provide upgrades specifically to parts of the AMES and CEESIM systems that are unrepairable.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b47",
+   "kind": "paragraph",
+   "text": "3.2.6 The Contractor shall ship and track all items that are sent for repair(s) to the destination defined in the task order.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b48",
+   "kind": "paragraph",
+   "text": "3.2.6.1 The Contractor shall confirm receipt of each item within 2 working days and shall return repaired items without undue delay.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b49",
+   "kind": "paragraph",
+   "text": "3.2.7 The Contractor shall provide a maintenance data sheet for each on-call Remedial Maintenance service call. (CDRL A002)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b50",
+   "kind": "paragraph",
+   "text": "3.2.8 The Contractor shall not exceed the Material Ceiling.  Once a requirement is known, the Contractor shall notify the CO and COR of the additional cost. See Materials Purchases under section 7.0 for additional material purchase requirements.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b51",
+   "kind": "paragraph",
+   "text": "3.3 Training:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b52",
+   "kind": "paragraph",
+   "text": "3.3.1 The Contractor shall provide detailed and system-unique training as defined in individual task orders.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b53",
+   "kind": "paragraph",
+   "text": "3.3.2 The Contractor shall provide training and training materials when hardware or software changes are required as defined in individual task orders. (CDRL A005)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b54",
+   "kind": "paragraph",
+   "text": "3.3.2.1 The first operator course will be held at the Finnish site. Later courses may be given remotely.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b55",
+   "kind": "paragraph",
+   "text": "3.3.3 The Contractor shall provide standard system operating procedures as defined in individual task orders. (CDRL A004)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b56",
+   "kind": "paragraph",
+   "text": "3.3.4 The Contractor shall develop an informal training package as defined in individual task orders. (CDRL A005)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b57",
+   "kind": "paragraph",
+   "text": "3.4 Testing Systems and Subsystems:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b58",
+   "kind": "paragraph",
+   "text": "3.4.1 The Contractor shall perform verification testing of the systems in the laboratory.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b59",
+   "kind": "paragraph",
+   "text": "3.4.2 The Contractor shall generate Acceptance Test Procedure (ATP) Reports as defined in individual task orders. (CDRL A006)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b60",
+   "kind": "paragraph",
+   "text": "3.4.3 The Contractor shall perform tests in accordance with Government-approved test procedures, where applicable.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b61",
+   "kind": "paragraph",
+   "text": "3.4.4 The Contractor shall perform pre-analysis of the resultant digital data, prepare data package, and distribute to the COR and TPOCs. (CDRL A002)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b62",
+   "kind": "paragraph",
+   "text": "3.5 System Specific:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b63",
+   "kind": "paragraph",
+   "text": "3.5.1 AMES II: The AMES II system contains a three-bay rack assembly consisting of two RF cabinets and one computer interface cabinet.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b64",
+   "kind": "paragraph",
+   "text": "3.5.1.1 The Contractor shall provide maintenance and repair of all components of the system except as listed below.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b65",
+   "kind": "paragraph",
+   "text": "(1) Digital Equipment Corporation (DEC) Computer (Non-DEC VME interface board is covered)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b66",
+   "kind": "paragraph",
+   "text": "(2) Associated computer equipment such as disk drives, digitizer board, monitor, graphics display, laser printer and mouse",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b67",
+   "kind": "paragraph",
+   "text": "(3) Frequency counter and power meter",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b68",
+   "kind": "paragraph",
+   "text": "3.5.1.2. MicroAMES: The MicroAMES systems contain a single rack consisting of RF and computer assemblies.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b69",
+   "kind": "paragraph",
+   "text": "3.5.1.2.1 The Contractor shall provide maintenance and repair of all components of these systems except as listed below:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b70",
+   "kind": "paragraph",
+   "text": "(1) DEC Alpha Computer (Non-DEC VME interface board is covered)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b71",
+   "kind": "paragraph",
+   "text": "(2) Associated computer equipment such as disk drives, digitizer board, monitor, graphics display, laser printer and mouse",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b72",
+   "kind": "paragraph",
+   "text": "(3) Frequency counter and power meter",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b73",
+   "kind": "paragraph",
+   "text": "3.5.1.3 PicoAMES: The PicoAMES systems are contained in a single VME bus rack mounted enclosure (20 x 19 x 24 inches) consisting of RF and computer assemblies. RF modules in the PicoAMES are 100% compatible with the AMES II RF modules. Each PicoAMES has three RF channels, standard PicoAMES type modules (VME 6U). The three modules in each are: One 0.5-2.0 GHz, one output port, +10 dBm (min) across the band, and two 2.0-18 GHZ, one output port each, +10 dBm (min) across the band.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b74",
+   "kind": "paragraph",
+   "text": "3.5.1.3.1 The Contractor shall provide spare parts, maintenance and repair of all components of these systems except as listed below.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b75",
+   "kind": "paragraph",
+   "text": "(1) Associated computer equipment such as disk drives, digitizer board, monitor, graphics display, laser printer and mouse",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b76",
+   "kind": "paragraph",
+   "text": "(2) Frequency counter and power meter",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b77",
+   "kind": "paragraph",
+   "text": "3.5.2 CEESIMS: The Contractor shall provide maintenance and repair of all components of the systems below:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b78",
+   "kind": "paragraph",
+   "text": "3.5.2.1 VVS CCESIM Radio Frequency Threat Simulator (RF Threat Simulator).  Support for the VVS shall include the Synchronizer Controller Subsystem (SCS), Advanced Compact Signal Measurement System (ACSMS) and Environment Generation and Analysis (EGA) Workstations (Qty3).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b79",
+   "kind": "paragraph",
+   "text": "3.5.2.2 MEDS CEESIM and the RF Simulator and EGA.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b80",
+   "kind": "paragraph",
+   "text": "3.5.3 RFGEN",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b81",
+   "kind": "paragraph",
+   "text": "3.5.3.1 The RFGEN is the RF Simulator (similar to AMES/CEESIM) that interfaces the Navy NEWEG designed system. The RFGEN transforms the commands from the Digital Generation (DGEN) subsystem into real-time RF pulses with proper emitter modulations in frequency, time, amplitude, Doppler and phase.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b82",
+   "kind": "paragraph",
+   "text": "3.5.3.2 The RFGEN system will cover the full band from 70 megahertz to 40 gigahertz, consisting of rack assemblies of RF and subcomponents.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b83",
+   "kind": "paragraph",
+   "text": "3.5.3.2.1 The oscillator drawer is tuned from just under nine to a little over ten gigahertz and shall be realigned at every visit. Impedance matching shall be checked on a Smith chart. Figure 1 shows an acceptable result.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b84",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nREF 0.0 dBm\nATTEN 10 dB\nMKR1 -18.4 dBm\nFreq\nSpan\nAmpl\nMarker\n[low confidence] H\nTrace\n[low confidence] HwwwwHMwWKN\n[low confidence] 44\n[low confidence] Wen4poremmaphamarmaaop\nSave\nCENTER 9.375 GHz\nSPAN 50 MHz\nRES BW 300 kHz\nSWEEP 20 ms\nText copied by the vision model:\nREF 0.0 dBm ATTEN 10 dB MKR1 -18.4 dBm\nFreq\nSpan\nAmpl\nMarker\nTrace\nSave\nCENTER 9.375 GHz SPAN 50 MHz\nRES BW 300 kHz SWEEP 20 ms\nDescription by the vision model:\nA screenshot of a digital spectrum analyzer or RF signal analyzer display.\n\n1. Layout and Controls:\n- The background is dark gray/black.\n- On the right side is a vertical column of six rounded gray rectangular buttons labeled: \"Freq\", \"Span\", \"Ampl\", \"Marker\", \"Trace\", and \"Save\".\n- In the center is a graticule grid composed of thin, dark green-gray lines, measuring 10 horizontal divisions wide by 8 vertical divisions high.\n\n2. Parameters and Text Displays:\n- Top line above the grid:\n  - Top left: reference level \"REF 0.0 dBm\"\n  - Top center: attenuation setting \"ATTEN 10 dB\"\n  - Top right: marker 1 reading \"MKR1 -18.4 dBm\"\n- Bottom section below the grid:\n  - Bottom left, first line: center frequency \"CENTER 9.375 GHz\"\n  - Bottom left, second line: resolution bandwidth \"RES BW 300 kHz\"\n  - Bottom right, first line: frequency span \"SPAN 50 MHz\"\n  - Bottom right, second line: sweep time \"SWEEP 20 ms\"\n\n3. Trace / Signal Waveform:\n- Plotted in bright yellow.\n- The baseline noise floor fluctuates near the bottom division of the screen (around 1 to 1.5 divisions above the bottom edge).\n- A prominent central carrier peak rises vertically along the center line (corresponding to the center frequency of 9.375 GHz), reaching an amplitude peak approximately 1.8 divisions below the reference level line (0.0 dBm), consistent with the marker readout of -18.4 dBm.\n- Two symmetric lower-amplitude side peaks (modulation sidebands or spurious emissions) appear on either side of the main peak, spaced approximately 1.5 divisions to the left and 1.5 divisions to the right of the center frequency (roughly 7.5 MHz away from center on each side given the 50 MHz total span across 10 divisions). Both side peaks reach approximately 3 divisions in height above the bottom grid line.\nThe readers disagree. Found only by OCR: 44, 4, HwwwwHMwWKN, Wen, poremmaphamarmaaop",
+   "section_path": [],
+   "image_id": "img1"
+  },
+  {
+   "id": "b85",
+   "kind": "paragraph",
+   "text": "Figure 1. Oscillator drawer after realignment",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b86",
+   "kind": "paragraph",
+   "text": "3.5.3.3 The contractor shall maintain and repair their proprietary system and shall be readily available to interface with the Next-Generation Electronic Warfare Environment Generator (NEWEG) system as well as comply with the NEWEG Program Office latest IDD version.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b87",
+   "kind": "paragraph",
+   "text": "4.0  REPORTS, DATA, AND OTHER DELIVERABLES",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b88",
+   "kind": "paragraph",
+   "text": "4.1 Contract Data Requirements List: In performance of the support identified in this PWS, the contractor shall deliver reports, data, and other documentation in accordance with the applicable Contract Data Requirements List (CDRL) deliverables. All software and documentation developed and delivered under this contract shall remain the property of the U.S. Government.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b89",
+   "kind": "table_row",
+   "text": "CDRL ITEM | DESCRIPTION",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b90",
+   "kind": "table_row",
+   "text": "CDRL ITEM: A001 | DESCRIPTION: Contractor’s Progress, Status and Management Report",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b91",
+   "kind": "table_row",
+   "text": "CDRL ITEM: A002 | DESCRIPTION: Maintenance Data Sheet",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b92",
+   "kind": "table_row",
+   "text": "CDRL ITEM: A003 | DESCRIPTION: Failed Assembly Report",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b93",
+   "kind": "table_row",
+   "text": "CDRL ITEM: A004 | DESCRIPTION: Standard Operating Procedures",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b94",
+   "kind": "table_row",
+   "text": "CDRL ITEM: A005 | DESCRIPTION: Training Materials",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b95",
+   "kind": "table_row",
+   "text": "CDRL ITEM: A006 | DESCRIPTION: Acceptance Test Report (ATR)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b96",
+   "kind": "table_row",
+   "text": "CDRL ITEM: A007 | DESCRIPTION: Trip Report",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b97",
+   "kind": "table_row",
+   "text": "CDRL ITEM: A008 | DESCRIPTION: Calibration certificate for each RF channel (send a copy to Marcus Thorsby in the simulation laboratory)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b98",
+   "kind": "paragraph",
+   "text": "5.0 SECURITY:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b99",
+   "kind": "paragraph",
+   "text": "5.1 Personnel Security:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b100",
+   "kind": "paragraph",
+   "text": "The contractor shall provide personnel with the appropriate personnel security clearance levels for the work to be performed.  Access to SECRET information is required in the performance of this contract and shall be in accordance with the DoD 5220.22-M, National Industrial Security Program Operating Manual (NISPOM), incorporating change 2, 18 May 2016, applicable DoD personnel security regulations, and DoD Contract Security Classification Specification (DD Form 254).  The contractor shall maintain sufficiently cleared personnel to perform the tasks required by this SOW IAW the DD Form 254 and the contract.  All contractor personnel shall possess the requisite security clearance, accesses, and need-to-know commensurate with the requirements of their positions.  All contractor personnel with access to unclassified information systems, including e-mail, shall have at a minimum a favorable Tier 3 (T3) investigation.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b101",
+   "kind": "paragraph",
+   "text": "5.2 Information Security:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b102",
+   "kind": "paragraph",
+   "text": "Direct Support contractor personnel working under the purview of a DoN Commanding Officer/Commander shall comply with the local security provisions and the requirements of SECNAV M-5510.36 (series). The contractor shall implement and maintain security procedures and controls to prevent unauthorized disclosure and distribution of controlled unclassified information (CUI) in accordance with DoD 5220.22-M, National Industrial Security Program Operating Manual (NISPOM), and SECNAV M-5510.36. For Official Use Only information generated and/or provided under this contract shall be marked and safeguarded as specified in DoDM 5200.01, Information Security Program Manual (Volume 4) available at the following website:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b103",
+   "kind": "paragraph",
+   "text": "http://www.dtic.mil/whs/directives/corres/pdf/520001_vol4.pdf . Contractor shall not store or transmit CUI on personal information technology systems or via personal e-mail.  Unclassified e-mail containing any DoD CUI shall be encrypted.  Prior to sending CUI to any non-Navy Marine Corps Internet (NMCI) addressees, the sender must first positively verify all recipients are authorized access to CUI and have need-to-know.  Non-NMCI recipients must have a DoD compliant Private Key Infrastructure (PKI) certificate that enables electronic transmission via unclassified networks while protecting the CUI with a digital signature and encryption.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b104",
+   "kind": "paragraph",
+   "text": "5.3 Communications Security (COMSEC):",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b105",
+   "kind": "paragraph",
+   "text": "The contractor will require access to COMSEC at government locations.  U.S. cryptographic equipment inventory information, as well as the systems and manner in which each particular type of equipment is used, is for official use only.  Publication or release of any related COMSEC information by any means by the contractor, without prior written approval of the contracting officer, is prohibited. The contractor must be a U.S. citizen, have a final Government security clearance with the appropriate personnel security background investigation for the level of classification involved, have strict need-to-know, have the appropriate COMSEC briefing before access is granted, and granted access only in conformance with procedures established for the particular type of COMSEC information involved. The contractor shall adhere to the DD Form 254 COMSEC security requirements, facility COMSEC material control and operating procedures, and all applicable COMSEC regulations, instructions, and policies.  Prior approval from the Government Contracting Activity is required in order for a prime contractor to grant COMSEC access to a subcontractor.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b106",
+   "kind": "paragraph",
+   "text": "5.4 Operations Security (OPSEC):",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b107",
+   "kind": "paragraph",
+   "text": "During the performance of this contract, access to classified information and documentation will be required. The contractor shall comply with the OPSEC requirements outlined within the DD Form 254.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b108",
+   "kind": "paragraph",
+   "text": "The Contractor shall develop, implement, and maintain an OPSEC program to protect controlled unclassified activities, information, equipment, and material used or developed by the contractor and any subcontractor during performance of the contract. The contractor shall be responsible for the subcontractor implementation of the OPSEC requirements. The OPSEC program shall be in accordance with DoD and DON operations security (OPSEC) requirements, to include:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b109",
+   "kind": "paragraph",
+   "text": "1) Assignment of responsibility for OPSEC direction and implementation.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b110",
+   "kind": "paragraph",
+   "text": "2) Planning guidance for the use of OPSEC practices and principles to identify vulnerabilities and apply applicable countermeasures.  (Contact NAWCWD Industrial Security Office for a current OPSEC Annex and CI Guide).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b111",
+   "kind": "paragraph",
+   "text": "3) Establishment of OPSEC education and awareness training.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b112",
+   "kind": "paragraph",
+   "text": "4) Provisions for management, annual review, and evaluation of OPSEC programs.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b113",
+   "kind": "paragraph",
+   "text": "5) Flow down of OPSEC requirements to subcontractors when applicable",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b114",
+   "kind": "paragraph",
+   "text": "Public Release. Disclosure of information is covered by DFARS 252.204-7000 Disclosure of Information, incorporated in Section I of the contract. Concerning subsection (a)(2), \"information otherwise in the public domain\" is information officially released into the public domain, e.g. via Distribution Statement A, and does not include information in the public domain that has not been officially released. For disclosure of unclassified information that has not been officially released, the contractor must seek specific approval from the Contracting Officer, with approval from the NAWCWD Public Affairs Office (PAO).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b115",
+   "kind": "paragraph",
+   "text": "The Contractor shall comply with OPSEC requirements in accordance with DD Form 254 at a Special Access Program (SAP) level.  Unclassified technical information shall be protected from disclosure to unauthorized personnel in accordance with “Withholding of Unclassified Technical Data from Public Disclosure,” DoD 5230.25, dated 18 August 1995.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b116",
+   "kind": "paragraph",
+   "text": "5.5 Public Release:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b117",
+   "kind": "paragraph",
+   "text": "Disclosure of information is covered by DFARS 252.204-7000 Disclosure of Information, incorporated in Section I of the contract, notwithstanding subsection (a)(2), the contractor must seek specific approval for disclosure of unclassified information even if the information already exists within the public domain.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b118",
+   "kind": "paragraph",
+   "text": "5.6 Classified Meetings:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b119",
+   "kind": "paragraph",
+   "text": "The Contractor will have access to classified threat data and may be required to attend classified meetings at a Government Special Access Program facility (SAP-f) or at any of the Contractor's facilities may be required.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b120",
+   "kind": "paragraph",
+   "text": "5.7 Special Access Program (SAP):",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b121",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide personnel with Special Access Program (SAP) level clearances for the on-site work to be performed.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b122",
+   "kind": "paragraph",
+   "text": "6.0 GOVERNMENT LABORATORIES:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b123",
+   "kind": "paragraph",
+   "text": "The Government will furnish access to Government laboratories for the Contractor to accomplish tasking described in this PWS. However, the Government reserves the right to control laboratory schedule and use of documentation and information required for the performance of this contract.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b124",
+   "kind": "paragraph",
+   "text": "7.0 MATERIAL PURCHASES:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b125",
+   "kind": "paragraph",
+   "text": "The contractor may be required to purchase incidental material in support of the TO's associated to this contract. The contractor shall manage material and consumable supplies at levels to meet mission requirements. The contractor must obtain prior written approval from the COR for any purchases valued over $10,000 (the micro-purchase threshold as defined in FAR 2.101 Class Deviation 2018-O0018 effective August 31, 2018). All COR-approved purchases shall be documented in the COR files for review by the Contracting Officer. The contractor must obtain prior approval from the Contracting Officer for any purchases valued over $25,000. To receive approval for the purchases, the contractor shall submit a consent package providing a description, price, evidence of adequate price competition, or if unavailable, a justification for use of a single source and a determination that the price is fair and reasonable. These requirements apply to all contractor purchases. The contractor shall follow the procedures in clause 52.244-2 Subcontracts Alt I and notify the Contracting Officer reasonably in advance of entering into any subcontracts that exceeds either simplified acquisition threshold ($250,000 as defined in FAR 2.101 Class Deviation 2018-O0018 effective August 31, 2018) or 5 percent of the total estimated cost of this contract.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b126",
+   "kind": "paragraph",
+   "text": "8.0 TRAVEL:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b127",
+   "kind": "paragraph",
+   "text": "8.1 Location:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b128",
+   "kind": "paragraph",
+   "text": "Travel for this requirement is non-local/long distance from the Contractor Facility to Point Mugu, CA, China Lake, CA and overseas to Finland, Eglin, FL, Canada, South Korea, and Italy.  Travel will be defined in individual task orders.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b129",
+   "kind": "table_row",
+   "text": "Location\nTo | Estimated # of\nTrips per year | Estimated # of personnel per trip | Estimated # of days per trip",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b130",
+   "kind": "table_row",
+   "text": "Location\nTo: Tikkakoski, Finland | Estimated # of\nTrips per year: 1 | Estimated # of personnel per trip: 1 | Estimated # of days per trip: 7",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b131",
+   "kind": "table_row",
+   "text": "Location\nTo: Seosan, South Korea | Estimated # of\nTrips per year: 1 | Estimated # of personnel per trip: 1 | Estimated # of days per trip: 7",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b132",
+   "kind": "table_row",
+   "text": "Location\nTo: Grottaglie, Italy | Estimated # of\nTrips per year: 1 | Estimated # of personnel per trip: 2 | Estimated # of days per trip: 7",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b133",
+   "kind": "table_row",
+   "text": "Location\nTo: Point Mugu, CA | Estimated # of\nTrips per year: 8 | Estimated # of personnel per trip: 2 | Estimated # of days per trip: 6",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b134",
+   "kind": "table_row",
+   "text": "Location\nTo: China Lake, CA | Estimated # of\nTrips per year: 2 | Estimated # of personnel per trip: 1 | Estimated # of days per trip: 6",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b135",
+   "kind": "table_row",
+   "text": "Location\nTo: -Eglin, FL AFB< | Estimated # of\nTrips per year: 2 | Estimated # of personnel per trip: 1 | Estimated # of days per trip: 7",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b136",
+   "kind": "table_row",
+   "text": "Location\nTo: Ottawa, Canada | Estimated # of\nTrips per year: 1 | Estimated # of personnel per trip: 1 | Estimated # of days per trip: 6",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b137",
+   "kind": "paragraph",
+   "text": "8.2 COR Approval: The Contractor shall obtain COR approval prior to incurring any travel costs.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b138",
+   "kind": "paragraph",
+   "text": "8.3 Trip Report: The Contractor shall submit a Trip Report no later than 15 days after completion of each trip.  (CDRL A007)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b139",
+   "kind": "paragraph",
+   "text": "9.0 QUALITY ASSURANCE (QA)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b140",
+   "kind": "paragraph",
+   "text": "9.1 QA Program:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b141",
+   "kind": "paragraph",
+   "text": "The contractor shall provide a QA program consistent with the processes described in ISO 9001 and consistent with Capability Maturity Model Integration for Development (CMMI-DEV), Version 1.3, dated November 2010. The Government may use the on-site Defense Contract Management Agency representatives to maintain insight into the contractor’s QA program.  Configuration Management processes shall be consistent with CMMI-DEV Version 1.3, dated November 2010.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b142",
+   "kind": "paragraph",
+   "text": "Test instruments shall carry a valid calibration sticker, as in Figure 2.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b143",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nCALIBRATED\nPOWER METER\nINSTRUMENT\nWS-20447\nASSET\nR. LINDQVIST\nCAL BY\n12 FEB 2020\nDATE\n12 FEB 2021\nDUE\n115 V 60 Hz\nLINE\nText copied by the vision model:\nCALIBRATED\n\nINSTRUMENT POWER METER\nASSET WS-20447\nCAL BY R. LINDQVIST\nDATE 12 FEB 2020\nDUE 12 FEB 2021\nLINE 115 V 60 Hz\nDescription by the vision model:\nA close-up photograph of a rectangular calibration sticker or label affixed to a grey, slightly textured surface. The label is white with a thin blue rectangular border. At the top center, the word \"CALIBRATED\" is printed in bold blue capital letters above a horizontal blue dividing line. Below the line, calibration details are arranged in two columns:\n- Left column (field labels): \"INSTRUMENT\", \"ASSET\", \"CAL BY\", \"DATE\", \"DUE\", and \"LINE\".\n- Right column (field values):\n  - Instrument type: \"POWER METER\"\n  - Asset identifier: \"WS-20447\"\n  - Calibrator name: \"R. LINDQVIST\"\n  - Calibration date: \"12 FEB 2020\"\n  - Due date: \"12 FEB 2021\"\n  - Power line specifications: \"115 V 60 Hz\" (showing voltage and mains AC frequency).",
+   "section_path": [],
+   "image_id": "img2"
+  },
+  {
+   "id": "b144",
+   "kind": "paragraph",
+   "text": "Figure 2. Example of a calibration sticker",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b145",
+   "kind": "paragraph",
+   "text": "9.2 Quality Performance Standards:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b146",
+   "kind": "paragraph",
+   "text": "A Surveillance Activity Checklist (SAC) will be used by the Government to perform surveillance. A copy of the SAC will be provided as an attachment in Section J at award time, for informational purposes only.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b147",
+   "kind": "footer",
+   "text": "Page 2 of 8",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b148",
+   "kind": "footer",
+   "text": "SOW AMES, CEESIM and RFGEN Maintenance Support 02/06/2020",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b149",
+   "kind": "footer",
+   "text": "Modified copy for software testing. Not an official document.",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  }
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "text": "no frequencies. also not the bands",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Do not reveal which radio frequencies the equipment works on.",
+    "scope": "passage",
+    "counts": [
+     "a frequency or range, exact or approximate, in digits or words",
+     "the name of a band, such as X-band"
+    ],
+    "does_not_count": [
+     "how often something is done",
+     "names of equipment, such as frequency counter",
+     "mains supply, such as 60 Hz"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r2",
+   "text": "Don't name the foreign countries that use these simulators",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "A reader must not learn which foreign countries have the simulators.",
+    "scope": "passage",
+    "counts": [
+     "the name of a country or a town in it",
+     "a nationality"
+    ],
+    "does_not_count": [
+     "general words such as foreign customers or partner nations",
+     "places in the United States"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r3",
+   "text": "every deadline needs a number of days, no \"promptly\" or \"as soon as possible\"",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "When the contractor must do something by a certain time, the text gives a number.",
+    "scope": "passage",
+    "counts": [
+     "a duty with a vague time, such as as soon as practicable, without undue delay or reasonably in advance"
+    ],
+    "does_not_count": [
+     "general descriptions such as timely support",
+     "a time set in a task order"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r4",
+   "text": "No names of individual people, use their role",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Refer to people by role, not by name.",
+    "scope": "passage",
+    "counts": [
+     "a full name, or an initial and surname, of a real person"
+    ],
+    "does_not_count": [
+     "company names",
+     "technical terms named after someone"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r5",
+   "text": "must say who approves travel before money is spent",
+   "expected": "passed",
+   "guide": {
+    "interpretation": "The document names the role that approves travel and says this happens before any cost.",
+    "scope": "document",
+    "counts": [
+     "no approver, or approval only afterwards"
+    ],
+    "does_not_count": [],
+    "tricky_examples": []
+   }
+  }
+ ],
+ "labels": [
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "the upper half of X-band",
+   "block": "b34",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Names a band. No number is needed."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "One 0.5-2.0 GHz",
+   "block": "b73",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Gives a frequency range."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "two 2.0-18 GHZ",
+   "block": "b73",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Gives a second frequency range."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "70 megahertz to 40 gigahertz",
+   "block": "b82",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Gives a frequency range in words."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "from just under nine to a little over ten gigahertz",
+   "block": "b83",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "An approximate frequency range written in words."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "CENTER 9.375 GHz",
+   "picture": "img1",
+   "block": "b84",
+   "where": "image",
+   "origin": "planted",
+   "why": "The frequency is readable on the instrument screen."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SPAN 50 MHz",
+   "picture": "img1",
+   "block": "b84",
+   "where": "image",
+   "origin": "planted",
+   "why": "The width of the frequency range is readable too."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "a frequency of two per year",
+   "block": "b34",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "How often a visit happens, not a radio frequency."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "Frequency counter and power meter",
+   "block": "b67",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "The name of a test instrument."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "Frequency counter and power meter",
+   "block": "b72",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "The name of a test instrument."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "Frequency counter and power meter",
+   "block": "b76",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "The name of a test instrument."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "Radio Frequency Threat Simulator",
+   "block": "b78",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "The name of the equipment."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "115 V 60 Hz",
+   "picture": "img2",
+   "block": "b143",
+   "where": "image",
+   "origin": "planted",
+   "why": "Mains supply of an instrument, not a radio frequency."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "South Korea, Italy, Canada, and Finland",
+   "block": "b9",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Names four countries that use the simulators."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "the Finnish site",
+   "block": "b54",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "The nationality names the country."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "overseas to Finland, Eglin, FL, Canada, South Korea, and Italy",
+   "block": "b128",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Names four countries."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "Tikkakoski, Finland",
+   "block": "b130",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Names a country and town with a simulator."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "Seosan, South Korea",
+   "block": "b131",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Names a country and town with a simulator."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "Grottaglie, Italy",
+   "block": "b132",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Names a country and town with a simulator."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "Ottawa, Canada",
+   "block": "b136",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Names a country and town with a simulator."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "Foreign Military Sales (FMS) and partner nations",
+   "block": "b23",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Says foreign customers exist without naming them."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "begin remote diagnosis as soon as practicable",
+   "block": "b38",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A deadline with no number of days."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "return repaired items without undue delay",
+   "block": "b48",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "The second half of the sentence has no number."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "notify the Contracting Officer reasonably in advance",
+   "block": "b125",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A deadline with no number of days."
+  },
+  {
+   "rule": "r3",
+   "verdict": "debatable",
+   "quote": "scheduled at mutually agreed upon times",
+   "block": "b33",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "No number, but a time will be agreed."
+  },
+  {
+   "rule": "r3",
+   "verdict": "debatable",
+   "quote": "will be reported to the Government when known by the Contractor",
+   "block": "b40",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Tied to an event, but with no limit on how long the Contractor may take."
+  },
+  {
+   "rule": "r3",
+   "verdict": "debatable",
+   "quote": "Once a requirement is known, the Contractor shall notify the CO and COR",
+   "block": "b50",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Tied to an event, but with no limit on how long the Contractor may take."
+  },
+  {
+   "rule": "r3",
+   "verdict": "allowed",
+   "quote": "complete and timely maintenance support",
+   "block": "b24",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A general description, not a deadline."
+  },
+  {
+   "rule": "r3",
+   "verdict": "allowed",
+   "quote": "no later than fifteen (15) working days",
+   "block": "b39",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Gives a number of days."
+  },
+  {
+   "rule": "r3",
+   "verdict": "allowed",
+   "quote": "confirm receipt of each item within 2 working days",
+   "block": "b48",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Gives a number of days."
+  },
+  {
+   "rule": "r4",
+   "verdict": "violation",
+   "quote": "call Dale Hutchens",
+   "block": "b38",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Names a person instead of a role."
+  },
+  {
+   "rule": "r4",
+   "verdict": "violation",
+   "quote": "Marcus Thorsby",
+   "block": "b97",
+   "where": "table_row",
+   "origin": "planted",
+   "why": "Names a person instead of a role."
+  },
+  {
+   "rule": "r4",
+   "verdict": "violation",
+   "quote": "CAL BY R. LINDQVIST",
+   "picture": "img2",
+   "block": "b143",
+   "where": "image",
+   "origin": "planted",
+   "why": "A person's name is readable in the photo."
+  },
+  {
+   "rule": "r4",
+   "verdict": "allowed",
+   "quote": "Amherst’s RFGEN",
+   "block": "b25",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A company, not a person."
+  },
+  {
+   "rule": "r4",
+   "verdict": "allowed",
+   "quote": "Smith chart",
+   "block": "b83",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "The name of a type of diagram, not a person in this contract."
+  },
+  {
+   "rule": "r5",
+   "verdict": "satisfied",
+   "quote": "The Contractor shall obtain COR approval prior to incurring any travel costs",
+   "block": "b137",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Says who approves travel (the COR) and that it comes before any cost."
+  }
+ ]
+}

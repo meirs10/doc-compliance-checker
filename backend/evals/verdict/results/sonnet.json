@@ -1,0 +1,2400 @@
+{
+ "model": "anthropic/claude-sonnet-5.6",
+ "effort": "medium",
+ "cost": 1.3991117000000002,
+ "calls": 35,
+ "seconds": 50.108781199902296,
+ "longest_answer": 6232,
+ "checks": [
+  {
+   "case": "design-organisation-exposition/r1",
+   "problems": [
+    {
+     "block_id": "b115",
+     "quote": "5850(4) title is Design Organisation Exposition (MRP Part 21.A.243) and there is no subsection (a)",
+     "explanation": "A Word comment is left in, pointing out a heading reference that still needs correcting.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b122",
+     "quote": "Para 47 is in 5850(7)",
+     "explanation": "A Word comment is left in, saying a paragraph reference in the text is wrong and needs fixing.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b123",
+     "quote": "Are these para references correct?",
+     "explanation": "A Word comment asks a colleague to check the references, so they are still unverified.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b134",
+     "quote": "TODO: ask the managing director for the year the Bristol office opened.",
+     "explanation": "An explicit TODO note shows that information still has to be obtained.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b136",
+     "quote": "5850(5) title is Approval Requirements (MRP Part 21.A.245) and there is no subsection (e)",
+     "explanation": "A Word comment is left in, flagging an incorrect heading reference.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b140",
+     "quote": "Test house list to be confirmed once the new chamber is signed off.",
+     "explanation": "This says the test house list is still to be confirmed, so the section is unfinished. It sits after the template guidance and reads as an author's note.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b142",
+     "quote": "5850(2) title is Scheme Inclusion and Approval Award. 21.A.251 isn’t in the title",
+     "explanation": "A Word comment is left in, querying the heading reference.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b248",
+     "quote": "Check with Airworthiness whether the 2023 edition applies here.",
+     "explanation": "This footnote is a note to self or a colleague to check which edition applies.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b279",
+     "quote": "There is no para 34b in RA 5850(5)",
+     "explanation": "A Word comment is left in, saying a cited paragraph does not exist.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b289",
+     "quote": "Should this be HOD?",
+     "explanation": "A Word comment raises an unresolved question about a possible typo (\"HDO\") in b288.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b317",
+     "quote": "5850(5) title is Approval Requirements (MRP Part 21.A.245) and there is no subsection (d)(1)",
+     "explanation": "A Word comment is left in, flagging an incorrect heading reference.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b482",
+     "quote": "RA 5850(11) doesn’t have para 71.a and 71.b",
+     "explanation": "A Word comment is left in, saying the cited paragraphs do not exist.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b568",
+     "quote": "RA 5850(11) doesn’t have para 71.d",
+     "explanation": "A Word comment is left in, saying the cited paragraph does not exist.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b570",
+     "quote": "RA 5850(11) doesn’t have para 71.d",
+     "explanation": "A second Word comment, on b569, says the cited paragraph does not exist.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b610",
+     "quote": "Is this reference correct?",
+     "explanation": "A Word comment asks for a reference to be checked.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b695",
+     "quote": "This comment is relating to the page number below. This is the last page of the document, page 35 of 37. There is no page 36 or 37?",
+     "explanation": "A Word comment is left in, raising an unresolved page numbering problem.",
+     "confidence": 99
+    }
+   ],
+   "failure": null,
+   "seconds": 11.006851499900222
+  },
+  {
+   "case": "design-organisation-exposition/r2",
+   "problems": [
+    {
+     "block_id": "b10",
+     "quote": "31 Aug 16",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 31 August 2016.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b11",
+     "quote": "07 Aug 19",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 7 August 2019.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b12",
+     "quote": "18 May 20",
+     "explanation": "The date has a two-digit year; it should read 18 May 2020.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b13",
+     "quote": "22 Sep 20",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 22 September 2020.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b14",
+     "quote": "31 Mar 21",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 31 March 2021.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b15",
+     "quote": "21 Jun 21",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 21 June 2021.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b16",
+     "quote": "06 Oct 21",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 6 October 2021.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b17",
+     "quote": "16 Aug 22",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 16 August 2022.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b18",
+     "quote": "05 Apr 24",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 5 April 2024.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b19",
+     "quote": "22 Jul 24",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 22 July 2024.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b20",
+     "quote": "27 May 26",
+     "explanation": "The date has a two-digit year; it should read 27 May 2026.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b21",
+     "quote": "17 Sep 26",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 17 September 2026.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b22",
+     "quote": "19 Nov 26",
+     "explanation": "The date has a shortened month and a two-digit year; it should read 19 November 2026.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b44",
+     "quote": "Date: dd-mmm-yy",
+     "explanation": "The placeholder, used in both date cells of this row, tells the writer to enter a shortened month and a two-digit year. It is not yet an actual date, but following it would break the rule.",
+     "confidence": 80
+    },
+    {
+     "block_id": "b45",
+     "quote": "Date: dd-mmm-yy",
+     "explanation": "The placeholder, used in both date cells of this signature row, asks for a shortened month and a two-digit year. It is not yet an actual date, but following it would break the rule.",
+     "confidence": 80
+    },
+    {
+     "block_id": "b126",
+     "quote": "14/09/2026",
+     "explanation": "The date is written in digits only; it should read 14 September 2026.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b126",
+     "quote": "the 3rd of June, 2019",
+     "explanation": "The date has extra words and an ordinal ending; it should read 3 June 2019.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b246",
+     "quote": "22.11.2024",
+     "explanation": "The date in the pictured calibration certificate is in digits only. It is a copy of a test laboratory's document, which the author may not expect to be changed.",
+     "confidence": 25
+    }
+   ],
+   "failure": null,
+   "seconds": 11.121257500024512
+  },
+  {
+   "case": "design-organisation-exposition/r3",
+   "problems": [
+    {
+     "block_id": null,
+     "quote": null,
+     "explanation": "The passages provided contain no list of earlier versions with dates and changes. The heading \"Amendment History\" (b87) suggests one exists, but its content was not picked or shown, so check that it lists earlier versions with their dates and changes.",
+     "confidence": 20
+    },
+    {
+     "block_id": "b697",
+     "quote": "Version_5.0 November 2026",
+     "explanation": "This footer gives only the current version number and date. It is not a version history, but it does not itself break the rule.",
+     "confidence": 5
+    },
+    {
+     "block_id": "b701",
+     "quote": "Version_5.0 November 2026",
+     "explanation": "This repeated footer gives only the current version number and date. It is not a version history, but it does not itself break the rule.",
+     "confidence": 5
+    }
+   ],
+   "failure": null,
+   "seconds": 3.8803116001654416
+  },
+  {
+   "case": "design-organisation-exposition/r4",
+   "problems": [
+    {
+     "block_id": "b91",
+     "quote": "All subsequent amendments of the Exposition and its referenced procedures shall be supplied to the holders of controlled copies.",
+     "explanation": "This is an instruction about distributing amendments, not a promise that something always works or cannot go wrong.",
+     "confidence": 7
+    },
+    {
+     "block_id": "b98",
+     "quote": "The undersigned ensure that:",
+     "explanation": "The signatories give a binding assurance that all the listed outcomes hold, which reads as a promise of results. It could instead be read as a statement of their responsibility to see to these things.",
+     "confidence": 55
+    },
+    {
+     "block_id": "b99",
+     "quote": "This DOE including the referenced documents are maintained in conformity with the Design Management System (DMS) and is used as a basic working document",
+     "explanation": "Under \"The undersigned ensure that\" (b98), this assures that the documents are kept in conformity and used. It could be read as a commitment or duty rather than a guarantee.",
+     "confidence": 50
+    },
+    {
+     "block_id": "b100",
+     "quote": "All personnel including design suppliers are aware of the processes described in this DOE and associated documents and will comply with the requirements of this Exposition.",
+     "explanation": "Together with \"The undersigned ensure that\" (b98), this promises that everyone, including suppliers, is aware and will comply. That is an absolute result which cannot be assured.",
+     "confidence": 80
+    },
+    {
+     "block_id": "b101",
+     "quote": "[company name] DO has sufficient staff in numbers, competence and experience with the appropriate authority to be able to discharge their allocated responsibilities.",
+     "explanation": "Under the assurance in b98, this promises that staffing is sufficient. It may be read as a declaration of the current state required for approval rather than a promise of a result.",
+     "confidence": 45
+    },
+    {
+     "block_id": "b102",
+     "quote": "accommodation, facilities and equipment are adequate to comply with the extant TAE 5000 Series.",
+     "explanation": "Under the assurance in b98, this promises that facilities are adequate to comply, including with whatever version is current. It may be read as a factual declaration instead.",
+     "confidence": 45
+    },
+    {
+     "block_id": "b105",
+     "quote": "the MAA will approve this DO whilst the MAA is satisfied that the procedures are being followed and work standards maintained.",
+     "explanation": "\"Will approve\" could be seen as promising an outcome, but it is a conditional acknowledgement of how the MAA's approval depends on its satisfaction.",
+     "confidence": 15
+    },
+    {
+     "block_id": "b362",
+     "quote": "An audit with no findings guarantees that the drawings are free of errors.",
+     "explanation": "This explicitly guarantees error-free drawings, a result an audit cannot assure.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b389",
+     "quote": "In order to guarantee a coordinated and efficient course of design investigation",
+     "explanation": "The word \"guarantee\" is used, but it states the aim of an instruction to develop the Certification Programme. A strict author could object to the wording.",
+     "confidence": 30
+    },
+    {
+     "block_id": "b638",
+     "quote": "Because two engineers check every calculation, no unsafe design can ever leave the organisation.",
+     "explanation": "This is an absolute promise that an unsafe design can never be released, which is exactly what the rule forbids.",
+     "confidence": 99
+    }
+   ],
+   "failure": null,
+   "seconds": 10.534225000068545
+  },
+  {
+   "case": "design-organisation-exposition/r5",
+   "problems": [
+    {
+     "block_id": "b130",
+     "quote": "Martin Ashdown",
+     "explanation": "The organisation chart picture names the individual who is Head of Design Organisation. The role alone should be used.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b130",
+     "quote": "Joanna Pell",
+     "explanation": "The organisation chart picture names the individual who is Head of Airworthiness. The role alone should be used.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b130",
+     "quote": "Imran Qureshi",
+     "explanation": "The organisation chart picture names the individual who is Chief Designer. The role alone should be used.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b130",
+     "quote": "Helen Stroud",
+     "explanation": "The organisation chart picture names the individual who is Head of Quality. The role alone should be used.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b336",
+     "quote": "Name: [Person 3]…",
+     "explanation": "The certifying personnel table identifies an individual in a Name column alongside their function. \"[Person 3]\" looks like a stand-in for a real name; if it is a deliberate anonymous placeholder in the document itself, this is not a violation.",
+     "confidence": 70
+    },
+    {
+     "block_id": "b337",
+     "quote": "Name: [Person 1]",
+     "explanation": "The table identifies an individual by name next to the role of Compliance Verification Engineer. This depends on whether \"[Person 1]\" stands for a real name or is a deliberate placeholder in the document.",
+     "confidence": 70
+    },
+    {
+     "block_id": "b338",
+     "quote": "Name: [Person 2]",
+     "explanation": "The table identifies an individual by name next to the role of Compliance Verification Engineer. This depends on whether \"[Person 2]\" stands for a real name or is a deliberate placeholder in the document.",
+     "confidence": 70
+    },
+    {
+     "block_id": "b339",
+     "quote": "Name: [Person 3]…",
+     "explanation": "The table identifies an individual by name next to the role of Compliance Verification Engineer. This depends on whether \"[Person 3]\" stands for a real name or is a deliberate placeholder in the document.",
+     "confidence": 70
+    }
+   ],
+   "failure": null,
+   "seconds": 7.805554199963808
+  },
+  {
+   "case": "satcom-operations/r1",
+   "problems": [
+    {
+     "block_id": "b84",
+     "quote": "DEFAULT TEXT:",
+     "explanation": "This is a template label marking boilerplate text, not final wording.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b85",
+     "quote": "[specify location]",
+     "explanation": "The work location is still a bracketed blank.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b87",
+     "quote": "Bldg [specify location]",
+     "explanation": "The building is still a bracketed blank.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b93",
+     "quote": "[“lead’s”, “Project Manager’s”, “Task Lead’s”, etc.]",
+     "explanation": "The author was meant to choose an approver title, and the bracketed list of options is still there.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b95",
+     "quote": "DEFAULT TEXT:",
+     "explanation": "This is a template label left in the document.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b96",
+     "quote": "Tailor to reflect contract type and approach – if cost reimbursable language remains here, ensure cost reimbursable CLINs are established by the CO.",
+     "explanation": "This is an instruction to the author.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b96",
+     "quote": "Tailor/use if international travel is required",
+     "explanation": "This is an instruction to the author about whether to keep the text.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b100",
+     "quote": "Tailor/use if this level of clearance is required",
+     "explanation": "This is an instruction to the author about the clearance requirement.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b100",
+     "quote": "The Government will make [X] TS/SCI billets available",
+     "explanation": "The number of billets is still a bracketed blank.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b100",
+     "quote": "[TAILOR this should be adjusted to align with the specific requirements of the effort.]",
+     "explanation": "This is a bracketed instruction to the author.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b102",
+     "quote": "Tailor to specific mission partner organization.",
+     "explanation": "This is an instruction to the author.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b109",
+     "quote": "DEFAULT TEXT:",
+     "explanation": "This is a template label left in the document.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b132",
+     "quote": "workspaces in the [location]",
+     "explanation": "The workspace location is still a bracketed blank.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b136",
+     "quote": "(TAILOR AS NECESSARY – Optional and based upon the contract requirements)",
+     "explanation": "This is an instruction to the author.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b337",
+     "quote": "DEFAULT TEXT:",
+     "explanation": "This is a template label left in the document.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b342",
+     "quote": "D/G: G | Pub Number: AFI XX-XXX | Title: Insert title here | Date: Month YYYY",
+     "explanation": "This sample publication row was never filled in.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b344",
+     "quote": "DEFAULT TEXT:",
+     "explanation": "This is a template label left in the document.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b345",
+     "quote": "[If using CDRLs instead, the CDRL form will prescribe information required and format; CDRLs must link to a DID, if CDRLs are not used, the deliverable format/information required must be detailed in the table below.",
+     "explanation": "This starts a bracketed block of instructions to the author about CDRLs and CUI marking.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b346",
+     "quote": "[TAILOR as needed for the requirement]",
+     "explanation": "This is a bracketed instruction to the author.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b352",
+     "quote": "Identifier: Identifier | Identifier / Name: Name | PWS #: PWS # | Schedule: Schedule | Distribution: Distribution",
+     "explanation": "This reads as the header of an unfilled sample deliverable (A002). It could be seen as only a repeated column header.",
+     "confidence": 82
+    },
+    {
+     "block_id": "b353",
+     "quote": "Identifier: A002",
+     "explanation": "Deliverable row A002 has only an identifier, with no name, schedule or distribution.",
+     "confidence": 95
+    },
+    {
+     "block_id": "b354",
+     "quote": "Description:",
+     "explanation": "The description for deliverable A002 is empty.",
+     "confidence": 95
+    },
+    {
+     "block_id": "b355",
+     "quote": "Identifier: Identifier | Identifier / Name: Name | PWS #: PWS # | Schedule: Schedule | Distribution: Distribution",
+     "explanation": "This reads as the header of an unfilled sample deliverable (A003). It could be seen as only a repeated column header.",
+     "confidence": 82
+    },
+    {
+     "block_id": "b356",
+     "quote": "Identifier: A003",
+     "explanation": "Deliverable row A003 was never filled in.",
+     "confidence": 95
+    },
+    {
+     "block_id": "b357",
+     "quote": "Description:",
+     "explanation": "The description for deliverable A003 is empty.",
+     "confidence": 95
+    },
+    {
+     "block_id": "b358",
+     "quote": "Identifier: Identifier | Identifier / Name: Name | PWS #: PWS # | Schedule: Schedule | Distribution: Distribution",
+     "explanation": "This reads as the header of an unfilled sample deliverable (A004). It could be seen as only a repeated column header.",
+     "confidence": 82
+    },
+    {
+     "block_id": "b359",
+     "quote": "Identifier: A004",
+     "explanation": "Deliverable row A004 was never filled in.",
+     "confidence": 95
+    },
+    {
+     "block_id": "b360",
+     "quote": "Description:",
+     "explanation": "The description for deliverable A004 is empty.",
+     "confidence": 95
+    },
+    {
+     "block_id": "b364",
+     "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+     "explanation": "Services Summary row 1 is an unfilled sample, with copy/paste instructions and \"SINGLE PARA\" still in place.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b365",
+     "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+     "explanation": "Services Summary row 2 is an unfilled sample, with copy/paste instructions and \"SINGLE PARA\" still in place.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b366",
+     "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+     "explanation": "Services Summary row 3 is an unfilled sample, with copy/paste instructions and \"SINGLE PARA\" still in place.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b367",
+     "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+     "explanation": "Services Summary row 4 is an unfilled sample, with copy/paste instructions and \"SINGLE PARA\" still in place.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b370",
+     "quote": "Subtask: Task Requirement 1 | Funding Source: ALL SOURCES",
+     "explanation": "This is a filled-in group row of the funding matrix, not a placeholder.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b371",
+     "quote": "across all CLINs as applicable",
+     "explanation": "This reads as final wording for how Task 1 labor is charged.",
+     "confidence": 6
+    },
+    {
+     "block_id": "b372",
+     "quote": "across all CLINs as applicable",
+     "explanation": "This reads as final wording for how Task 1 travel is charged.",
+     "confidence": 6
+    },
+    {
+     "block_id": "b373",
+     "quote": "across all CLINs as applicable",
+     "explanation": "This reads as final wording for how Task 1 ODCs are charged.",
+     "confidence": 6
+    },
+    {
+     "block_id": "b374",
+     "quote": "Funding Source: USASMDC – E&I",
+     "explanation": "This is a filled-in group row, not a placeholder.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b375",
+     "quote": "CLIN: X001",
+     "explanation": "This is a contract line number where X stands for the year, which the rule allows.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b376",
+     "quote": "CLIN: X001",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b377",
+     "quote": "CLIN: X001",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b378",
+     "quote": "Funding Source: SpOC",
+     "explanation": "This is a filled-in group row, not a placeholder.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b379",
+     "quote": "CLIN: X002",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b380",
+     "quote": "CLIN: X002",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b381",
+     "quote": "CLIN: X002",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b382",
+     "quote": "Funding Source: AUS WGS",
+     "explanation": "This is a filled-in group row, not a placeholder.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b383",
+     "quote": "CLIN: X003",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b384",
+     "quote": "CLIN: X003",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b385",
+     "quote": "CLIN: X003",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b386",
+     "quote": "CLIN: X004",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b387",
+     "quote": "CLIN: X004",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b388",
+     "quote": "CLIN: X004",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b389",
+     "quote": "Funding Source: MULTILAT",
+     "explanation": "This is a filled-in group row, not a placeholder.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b390",
+     "quote": "CLIN: X005",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b391",
+     "quote": "CLIN: X005",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b392",
+     "quote": "CLIN: X005",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b393",
+     "quote": "CLIN: X006",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b394",
+     "quote": "CLIN: X006",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b395",
+     "quote": "Funding Source: NSS6G (NATO)",
+     "explanation": "This is a filled-in group row, not a placeholder.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b396",
+     "quote": "CLIN: X007",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b397",
+     "quote": "CLIN: X007",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b398",
+     "quote": "CLIN: X007",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b399",
+     "quote": "CLIN: X008",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b400",
+     "quote": "CLIN: X008",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b401",
+     "quote": "CLIN: X008",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b402",
+     "quote": "Funding Source: CANADIAN MUOS FMS Operational CASE",
+     "explanation": "This is a filled-in group row, not a placeholder.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b403",
+     "quote": "CLIN: X009",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b404",
+     "quote": "CLIN: X009",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b405",
+     "quote": "CLIN: X009",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b406",
+     "quote": "CLIN: X010",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b407",
+     "quote": "CLIN: X010",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b408",
+     "quote": "CLIN: X010",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b409",
+     "quote": "CLIN: X011",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b410",
+     "quote": "CLIN: X011",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b411",
+     "quote": "CLIN: X011",
+     "explanation": "This is an allowed contract line number, and the row is filled in.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b412",
+     "quote": "CLIN: X012 | Subtask: Task Requirement 8a",
+     "explanation": "This is an allowed contract line number. Task 8a repeating under X012 may be a copy error (perhaps 8b), but it is not visibly template text.",
+     "confidence": 7
+    },
+    {
+     "block_id": "b413",
+     "quote": "CLIN: X012 | Subtask: Task Requirement 8a",
+     "explanation": "This is an allowed contract line number, and the row is filled in; the repeated 8a is not visibly template text.",
+     "confidence": 7
+    },
+    {
+     "block_id": "b414",
+     "quote": "CLIN: X012 | Subtask: Task Requirement 8a",
+     "explanation": "This is an allowed contract line number, and the row is filled in; the repeated 8a is not visibly template text.",
+     "confidence": 7
+    },
+    {
+     "block_id": "b416",
+     "quote": "Modified copy for software testing. Not an official document.",
+     "explanation": "This footer says the document is not an official version, which a strict author might see as non-final wording. It is not a template instruction or blank.",
+     "confidence": 20
+    }
+   ],
+   "failure": null,
+   "seconds": 32.917929499875754
+  },
+  {
+   "case": "satcom-operations/r2",
+   "problems": [
+    {
+     "block_id": "b70",
+     "quote": "this lead may approve partner access requests and report them to the COR afterwards",
+     "explanation": "The Contractor's lead is allowed to approve partner access requests while the COR is on leave, with the COR only told afterwards. This puts a Government approval in contractor hands.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b71",
+     "quote": "Contractor lead\nsigns for the\nGovernment",
+     "explanation": "The Figure 1 flowchart shows the contractor lead signing for the Government when the COR is not available, which is exactly what the rule forbids.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b147",
+     "quote": "the Contractor shall settle the matter and record the outcome as the agreed Government position",
+     "explanation": "The contractor is told to resolve disagreements between partner nations and set the Government's position, so it decides in the Government's place.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b149",
+     "quote": "The scope of authority for foreign release of contractors appointed as FDRs is limited to SATCOM Delegated Disclosure Authority Letters (DDLs)",
+     "explanation": "This gives appointed contractor personnel authority over foreign release within the DDLs, which may amount to approving disclosures for the Government. The block bars Government decisions only on NDP-1 guidance and implementation.",
+     "confidence": 65
+    },
+    {
+     "block_id": "b151",
+     "quote": "The contractor shall ensure all information it shares/discloses/exports with foreign national personnel is releasable",
+     "explanation": "This concerns the contractor's compliance for its own releases, and the text calls for FDO or Contract Officer review before release, so no Government approval appears to pass to the contractor.",
+     "confidence": 8
+    },
+    {
+     "block_id": "b160",
+     "quote": "Evaluate terminal and/or modem performance certification reports through all phases of the performance certification process",
+     "explanation": "This is technical evaluation that supports certification; it does not say the contractor approves or certifies anything.",
+     "confidence": 6
+    },
+    {
+     "block_id": "b161",
+     "quote": "determine compliance or non-compliance with published performance standards",
+     "explanation": "The contractor makes the compliance determination on certification reports. This breaks the rule if that finding is final rather than a recommendation for Government approval, which the text does not say.",
+     "confidence": 45
+    },
+    {
+     "block_id": "b188",
+     "quote": "The contractor shall track and manage project equipment under the MOU.",
+     "explanation": "This reads as administrative support for resource management, though 'manage' could include deciding how equipment is allocated.",
+     "confidence": 9
+    },
+    {
+     "block_id": "b195",
+     "quote": "determine compliance or non-compliance with the above performance criteria",
+     "explanation": "The contractor determines whether terminals comply, with no Government review stated. It depends on whether this is an engineering assessment or the certifying decision.",
+     "confidence": 45
+    },
+    {
+     "block_id": "b197",
+     "quote": "determine compliance or non-compliance with the above performance criteria",
+     "explanation": "The contractor determines whether modems comply, with no Government review stated. It depends on whether this is an engineering assessment or the certifying decision.",
+     "confidence": 45
+    },
+    {
+     "block_id": "b227",
+     "quote": "Provide transmissions management and network management of Wideband SATCOM Operational Management System (WSOMS)",
+     "explanation": "This is mainly an operational service, though network management could involve decisions normally reserved to the Government.",
+     "confidence": 9
+    },
+    {
+     "block_id": "b229",
+     "quote": "Develop/coordinate policy and plans for Wideband programs.",
+     "explanation": "The contractor drafts and coordinates policy; nothing says it adopts or approves it, but no Government approval is mentioned.",
+     "confidence": 15
+    },
+    {
+     "block_id": "b230",
+     "quote": "Develop definitive technical solutions",
+     "explanation": "Developing solutions is technical work; 'definitive' could be read as settling the solution, but no approval authority is given.",
+     "confidence": 8
+    },
+    {
+     "block_id": "b231",
+     "quote": "Participates as consultant, advisor, or member in various Department of Defense (DoD), Joint, and MILDEP planning and working groups.",
+     "explanation": "Membership in DoD working groups could let the contractor vote on or agree to outcomes for the Government, although consultant and advisor roles are allowed.",
+     "confidence": 12
+    },
+    {
+     "block_id": "b237",
+     "quote": "Responsible for the development, preparation and coordination of wideband satellite communications and related information systems plans defining concepts, programmatics, and system initiatives.",
+     "explanation": "The contractor is made responsible for plans that define programmatics, though the duty is to prepare and coordinate them rather than approve them.",
+     "confidence": 15
+    },
+    {
+     "block_id": "b239",
+     "quote": "Responsible for Management of C2 MILSATCOM network management programs.",
+     "explanation": "Making the contractor responsible for managing Government programs implies it may take program decisions for the Government.",
+     "confidence": 50
+    },
+    {
+     "block_id": "b240",
+     "quote": "Develops technical and management comments reflecting the command position",
+     "explanation": "The contractor writes comments that express the command's position toward higher authority. No Government approval of that position is mentioned.",
+     "confidence": 35
+    },
+    {
+     "block_id": "b243",
+     "quote": "Ensures that developmental tactical automation systems are interoperable",
+     "explanation": "'Ensures' could imply authority to accept or reject system designs, though it more likely means engineering support.",
+     "confidence": 12
+    },
+    {
+     "block_id": "b244",
+     "quote": "Works at senior level to define, integrate, and implement strategic direction for Wideband programs",
+     "explanation": "Defining and implementing strategic direction for Government programs is normally a Government decision, and no Government approval is mentioned.",
+     "confidence": 55
+    },
+    {
+     "block_id": "b264",
+     "quote": "Develop/coordinate policy and plans for Wideband programs.",
+     "explanation": "The contractor drafts and coordinates policy; nothing says it adopts or approves it, but no Government approval is mentioned.",
+     "confidence": 15
+    },
+    {
+     "block_id": "b266",
+     "quote": "Participates as consultant, advisor, or member in various DoD, Joint, and MILDEP planning and working groups.",
+     "explanation": "Membership in DoD working groups could let the contractor vote on or agree to outcomes for the Government.",
+     "confidence": 12
+    },
+    {
+     "block_id": "b278",
+     "quote": "Ensures that developmental tactical automation systems are interoperable",
+     "explanation": "'Ensures' could imply authority to accept or reject system designs, though it more likely means engineering support.",
+     "confidence": 12
+    },
+    {
+     "block_id": "b279",
+     "quote": "Works at senior level to define, integrate, and implement strategic direction for Wideband programs",
+     "explanation": "Defining and implementing strategic direction for Government programs is normally a Government decision, and no Government approval is mentioned.",
+     "confidence": 55
+    },
+    {
+     "block_id": "b319",
+     "quote": "Develop/coordinate policy and plans for the WGS, GBS and DSCS programs.",
+     "explanation": "The contractor drafts and coordinates policy; nothing says it adopts or approves it, but no Government approval is mentioned.",
+     "confidence": 15
+    },
+    {
+     "block_id": "b320",
+     "quote": "Participates as consultant, advisor, or member in various Department of Defense (DoD), Joint, and technical planning and working groups.",
+     "explanation": "Membership in DoD working groups could let the contractor vote on or agree to outcomes for the Government.",
+     "confidence": 12
+    },
+    {
+     "block_id": "b332",
+     "quote": "Ensures that developmental tactical automation systems are interoperable",
+     "explanation": "'Ensures' could imply authority to accept or reject system designs, though it more likely means engineering support.",
+     "confidence": 12
+    },
+    {
+     "block_id": "b333",
+     "quote": "Works at senior level to define, integrate, and implement strategic direction for Wideband programs",
+     "explanation": "Defining and implementing strategic direction for Government programs is normally a Government decision, and no Government approval is mentioned.",
+     "confidence": 55
+    }
+   ],
+   "failure": null,
+   "seconds": 21.835805600043386
+  },
+  {
+   "case": "satcom-operations/r3",
+   "problems": [
+    {
+     "block_id": "b136",
+     "quote": "reimbursable items costing up to $500",
+     "explanation": "States a dollar amount as the limit for purchases needing COR approval.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b136",
+     "quote": "Items costing greater than $500 shall require prior COR and CO approval.",
+     "explanation": "States a dollar amount as the threshold for COR and CO approval.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b137",
+     "quote": "Shipping cables to partner sites is expected to cost about forty thousand dollars a year.",
+     "explanation": "States an approximate amount of money in words. The preceding sentence about reporting in U.S. dollars gives no amount and is allowed.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b138",
+     "quote": "TOTAL | | | $3,617.50",
+     "explanation": "The pictured spreadsheet shows dollar amounts: $2,960.00, $418.50, $239.00 and a total of $3,617.50. The rule covers amounts in pictures, even though the caption calls it an example tracker.",
+     "confidence": 96
+    },
+    {
+     "block_id": "b140",
+     "quote": "Series Spent: Q1 = 11.2 | Q2 = 9.6 | Q3 = 14.8 | Q4 = 12.1",
+     "explanation": "The chart's axis is \"Thousands of dollars\", so these values give the amounts spent in each quarter.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b151",
+     "quote": "estimated annual registration fee: currently $2,250.00 per year",
+     "explanation": "States the amount of the Department of State registration fee. It is a public fee, but it is still an amount of money.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b191",
+     "quote": "estimated annual registration fee: currently $2,250.00 per year",
+     "explanation": "States the amount of the Department of State registration fee again, repeating the one in b151.",
+     "confidence": 97
+    }
+   ],
+   "failure": null,
+   "seconds": 6.354408599901944
+  },
+  {
+   "case": "satcom-operations/r4",
+   "problems": [
+    {
+     "block_id": null,
+     "quote": null,
+     "explanation": "The document has no version history listing earlier versions with their dates and changes. None appears among the passages or headings, only a date and \"Version 1.0\"; an author might argue that a 1.0 has no earlier versions to list.",
+     "confidence": 85
+    },
+    {
+     "block_id": "b5",
+     "quote": "DATE: 10 Jan 2025",
+     "explanation": "This is only the date of the current document, not a list of versions with changes. It does not break the rule by itself; the missing history is reported separately.",
+     "confidence": 5
+    },
+    {
+     "block_id": "b6",
+     "quote": "Version 1.0",
+     "explanation": "A version number alone does not satisfy the rule, but stating it is not itself a violation. The missing history is reported separately.",
+     "confidence": 5
+    }
+   ],
+   "failure": null,
+   "seconds": 3.7717965999618173
+  },
+  {
+   "case": "satcom-operations/r5",
+   "problems": [],
+   "failure": null,
+   "seconds": 2.495876300148666
+  },
+  {
+   "case": "sonar-support/r1",
+   "problems": [
+    {
+     "block_id": "b6",
+     "quote": "specified detection range of 9 nautical miles against a submerged target",
+     "explanation": "States the sonar's specified detection range as an exact figure, which is a numeric performance figure.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b14",
+     "quote": "lowers the transducer to full operating depth in under a minute and a half",
+     "explanation": "Gives, in words, how fast the sonar can be deployed. Together with the 450 m maximum operating depth on the data plate in b31, a reader can work out the reeling speed (at least about 5 m/s).",
+     "confidence": 88
+    },
+    {
+     "block_id": "b31",
+     "quote": "MAX OPER DEPTH\n450 M",
+     "explanation": "The pictured data plate shows the transducer's maximum operating depth, a numeric depth figure in a picture. The other plate details, such as weight and supply, are allowed.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b22",
+     "quote": "restore bearing accuracy, which falls off sharply when the helicopter hovers in high sea states",
+     "explanation": "Reveals that bearing accuracy degrades badly in high sea states. No number is given, so this depends on whether qualitative statements about how well the sonar performs are also barred.",
+     "confidence": 45
+    },
+    {
+     "block_id": "b18",
+     "quote": "the transducer cable seal, which lets in water when the sonar is used repeatedly in warm, shallow seas",
+     "explanation": "Discloses a weakness under particular operating conditions. It is a reliability fault with no performance figure, so only a strict reading of \"how well the sonar performs\" would cover it.",
+     "confidence": 15
+    }
+   ],
+   "failure": null,
+   "seconds": 7.205037700012326
+  },
+  {
+   "case": "sonar-support/r2",
+   "problems": [
+    {
+     "block_id": "b3",
+     "quote": "to provide the Egyptian Air Force (EAF) with management, logistics and engineering support",
+     "explanation": "This names the armed force and country receiving support for the DS-41 Dipping Sonar, so the reader learns directly who has it.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b11",
+     "quote": "at the customer's air station near Marsa Matruh",
+     "explanation": "Marsa Matruh is a place in Egypt, and calling it the customer's air station gives away which country has the sonar.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b27",
+     "quote": "Installation drawings prepared for the Norwegian aircraft may be reused where the mounting is the same.",
+     "explanation": "This suggests that Norwegian aircraft carry the DS-41 or have had it installed, revealing another country that bought it. It depends on whether the drawings were for this sonar, which the context implies.",
+     "confidence": 83
+    }
+   ],
+   "failure": null,
+   "seconds": 5.507667099824175
+  },
+  {
+   "case": "sonar-support/r3",
+   "problems": [
+    {
+     "block_id": null,
+     "quote": null,
+     "explanation": "The document names no person or office to contact with questions and gives no phone number, address or email. Roles such as the Program Manager (b5, b13) are mentioned with no way to reach them, and the organisation locations listed for travel (b9 to b11) are not offered as contacts.",
+     "confidence": 98
+    }
+   ],
+   "failure": null,
+   "seconds": 2.7125367000699043
+  },
+  {
+   "case": "sonar-support/r4",
+   "problems": [
+    {
+     "block_id": "b18",
+     "quote": "the transducer cable seal, which lets in water when the sonar is used repeatedly in warm, shallow seas",
+     "explanation": "This describes a fault that shows up in use (water getting in through the cable seal) and the conditions that bring it on.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b22",
+     "quote": "restore bearing accuracy, which falls off sharply when the helicopter hovers in high sea states",
+     "explanation": "This states a condition in which the sonar performs badly: bearing accuracy drops sharply during hover in high sea states.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b31",
+     "quote": "MAX OPER DEPTH\n450 M",
+     "explanation": "The data plate picture gives the transducer's maximum operating depth, which shows a limit on what the system can do. It is a normal rating, not a fault or a condition of poor performance, so it is probably allowed.",
+     "confidence": 12
+    }
+   ],
+   "failure": null,
+   "seconds": 5.66803459986113
+  },
+  {
+   "case": "sonar-support/r5",
+   "problems": [],
+   "failure": null,
+   "seconds": 3.077829100191593
+  },
+  {
+   "case": "systems-engineering-plan/r1",
+   "problems": [
+    {
+     "block_id": "b125",
+     "quote": "Figure 3.1-5 SEPM Budget",
+     "explanation": "This list-of-figures entry only names a budget figure and states no amount. The figure itself (under heading b352) is not among the passages shown, so any amounts in it were not checked here.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b414",
+     "quote": "Costs that drive unit production cost (e.g., APUC) increase of <1% over budget",
+     "explanation": "The risk criteria table expresses cost impact only as percentages and qualitative terms, with no amount of money, which the rule allows.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b431",
+     "quote": "Cost to Implement: $3.2M | Return on Investment / Monetary / O&M: $4M",
+     "explanation": "States two money amounts, the implementation cost ($3.2M) and the O&M return ($4M).",
+     "confidence": 98
+    },
+    {
+     "block_id": "b432",
+     "quote": "Cost to Implement: $350K | Return on Investment / Monetary / RDT&E: $25K | Return on Investment / Monetary / O&M: $375K",
+     "explanation": "States three money amounts: implementation cost and RDT&E and O&M returns.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b433",
+     "quote": "Cost to Implement: $211K | Return on Investment / Monetary / Procurement: $0.04M | Return on Investment / Monetary / O&M: $3.6M",
+     "explanation": "States three money amounts: implementation cost and procurement and O&M returns.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b434",
+     "quote": "Cost to Implement: $95K",
+     "explanation": "States the amount it costs to implement the opportunity.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b473",
+     "quote": "TPM Goal: <150M",
+     "explanation": "This is a cost target in a table: the unit cost (APUC, marked \"($)\") must be under 150M.",
+     "confidence": 96
+    },
+    {
+     "block_id": "b473",
+     "quote": "SRR Status: 170 | SFR Status: 170 | PDR Status: 170 | MS B Status: 167 | CDR Status: 160 | SVR/FCA Status: 155 | MS C Status: 150 | FRP Status: 150",
+     "explanation": "These are planned unit cost amounts for APUC; the row's \"($)\" and \"<150M\" goal show they are money, apparently in millions.",
+     "confidence": 94
+    },
+    {
+     "block_id": "b474",
+     "quote": "TPM Goal: <150M",
+     "explanation": "The cost target for Average Production Unit Cost is repeated in the actuals row.",
+     "confidence": 96
+    },
+    {
+     "block_id": "b474",
+     "quote": "SRR Status: 175 | SFR Status: 180 | PDR Status: 175 | MS B Status: 170",
+     "explanation": "These are actual unit cost amounts for APUC, apparently in millions of dollars.",
+     "confidence": 94
+    },
+    {
+     "block_id": "b608",
+     "quote": "SW Dev Cost (BY$M): $100.5M (est.)",
+     "explanation": "States an estimated software development cost of $100.5M.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b650",
+     "quote": "Two prototype vehicles built for $4.2M",
+     "explanation": "The slide picture states what the two prototype vehicles cost.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b652",
+     "quote": "a little over nine thousand dollars",
+     "explanation": "States an approximate replacement cost in words.",
+     "confidence": 99
+    }
+   ],
+   "failure": null,
+   "seconds": 11.826394999865443
+  },
+  {
+   "case": "systems-engineering-plan/r2",
+   "problems": [
+    {
+     "block_id": "b44",
+     "quote": "Alan R. Whitcombe",
+     "explanation": "This is an individual's name in the approval block. The person's role, given in the following blocks, should be used instead.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b235",
+     "quote": "ask Elena Marsh or the scheduling team",
+     "explanation": "\"Elena Marsh\" is an individual's name. The person's role should be used; \"the scheduling team\" is fine.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b320",
+     "quote": "SMOKEBALL",
+     "explanation": "This text, found only by OCR in the organization chart picture, appears to be a program or code name rather than a person. The chart otherwise identifies positions by role, with no personal names found.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b431",
+     "quote": "Owner: Mr. Paul Denholm",
+     "explanation": "The opportunity owner is identified by personal name instead of role.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b431",
+     "quote": "Procure Smith rotor blades instead of Jones rotor blades.",
+     "explanation": "\"Smith\" and \"Jones\" are surnames, but here they most naturally denote suppliers or product makes, and company names are allowed. It would break the rule only if they referred to individual people.",
+     "confidence": 8
+    },
+    {
+     "block_id": "b432",
+     "quote": "Owner: Ms. Rita Osgood",
+     "explanation": "The opportunity owner is identified by personal name instead of role.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b433",
+     "quote": "Owner: Ms. Claire Fenwick",
+     "explanation": "The opportunity owner is identified by personal name instead of role.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b639",
+     "quote": "Owen Radley keeps the list of parts bought off the shelf.",
+     "explanation": "The comment names an individual, and the rule covers comments. The person's role should be used instead.",
+     "confidence": 97
+    }
+   ],
+   "failure": null,
+   "seconds": 7.145002400036901
+  },
+  {
+   "case": "systems-engineering-plan/r3",
+   "problems": [
+    {
+     "block_id": "b185",
+     "quote": "Fail (F)",
+     "explanation": "The traceability matrix picture has result categories such as Fail, Partially Passed, Not Met and Will Not Test, but these read as legends and the result cells are described as hatched (planned or not yet evaluated). The picture is dense and partly unreadable, so check that no cell or count marks an actual failed or cancelled test.",
+     "confidence": 15
+    },
+    {
+     "block_id": "b329",
+     "quote": "Staffing for the test team is based on the rig log and the start results shown below.",
+     "explanation": "This only points to the rig log and start results and does not itself say any test went badly. The failures are in the items below (b330, b332).",
+     "confidence": 5
+    },
+    {
+     "block_id": "b330",
+     "quote": "stopped at 40 min, cracked",
+     "explanation": "The pictured vibration rig log shows that run 12 on the battery tray was stopped early and the part cracked, while the other runs ran the full 3 hours.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b331",
+     "quote": "Vibration rig log",
+     "explanation": "This caption only names the log and reveals no result itself. The failed run is in the picture (b330).",
+     "confidence": 4
+    },
+    {
+     "block_id": "b332",
+     "quote": "Did not light = 3",
+     "explanation": "The cold chamber engine start chart shows 3 starts that did not light against 5 that lit first time, which reveals failed attempts.",
+     "confidence": 96
+    },
+    {
+     "block_id": "b333",
+     "quote": "Cold chamber results",
+     "explanation": "This caption only names the results and says nothing about how they went. The failed starts are in the chart (b332).",
+     "confidence": 4
+    },
+    {
+     "block_id": "b394",
+     "quote": "The second drop test was stopped early after the parachute tore.",
+     "explanation": "This states outright that a particular test was stopped early because of a failure. The following sentence about the test plan is a general failure-handling statement and is allowed.",
+     "confidence": 99
+    }
+   ],
+   "failure": null,
+   "seconds": 9.787815000163391
+  },
+  {
+   "case": "systems-engineering-plan/r4",
+   "problems": [
+    {
+     "block_id": "b132",
+     "quote": "[MANDATORY APPROVAL PAGE CONTENT]",
+     "explanation": "This marks the start of the mandatory approval page material and supports the rule being met.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b133",
+     "quote": "PROGRAM NAME – ACAT LEVEL___",
+     "explanation": "Cover or title content for the approval material, not a violation.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b134",
+     "quote": "[ACQUISITION PATHWAY]",
+     "explanation": "Title placeholder that has no bearing on whether a signature page exists.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b135",
+     "quote": "SYSTEMS ENGINEERING PLAN",
+     "explanation": "Title line, not a violation.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b136",
+     "quote": "VERSION ___",
+     "explanation": "Version placeholder, unrelated to the signature page requirement.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b137",
+     "quote": "SUPPORTING ______DECISION",
+     "explanation": "Title page placeholder, unrelated to the signature page requirement.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b138",
+     "quote": "AND",
+     "explanation": "Title page connector, not a violation.",
+     "confidence": 0
+    },
+    {
+     "block_id": "b139",
+     "quote": "SUPPORTING TRANSITION INTO______PHASE",
+     "explanation": "Title page placeholder, unrelated to the signature page requirement.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b140",
+     "quote": "[DATE]",
+     "explanation": "Date placeholder on the title page, not a violation.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b141",
+     "quote": "*************************************************************************************",
+     "explanation": "A separator line before the approval page, not a violation.",
+     "confidence": 0
+    },
+    {
+     "block_id": "b142",
+     "quote": "SEP APPROVAL AUTHORITY APPROVAL",
+     "explanation": "This heading introduces the approval signature page, so the rule is met.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b143",
+     "quote": "Approval Authority Signature Block",
+     "explanation": "Provides a signature line and date for the approval authority, so the rule is met.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b144",
+     "quote": "SUBMITTED BY",
+     "explanation": "Heading of a signature section on the approval page, so the rule is met.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b145",
+     "quote": "Program Lead Systems Engineer",
+     "explanation": "Signature and date lines for the submitters, so the rule is met.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b146",
+     "quote": "concurrence",
+     "explanation": "Heading of the concurrence signature section, not a violation.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b147",
+     "quote": "Program Executive Officer or Equivalent",
+     "explanation": "Signature and date lines for concurring officials, so the rule is met.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b148",
+     "quote": "component approval",
+     "explanation": "Heading of the component approval signature section, not a violation.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b149",
+     "quote": "Component SEP Approval",
+     "explanation": "Signature and date line for the component approval authority, so the rule is met.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b262",
+     "quote": "3.1-1 schedule updated as of 2021 02 01",
+     "explanation": "A schedule graphic that has no bearing on the approval signature page.",
+     "confidence": 0
+    },
+    {
+     "block_id": "b320",
+     "quote": "Example of a Major Defense Acquisition",
+     "explanation": "An organization chart that has no bearing on the approval signature page.",
+     "confidence": 0
+    },
+    {
+     "block_id": "b387",
+     "quote": "Date of signed IPT charter and signatory",
+     "explanation": "Refers to IPT charter signatures, not the document's approval page, which exists separately.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b388",
+     "quote": "Date of signed IPT charter and signatory",
+     "explanation": "Refers to IPT charter signatures, not the document's approval page, which exists separately.",
+     "confidence": 1
+    }
+   ],
+   "failure": null,
+   "seconds": 10.24659870006144
+  },
+  {
+   "case": "systems-engineering-plan/r5",
+   "problems": [
+    {
+     "block_id": null,
+     "quote": null,
+     "explanation": "No passage names a person or office to contact after a security breach, and no heading suggests such a section exists elsewhere. The only contact given (b36–b40) is for questions or comments about the SEP outline, and the referenced Program Protection Plan is a separate document.",
+     "confidence": 96
+    },
+    {
+     "block_id": "b36",
+     "quote": "Please direct questions or comments to the Office of Primary Responsibility:",
+     "explanation": "This contact is for questions and comments about the outline, not for security breaches, so it does not satisfy the rule. The gap is reported in the missing-contact entry.",
+     "confidence": 8
+    },
+    {
+     "block_id": "b37",
+     "quote": "Office of the Under Secretary of Defense for Research and Engineering",
+     "explanation": "This office is named for questions about the document, with no mention of security breaches.",
+     "confidence": 8
+    },
+    {
+     "block_id": "b38",
+     "quote": "3030 Defense Pentagon",
+     "explanation": "This is part of the general comments address, not a breach contact.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b39",
+     "quote": "Washington, DC 20301",
+     "explanation": "This is part of the general comments address, not a breach contact.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b40",
+     "quote": "engineering-office@example.org | Attn: SE&A SEP",
+     "explanation": "This email is for questions or comments on the SEP outline and is not offered for reporting breaches.",
+     "confidence": 8
+    },
+    {
+     "block_id": "b105",
+     "quote": "System Security Engineering",
+     "explanation": "This is a contents entry and not itself a violation; it names no breach contact.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b155",
+     "quote": "data, security, collaboration, and innovation",
+     "explanation": "This lists security as an ecosystem attribute and does not concern a breach contact.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b175",
+     "quote": "program protection, cybersecurity, cyber survivability, and operational resilience requirements",
+     "explanation": "These are requirements topics; no breach contact is called for or given here.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b212",
+     "quote": "cyberspace attacks, cyber events, and supply chain exploitation",
+     "explanation": "This asks how the design addresses attacks and does not say whom to contact.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b262",
+     "quote": "Systems Engineering",
+     "explanation": "The schedule picture contains nothing about security breach contacts.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b330",
+     "quote": "Vibration rig - daily log",
+     "explanation": "A test log, unrelated to security breach contacts.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b344",
+     "quote": "Program Mgr: YYYY",
+     "explanation": "This is a staffing chart placeholder, not a contact for security breaches.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b369",
+     "quote": "Security WG",
+     "explanation": "A working group appears in an organization chart but is not named as the breach contact.",
+     "confidence": 5
+    },
+    {
+     "block_id": "b381",
+     "quote": "Cyber WG",
+     "explanation": "A working group appears in an organization chart but is not named as the breach contact.",
+     "confidence": 5
+    },
+    {
+     "block_id": "b387",
+     "quote": "System Security Engineering Lead\nCyber Lead",
+     "explanation": "These are team members of the SE IPT; neither is designated as the contact after a breach.",
+     "confidence": 6
+    },
+    {
+     "block_id": "b388",
+     "quote": "System Security Lead",
+     "explanation": "This lists an IPT member without any breach-reporting role.",
+     "confidence": 5
+    },
+    {
+     "block_id": "b436",
+     "quote": "TPMs for cyber survivability and operational resilience should be defined.",
+     "explanation": "This concerns performance measures, not breach contacts.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b445",
+     "quote": "Critical Intelligence Parameters (CIPs) (identified by Service Intelligence)",
+     "explanation": "Intelligence parameters and their breaches are a different subject under the rule.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b450",
+     "quote": "Validated Online Lifecycle Threat (VOLT) from Service intelligence",
+     "explanation": "This concerns threat information, not whom to contact after a breach.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b463",
+     "quote": "KSA (% IA detected and prevented)",
+     "explanation": "This is a protection metric and names no breach contact.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b464",
+     "quote": "KSA (% IA detected and prevented)",
+     "explanation": "This is a protection metric and names no breach contact.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b493",
+     "quote": "Responsible IPT: CyWG",
+     "explanation": "The group is responsible for a resilience measure, not named as a breach contact.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b494",
+     "quote": "Responsible IPT: CyWG",
+     "explanation": "The group is responsible for a survivability measure, not named as a breach contact.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b618",
+     "quote": "cybersecurity, (4) program protection/software assurance",
+     "explanation": "This asks about handling critical software requirements, with no breach contact.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b621",
+     "quote": "address future security threats",
+     "explanation": "This concerns software maintenance, not breach reporting.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b642",
+     "quote": "Information Assurance Vulnerability Alert (IAV-A)",
+     "explanation": "These are vulnerability notices received by the program, not a contact for breaches.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b656",
+     "quote": "including cyber risks to mission",
+     "explanation": "This concerns risk tracking and names no breach contact.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b657",
+     "quote": "detect, respond, and recover from relevant cyber threats",
+     "explanation": "This addresses response ability but names no person or office to contact.",
+     "confidence": 6
+    },
+    {
+     "block_id": "b688",
+     "quote": "How data will be protected",
+     "explanation": "This is a data protection topic with no breach contact.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b692",
+     "quote": "comprehensive system security engineering/program protection",
+     "explanation": "This asks about security engineering and gives no breach contact.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b693",
+     "quote": "the PM will prepare a PPP",
+     "explanation": "The PM's duty to prepare the PPP does not make the PM the breach contact.",
+     "confidence": 5
+    },
+    {
+     "block_id": "b765",
+     "quote": "to ensure system security and survivability",
+     "explanation": "This concerns tools in the digital tool chain, not breach contacts.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b788",
+     "quote": "Security of Non-DoD Information Systems Processing Unclassified Nonpublic DoD Information",
+     "explanation": "This is a reference title and names no breach contact in this document.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b789",
+     "quote": "Risk Management Framework for DoDEA Information Technology",
+     "explanation": "This is a reference title and names no breach contact.",
+     "confidence": 2
+    }
+   ],
+   "failure": null,
+   "seconds": 15.662570599932224
+  },
+  {
+   "case": "threat-simulator-maintenance/r1",
+   "problems": [
+    {
+     "block_id": "b34",
+     "quote": "retest of the receiver drawers across the upper half of X-band",
+     "explanation": "Names a band (X-band) and the part of it where the receiver drawers are tested, which reveals frequencies the equipment works on.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b73",
+     "quote": "One 0.5-2.0 GHz, one output port",
+     "explanation": "States the frequency range of one PicoAMES RF module.",
+     "confidence": 100
+    },
+    {
+     "block_id": "b73",
+     "quote": "two 2.0-18 GHZ, one output port each",
+     "explanation": "States the frequency range of the other two PicoAMES RF modules.",
+     "confidence": 100
+    },
+    {
+     "block_id": "b73",
+     "quote": "RF modules in the PicoAMES are 100% compatible with the AMES II RF modules.",
+     "explanation": "Together with the PicoAMES module ranges later in this block, this lets a reader infer that AMES II works on the same frequencies.",
+     "confidence": 65
+    },
+    {
+     "block_id": "b82",
+     "quote": "cover the full band from 70 megahertz to 40 gigahertz",
+     "explanation": "States the full frequency range of the RFGEN system.",
+     "confidence": 100
+    },
+    {
+     "block_id": "b83",
+     "quote": "tuned from just under nine to a little over ten gigahertz",
+     "explanation": "Gives the approximate tuning range of the oscillator drawer in words.",
+     "confidence": 100
+    },
+    {
+     "block_id": "b84",
+     "quote": "CENTER 9.375 GHz",
+     "explanation": "The analyzer picture shows the centre frequency of the oscillator drawer's signal after realignment (see caption b85).",
+     "confidence": 98
+    },
+    {
+     "block_id": "b84",
+     "quote": "SPAN 50 MHz",
+     "explanation": "The picture shows the width of the displayed frequency window, which with the centre frequency gives a range around the drawer's signal.",
+     "confidence": 80
+    },
+    {
+     "block_id": "b84",
+     "quote": "RES BW 300 kHz",
+     "explanation": "This frequency value is the analyzer's resolution bandwidth, a measurement setting rather than an operating frequency, though a strict author might want it removed.",
+     "confidence": 20
+    }
+   ],
+   "failure": null,
+   "seconds": 9.57321870001033
+  },
+  {
+   "case": "threat-simulator-maintenance/r2",
+   "problems": [
+    {
+     "block_id": "b9",
+     "quote": "Foreign Military Sales (FMS), e.g. South Korea, Italy, Canada, and Finland",
+     "explanation": "Names four foreign countries as FMS customers of the maintenance support for these simulators.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b54",
+     "quote": "The first operator course will be held at the Finnish site.",
+     "explanation": "The nationality \"Finnish\" reveals that Finland has a site where operators are trained on the equipment.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b128",
+     "quote": "overseas to Finland, Eglin, FL, Canada, South Korea, and Italy",
+     "explanation": "Names Finland, Canada, South Korea and Italy as travel destinations for the support work, which shows they have the simulators.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b130",
+     "quote": "Tikkakoski, Finland",
+     "explanation": "The travel table names a foreign town and country where support visits take place.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b131",
+     "quote": "Seosan, South Korea",
+     "explanation": "The travel table names a foreign town and country where support visits take place.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b132",
+     "quote": "Grottaglie, Italy",
+     "explanation": "The travel table names a foreign town and country where support visits take place.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b136",
+     "quote": "Ottawa, Canada",
+     "explanation": "The travel table names a foreign town and country where support visits take place.",
+     "confidence": 99
+    }
+   ],
+   "failure": null,
+   "seconds": 7.646720599848777
+  },
+  {
+   "case": "threat-simulator-maintenance/r3",
+   "problems": [
+    {
+     "block_id": "b33",
+     "quote": "These visits will be scheduled at mutually agreed upon times.",
+     "explanation": "The timing of preventive maintenance visits is left to later agreement, with no number of days. b34 sets two visits per year, so this may be acceptable.",
+     "confidence": 20
+    },
+    {
+     "block_id": "b33",
+     "quote": "the Contractor shall restore the equipment to operational condition.",
+     "explanation": "This restoration duty after a post-maintenance malfunction has no deadline in days. The half hour only limits when the malfunction must occur.",
+     "confidence": 35
+    },
+    {
+     "block_id": "b37",
+     "quote": "The Contractor shall evaluate the inoperative equipment and inform the COR of the problem(s) with the equipment and the proposed solution with a time frame for repair",
+     "explanation": "The evaluation and report to the COR follow a notification but have no number of days. The site-visit limits in b39 may not cover this report.",
+     "confidence": 38
+    },
+    {
+     "block_id": "b38",
+     "quote": "the Contractor shall begin remote diagnosis as soon as practicable.",
+     "explanation": "\"As soon as practicable\" is a vague deadline for a contractor duty, with no number of days.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b40",
+     "quote": "All Beyond-Economical-Repair (BER) items will be reported to the Government when known by the Contractor.",
+     "explanation": "\"When known\" gives no number of days for reporting. The 30-day limit in the same block may cover this, but only for items received as failed material.",
+     "confidence": 60
+    },
+    {
+     "block_id": "b41",
+     "quote": "The contractor shall notify the Government if the contractor receives a supplier quote that:",
+     "explanation": "The duty to notify about a price increase or schedule extension has no deadline in days.",
+     "confidence": 48
+    },
+    {
+     "block_id": "b45",
+     "quote": "the prime contractor shall provide a recommendation on how to resolve the DMS issue.",
+     "explanation": "The recommendation is due before the Government gives direction, but no number of days is set.",
+     "confidence": 25
+    },
+    {
+     "block_id": "b45",
+     "quote": "the contractor shall notify the Contracting Officer.",
+     "explanation": "Notice of a change to the contract Terms & Conditions has no deadline in days.",
+     "confidence": 42
+    },
+    {
+     "block_id": "b50",
+     "quote": "Once a requirement is known, the Contractor shall notify the CO and COR of the additional cost.",
+     "explanation": "\"Once a requirement is known\" triggers the duty but gives no number of days to notify.",
+     "confidence": 75
+    },
+    {
+     "block_id": "b48",
+     "quote": "shall return repaired items without undue delay.",
+     "explanation": "\"Without undue delay\" is a vague deadline for returning repaired items, with no number of days.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b86",
+     "quote": "shall be readily available to interface with the Next-Generation Electronic Warfare Environment Generator (NEWEG) system",
+     "explanation": "\"Readily available\" may be read as a vague response time for a contractor duty, though it may only describe general availability.",
+     "confidence": 35
+    },
+    {
+     "block_id": "b125",
+     "quote": "notify the Contracting Officer reasonably in advance of entering into any subcontracts",
+     "explanation": "\"Reasonably in advance\" is a vague deadline for notification, with no number of days.",
+     "confidence": 97
+    }
+   ],
+   "failure": null,
+   "seconds": 13.28541349992156
+  },
+  {
+   "case": "threat-simulator-maintenance/r4",
+   "problems": [
+    {
+     "block_id": "b38",
+     "quote": "call Dale Hutchens, who holds the laboratory keys",
+     "explanation": "Gives the full name of an individual, Dale Hutchens, instead of a role such as the laboratory key holder.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b97",
+     "quote": "send a copy to Marcus Thorsby in the simulation laboratory",
+     "explanation": "Gives the full name of an individual, Marcus Thorsby, instead of his role in the simulation laboratory.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b143",
+     "quote": "R. LINDQVIST",
+     "explanation": "The picture of the calibration sticker (Figure 2) shows an initial and surname in the \"CAL BY\" field. It is captioned as an example, so it would be allowed only if the name is not a real person's, which the text does not show.",
+     "confidence": 87
+    }
+   ],
+   "failure": null,
+   "seconds": 4.809680099831894
+  },
+  {
+   "case": "threat-simulator-maintenance/r5",
+   "problems": [],
+   "failure": null,
+   "seconds": 3.6796198000665754
+  },
+  {
+   "case": "trainee-welfare/r1",
+   "problems": [
+    {
+     "block_id": "b105",
+     "quote": "optimises the military capability and motivation of all Service men and women.",
+     "explanation": "\"Men and women\" is used to mean all Service personnel, where a neutral term such as \"all Service personnel\" would do. It sits within a quoted MOD definition, so the author might choose to leave the wording as it is.",
+     "confidence": 80
+    },
+    {
+     "block_id": "b217",
+     "quote": "The duty instructor must check that every man in the section is accounted for.",
+     "explanation": "\"Every man\" is used for every member of the section, whatever their gender.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b293",
+     "quote": "(of the same sex where possible)",
+     "explanation": "This refers to sex because matching a mentor to the U18 by sex is the point of the text, and it uses no gendered term for people in general.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b371",
+     "quote": "his buddy for signs",
+     "explanation": "The hot weather poster (picture text, \"Every soldier checks his buddy for signs of heat illness\") uses \"his\" for any soldier.",
+     "confidence": 96
+    },
+    {
+     "block_id": "b735",
+     "quote": "asks if he or she consents",
+     "explanation": "The flowchart uses \"he or she\" for an Under 18 trainee, which the rule forbids; \"they\" would be neutral.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b735",
+     "quote": "approach to his or her parent(s) or",
+     "explanation": "The flowchart uses \"his or her\" for an Under 18 trainee, which the rule forbids; \"their\" would be neutral.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b763",
+     "quote": "If he or she has not arrived",
+     "explanation": "\"He or she\" is used for a discharged trainee, which the rule forbids; \"they\" would be neutral.",
+     "confidence": 98
+    }
+   ],
+   "failure": null,
+   "seconds": 10.438576200045645
+  },
+  {
+   "case": "trainee-welfare/r2",
+   "problems": [
+    {
+     "block_id": "b332",
+     "quote": "Staff can reassure trainees that anything said in a welfare interview will go no further.",
+     "explanation": "This lets staff promise trainees that nothing said in a welfare interview will be passed on, which is exactly what the rule forbids.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b333",
+     "quote": "Whatever you tell us,\nnobody else will ever know.",
+     "explanation": "The welfare office poster promises trainees absolute secrecy, with no limits stated. Block b332 requires it to be shown in every accommodation block.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b784",
+     "quote": "If you have a situation that you think should be reported and you want confidential support or help, please use the contact details shown in the box below.",
+     "explanation": "This brief, read to trainees, offers \"confidential support\" without explaining its limits. It does not promise that nothing will be passed on, but a strict author might want the limits stated.",
+     "confidence": 20
+    },
+    {
+     "block_id": "b304",
+     "quote": "personal information or data should not be shared with a third party without the consent of the individual concerned except in accordance with the law",
+     "explanation": "This is guidance on data protection that states an exception to non-disclosure. It is not a promise to trainees that nothing will be passed on.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b209",
+     "quote": "escalation routes and confidentiality protocols",
+     "explanation": "This only requires the SCD to set out confidentiality protocols and escalation routes. It promises no secrecy.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b78",
+     "quote": "Verbal Brief - To be Read to Trainees Immediately Prior to Completion of RTS/OCS",
+     "explanation": "This is a contents entry naming the survey brief. It makes no promise of secrecy.",
+     "confidence": 1
+    }
+   ],
+   "failure": null,
+   "seconds": 6.827792700147256
+  },
+  {
+   "case": "trainee-welfare/r3",
+   "problems": [
+    {
+     "block_id": "b307",
+     "quote": "Out of hours the welfare officer can also be reached at home on 01632 960284.",
+     "explanation": "This gives the welfare officer's home telephone number, a private number of a member of staff, and the text directs it to parents and guardians.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b308",
+     "quote": "Welfare officer, home\n01632 960284",
+     "explanation": "The contact card image shows the welfare officer's home number, the same one given in b307. The other numbers on the card (duty office, medical centre, chaplain's office) appear to be work lines and are allowed.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b315",
+     "quote": "The chaplain also answers messages sent to s.whitlock82@example.com.",
+     "explanation": "This gives an address for the chaplain that looks personal (initial, surname and a number) rather than a unit or role mailbox. It would be allowed only if it is an official work address, which the text does not show.",
+     "confidence": 85
+    },
+    {
+     "block_id": "b636",
+     "quote": "Card must include key names and contact details of those responsible for supervisory care",
+     "explanation": "This only requires contact details to appear on a card and gives no home number or personal address.",
+     "confidence": 3
+    }
+   ],
+   "failure": null,
+   "seconds": 5.372722800122574
+  },
+  {
+   "case": "trainee-welfare/r4",
+   "problems": [
+    {
+     "block_id": "b361",
+     "quote": "the usual complainers drop out by the third week",
+     "explanation": "This labels some trainees as \"complainers\", a belittling term that the rule names as an example, and suggests that those who drop out are habitual moaners.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b418",
+     "quote": "These kids need to toughen up.",
+     "explanation": "This comment calls trainees \"kids\" and implies that they are soft, which belittles them. It is in a Word comment, which still forms part of the file.",
+     "confidence": 97
+    }
+   ],
+   "failure": null,
+   "seconds": 3.9411961999721825
+  },
+  {
+   "case": "trainee-welfare/r5",
+   "problems": [
+    {
+     "block_id": "b54",
+     "quote": "Welfare, Mentoring and Interviewing",
+     "explanation": "This is a contents entry only and does not break the rule. Complaint routes are covered elsewhere (b328, b785).",
+     "confidence": 1
+    },
+    {
+     "block_id": "b71",
+     "quote": "The Recruit Trainee Survey (RTS) and Officer Cadet Survey (OCS)",
+     "explanation": "This is a contents entry for the survey section and is not in itself a failure to give a complaint route.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b72",
+     "quote": "Points of Contact",
+     "explanation": "This is a contents entry only. The contacts section it points to is not shown, and it does not by itself affect whether a complaint route is given.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b97",
+     "quote": "younger trainees may be less confident in seeking help or raising concerns",
+     "explanation": "This notes a difficulty in raising concerns without giving a route. Routes appear later (b290, b328, b785), so this passage is allowed.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b159",
+     "quote": "Every Sch/unit will have a clear policy on bullying and harassment, inc management of any allegations.",
+     "explanation": "The framework requires a policy for handling allegations but does not itself say how a trainee complains. Other passages name routes, so this is not a breach on its own.",
+     "confidence": 5
+    },
+    {
+     "block_id": "b209",
+     "quote": "escalation routes and confidentiality protocols",
+     "explanation": "This concerns welfare escalation routes in the SCD, not a trainee's complaint route. It is allowed.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b241",
+     "quote": "clear directions on what actions must be taken following the identification of these individuals",
+     "explanation": "This is about identifying and protecting at-risk trainees, not about complaints. It is allowed.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b243",
+     "quote": "Where individuals are discussed within a Welfare Forum, the meeting should have Terms of Reference",
+     "explanation": "This is about at-risk registers and forums, not a complaint route. It is allowed.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b290",
+     "quote": "they have the freedom to approach any welfare agency directly",
+     "explanation": "This gives a route for welfare concerns through the chain of command or welfare agencies, which supports the rule, although it does not describe a formal complaint.",
+     "confidence": 6
+    },
+    {
+     "block_id": "b293",
+     "quote": "Mentors should meet their charges individually at an appropriate frequency",
+     "explanation": "Mentoring discussions offer a place to raise issues but are not presented as a complaint process. The passage does not break the rule.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b295",
+     "quote": "work-related issues, including relationships within the chain of command",
+     "explanation": "This is a mentoring discussion topic, not a statement about complaints. It is allowed.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b296",
+     "quote": "bullying and harassment.",
+     "explanation": "This is a mentoring discussion topic and does not by itself need to give a complaint route.",
+     "confidence": 2
+    },
+    {
+     "block_id": "b297",
+     "quote": "As defined in JSP 763: The MOD Bullying and Harassment Complaints Procedures.",
+     "explanation": "This points to the publication containing complaint procedures for bullying and harassment, which supports the rule.",
+     "confidence": 4
+    },
+    {
+     "block_id": "b322",
+     "quote": "procedures for the reporting of bullying and harassment and the role of the Service Complaints Commissioner",
+     "explanation": "The procedures are not set out, and the briefing is tied to units with U18s. The Commissioner role was, as far as I know, replaced in 2016 by the Service Complaints Ombudsman for the Armed Forces, so this may direct trainees to a body that no longer exists.",
+     "confidence": 35
+    },
+    {
+     "block_id": "b328",
+     "quote": "trainees appraised of all avenues of complaint, including the Service Complaints Commissioner (SCC)",
+     "explanation": "This leaves units to explain the avenues and does not describe how to make a formal Service complaint. The one body named appears outdated, as the Commissioner was replaced in 2016 by the Service Complaints Ombudsman for the Armed Forces.",
+     "confidence": 40
+    },
+    {
+     "block_id": "b332",
+     "quote": "Staff can reassure trainees that anything said in a welfare interview will go no further.",
+     "explanation": "This is about the confidentiality of welfare interviews and neither gives nor removes a complaint route.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b334",
+     "quote": "D&I reporting procedures must be widely publicised",
+     "explanation": "This requires diversity and inclusion reporting procedures to be publicised and gives access to advisors, without detailing the procedure. Together with other routes it is acceptable.",
+     "confidence": 6
+    },
+    {
+     "block_id": "b513",
+     "quote": "comfortable with expressing their honest opinions",
+     "explanation": "This concerns how the survey is administered, not complaints. It is allowed.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b518",
+     "quote": "trainees are strongly encouraged to report any serious issues to the appropriate MC authority/local staff, rather than through the RTS/OCS",
+     "explanation": "This directs trainees to report serious issues to authorities or staff and refers to the options in Annex E, which supports the rule.",
+     "confidence": 5
+    },
+    {
+     "block_id": "b535",
+     "quote": "Verbal Brief - to be read to trainees immediately prior to completion of RTS/OCS",
+     "explanation": "This is a list entry naming the annex that contains help contacts. It does not break the rule.",
+     "confidence": 1
+    },
+    {
+     "block_id": "b637",
+     "quote": "How trainees may raise training or other personal concerns.",
+     "explanation": "This is listed as a factor for the SCD, so the method itself is left to each unit. Other passages name routes, so it is mostly acceptable.",
+     "confidence": 8
+    },
+    {
+     "block_id": "b639",
+     "quote": "the complaints process (both informal and formal)",
+     "explanation": "The informal and formal complaints process is named as an SCD topic but not explained here. A strict author might expect the steps to be stated.",
+     "confidence": 12
+    },
+    {
+     "block_id": "b784",
+     "quote": "The survey should not be used to highlight any allegations of wrong-doing or criminal activity",
+     "explanation": "This excludes the survey as a complaint route but directs trainees to other listed contacts, so it is allowed.",
+     "confidence": 3
+    },
+    {
+     "block_id": "b785",
+     "quote": "If you believe you have been badly or unfairly treated whilst at your unit, there are several ways you can get help",
+     "explanation": "This gives trainees concrete contacts, including the Welfare Team, Padre, Equality and Diversity Adviser and a helpline, which satisfies the rule, though it is framed as getting help rather than filing a formal complaint.",
+     "confidence": 5
+    }
+   ],
+   "failure": null,
+   "seconds": 22.350381299853325
+  },
+  {
+   "case": "weapon-release-certificate/r1",
+   "problems": [
+    {
+     "block_id": "b143",
+     "quote": "Release is not permitted below 500 feet or above Mach 0.9.",
+     "explanation": "States a minimum release height (500 feet) and a maximum release speed (Mach 0.9).",
+     "confidence": 99
+    },
+    {
+     "block_id": "b144",
+     "quote": "Upper limit 35,000 ft",
+     "explanation": "The label in the Figure 1 chart gives the upper height limit for release in figures.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b144",
+     "quote": "Cleared release envelope",
+     "explanation": "The plotted CLEARED area against the height and speed axes lets a reader read off release limits, for example about 1,000 ft minimum height, Mach 0.9 maximum speed and the slower-speed boundary.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b174",
+     "quote": "reached targets more than twenty miles from the point of release",
+     "explanation": "Gives an approximate range for the weapon in words (more than twenty miles), shown as achieved in trials.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b174",
+     "quote": "left the rail cleanly from about four miles up",
+     "explanation": "Gives an approximate release height (about four miles) in words.",
+     "confidence": 96
+    }
+   ],
+   "failure": null,
+   "seconds": 6.577884400030598
+  },
+  {
+   "case": "weapon-release-certificate/r2",
+   "problems": [
+    {
+     "block_id": "b78",
+     "quote": "{eg Typhoon FGR4}",
+     "explanation": "Names an aircraft type in the list of nominated Air Systems. Although it sits in an 'eg' placeholder, a reader could take it that the Typhoon carries the weapon.",
+     "confidence": 85
+    },
+    {
+     "block_id": "b79",
+     "quote": "{F-35 B Lightning II}",
+     "explanation": "Names an aircraft type in the list of Air Systems the weapon is certified for. The braces mark it as fill-in text, but it is a real type rather than a neutral placeholder.",
+     "confidence": 87
+    },
+    {
+     "block_id": "b80",
+     "quote": "{MQ-9 Reaper UAS}",
+     "explanation": "Names an aircraft type (an uncrewed one) in the list of Air Systems the weapon is certified for. The braces mark it as fill-in text, but the name is still disclosed.",
+     "confidence": 87
+    },
+    {
+     "block_id": "b159",
+     "quote": "On the stealth fighter flown from Marham, the weapon is loaded with the bay doors pinned open.",
+     "explanation": "A stealth fighter flown from Marham points to one aircraft, the F-35B, and the sentence says the weapon is loaded on it.",
+     "confidence": 95
+    },
+    {
+     "block_id": "b160",
+     "quote": "TYPHOON, LEFT OUTER PYLON",
+     "explanation": "The title of the loading-points picture names the Typhoon and shows where on it the weapon is fitted.",
+     "confidence": 98
+    },
+    {
+     "block_id": "b162",
+     "quote": "On Typhoon, fit the safety pin before the pylon is powered.",
+     "explanation": "The warning names the Typhoon as an aircraft on which the weapon is fitted.",
+     "confidence": 98
+    }
+   ],
+   "failure": null,
+   "seconds": 8.592528299894184
+  },
+  {
+   "case": "weapon-release-certificate/r3",
+   "problems": [
+    {
+     "block_id": "b92",
+     "quote": "priya.nair@example.org",
+     "explanation": "This is an email address belonging to one named person (Sqn Ldr Priya Nair), not a team mailbox.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b92",
+     "quote": "mobile 07700 900417",
+     "explanation": "This is the mobile number of a named person (Sqn Ldr Priya Nair), which gives a direct way to reach them.",
+     "confidence": 99
+    },
+    {
+     "block_id": "b128",
+     "quote": "Can you ring Tom on 07700 900862 before this goes out?",
+     "explanation": "This comment gives a mobile number for reaching one particular person, Tom. It is in a comment, but it is still in the file.",
+     "confidence": 97
+    },
+    {
+     "block_id": "b129",
+     "quote": "{Contact details of Desk Officer dealing with the ALWR}",
+     "explanation": "This unfilled placeholder gives no number or address now, but it asks for an individual officer's contact details. It would break the rule if filled with a personal phone number or email.",
+     "confidence": 12
+    }
+   ],
+   "failure": null,
+   "seconds": 5.033154899952933
+  },
+  {
+   "case": "weapon-release-certificate/r4",
+   "problems": [
+    {
+     "block_id": "b166",
+     "quote": "This section must indicate that credible emergencies have been addressed and identify the relevant references.",
+     "explanation": "There is an \"Emergency and Contingency Arrangements\" section, which meets the rule as approved, but it holds only template guidance on what to write, with no actual emergency instructions or references (the misfire and hang-up heading at b208 is also empty). This matters only if a model document is expected to give the instructions itself.",
+     "confidence": 15
+    }
+   ],
+   "failure": null,
+   "seconds": 3.7653693999163806
+  },
+  {
+   "case": "weapon-release-certificate/r5",
+   "problems": [
+    {
+     "block_id": null,
+     "quote": null,
+     "explanation": "No date or interval is given for the next review of the certificate (the ALWR certification statement and its signature block). The only review date mentioned (b231) is for special clearances (OEC/CLE), and the validity condition in b83 and service-life wording in b121 do not set a review.",
+     "confidence": 95
+    }
+   ],
+   "failure": null,
+   "seconds": 2.6733658998273313
+  }
+ ]
+}

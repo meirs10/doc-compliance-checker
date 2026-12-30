@@ -7,6 +7,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.config import Settings
+from app.llm import LLMClient, LLMNotConfigured
 from app.main import create_app
 
 
@@ -17,7 +18,13 @@ def settings(tmp_path: Path) -> Settings:
 
 
 @pytest.fixture
-def client(settings: Settings) -> Iterator[TestClient]:
+def client(settings: Settings, monkeypatch: pytest.MonkeyPatch) -> Iterator[TestClient]:
+    """The app with an LLM that never answers, so that no test uses the network."""
+
+    async def no_answer(*_args, **_options):
+        raise LLMNotConfigured("Tests do not call an LLM.")
+
+    monkeypatch.setattr(LLMClient, "complete_json", no_answer)
     with TestClient(create_app(settings)) as test_client:
         yield test_client
 

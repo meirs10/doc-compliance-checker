@@ -1,0 +1,4282 @@
+{
+ "name": "satcom-operations",
+ "token_count": 26762,
+ "blocks": [
+  {
+   "id": "b1",
+   "kind": "text_box",
+   "text": "Alt text: Logo",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b2",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nSPACE OPS\nText copied by the vision model:\nSPACE OPS\nDescription by the vision model:\nAn icon or emblem consisting of a circular dark slate-blue line enclosing a centered plus sign (or crosshair) with line thickness matching the circle. Directly beneath the circular icon, the words \"SPACE OPS\" are printed in an all-caps, bold, sans-serif font of the same dark slate-blue color, set against a plain white background.",
+   "section_path": [],
+   "image_id": "img1"
+  },
+  {
+   "id": "b3",
+   "kind": "paragraph",
+   "text": "Performance Work Statement (PWS)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b4",
+   "kind": "paragraph",
+   "text": "MILSATCOM Satellite Operations and International Partners Support",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b5",
+   "kind": "paragraph",
+   "text": "DATE: 10 Jan 2025",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b6",
+   "kind": "paragraph",
+   "text": "Version 1.0",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b7",
+   "kind": "paragraph",
+   "text": "Table of Contents",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b8",
+   "kind": "paragraph",
+   "text": "1 Introduction/Background\t3",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b9",
+   "kind": "paragraph",
+   "text": "1.1 Mission Overview\t3",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b10",
+   "kind": "paragraph",
+   "text": "1.2 Scope\t3",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b11",
+   "kind": "paragraph",
+   "text": "2 General Requirements\t3",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b12",
+   "kind": "paragraph",
+   "text": "2.1 Non-Personal Services\t3",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b13",
+   "kind": "paragraph",
+   "text": "2.2 Contractor Management\t3",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b14",
+   "kind": "paragraph",
+   "text": "2.3 Contractor Personnel, Disciplines, and Specialties\t4",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b15",
+   "kind": "paragraph",
+   "text": "2.4 Location and Hours of Work\t5",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b16",
+   "kind": "paragraph",
+   "text": "2.5 Travel / Temporary Duty (TDY)\t6",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b17",
+   "kind": "paragraph",
+   "text": "2.6 Security and Safety\t6",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b18",
+   "kind": "paragraph",
+   "text": "2.7 Manpower Reporting\t7",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b19",
+   "kind": "paragraph",
+   "text": "2.8 Documentation\t8",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b20",
+   "kind": "paragraph",
+   "text": "2.9 Performance Evaluation.\t8",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b21",
+   "kind": "paragraph",
+   "text": "2.10 Government Furnished\t9",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b22",
+   "kind": "paragraph",
+   "text": "3 Performance Requirements\t10",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b23",
+   "kind": "paragraph",
+   "text": "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded\t10",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b24",
+   "kind": "paragraph",
+   "text": "3.6b Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)\t12",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b25",
+   "kind": "paragraph",
+   "text": "4 Applicable Publications\t14",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b26",
+   "kind": "paragraph",
+   "text": "5 Deliverables\t14",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b27",
+   "kind": "paragraph",
+   "text": "6 Services Summary\t15",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b28",
+   "kind": "paragraph",
+   "text": "Performance Work Statement (PWS)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b29",
+   "kind": "heading",
+   "text": "1 Introduction/Background",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b30",
+   "kind": "paragraph",
+   "text": "This is a non-personal services contract for services in support of Combat Forces Command, Space Delta 8 (Del 8).",
+   "section_path": [
+    "1 Introduction/Background"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b31",
+   "kind": "heading",
+   "text": "1.1 Mission Overview",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b32",
+   "kind": "paragraph",
+   "text": "Del 8 is mission-focused on Satellite Communications (SATCOM) and is the focal point for U.S. protected and assured Military Satellite Communications (MILSATCOM) to the President, Secretary of Defense, national decision makers, theater commanders, and strategic and tactical forces worldwide to include International Partners.",
+   "section_path": [
+    "1.1 Mission Overview"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b33",
+   "kind": "heading",
+   "text": "1.2 Scope",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b34",
+   "kind": "paragraph",
+   "text": "Provide operational Military SATCOM (MILSATCOM) systems support under various international agreements to include the certification of technical and operational performance of terminals and modems operating on MILSATCOM systems. Support the integration, implementation, and operations of current and emerging International Partner capabilities to meet U.S. and International requirements.",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b35",
+   "kind": "paragraph",
+   "text": "Provide Advisory and Assistance Services (A&AS) to support the United States Space Force Combat Forces Command (CFC) and Delta 8 Satellite Communications (SATCOM) functions, inclusive of staff action officer responsibilities, such as responding to United States Space Command (USSPACECOM), Space 4 Space (S4S), Combat Forces Command (CFC) and Delta 8 requests for action or information, coordination of information and objectives; as well as, completion of tasks designated by the Contracting Officer’s Representative (COR).  Support and services shall include meeting attendance, conference attendance, document reviews, document development, position paper development, technical paper development, procedure development, operational tool development, technical analyses, engineering analyses, operational analyses, modeling and computer simulation support, multimedia support, and quick response support. Tasks may include Planning, Programming, Budgeting, and Execution (PPBE) Support Services such as developing and formulating comments, recommendations, position papers, white papers, etc. related to funding or other functional areas. Work may require the contractor to assess and evaluate SATCOM planning, management, and control concepts and methodology and make recommendations to CFC to optimize SATCOM support for our U.S. SATCOM users and International Partners (IPs).",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b36",
+   "kind": "paragraph",
+   "text": "Support to the CFC and Delta 8, Wideband Consolidated-SATCOM System Expert (WB C-SSE) mission and (WGS), Global Broadcast Service (GBS) and Defense Satellite Communications System (DSCS) SSE missions. This TO will also require support to the Delta 8 Narrowband C-SSE mission and MUOS Wideband Code Division Multiple Access (WCDMA), Ultra-High Frequency (UHF) Ultra-High Frequency Follow-On (UFO), and Fleet SATCOM (FLTSAT) SSE missions. This support is inclusive of performing work related to S4S’s designation as the USSF Service Component Command (SCC) to USSPACECOM, and work-related to International Partner (IP) Memoranda of Understanding, Agreements, and Foreign Military Sales (FMS) cases, as applicable. The maintenance and sustainment assessments, studies, and analyses done in support of this PWS will encompass operations and technical support provided by the contractor.",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b37",
+   "kind": "paragraph",
+   "text": "This effort includes the following task areas:",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b38",
+   "kind": "list_item",
+   "text": "Task Requirement 1:  Program Management and Quality Assurance Support",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b39",
+   "kind": "list_item",
+   "text": "Task Requirement 2:  WB C-SSE Support to Terminal and Modem Certifications",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b40",
+   "kind": "list_item",
+   "text": "Task Requirement 3:  Future International Agreements Support",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b41",
+   "kind": "list_item",
+   "text": "Task Requirement 4a:  International Agreements Support to U.S.-Australia WGS and Memorandum of Understanding (MOU)",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b42",
+   "kind": "list_item",
+   "text": "Task Requirement 4b:  Wideband E&I Terminal and Modem Performance",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b43",
+   "kind": "paragraph",
+   "text": "Certification Support and Services for Australia",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b44",
+   "kind": "list_item",
+   "text": "Task Requirement 5a:  International Agreements Support to WGS Multilateral",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b45",
+   "kind": "paragraph",
+   "text": "Memorandum of Understanding (MOU)",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b46",
+   "kind": "list_item",
+   "text": "Task Requirement 5b:  Support Services to WB C-SSE Operations and Plans",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b47",
+   "kind": "paragraph",
+   "text": "Branches - MultiLateral MOU International Partners",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b48",
+   "kind": "list_item",
+   "text": "Task Requirement 6a:  International Agreements Support to NSS6G (NATO SATCOM) MOU",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b49",
+   "kind": "list_item",
+   "text": "Task Requirement 6b:  Support Services to WB C-SSE Operations and Plans",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b50",
+   "kind": "paragraph",
+   "text": "Branches – NATO Military SATCOM Services 6th Generation MOU",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b51",
+   "kind": "list_item",
+   "text": "Task Requirement 7a:  International Agreements Support to Canadian MUOS FMS Case",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b52",
+   "kind": "list_item",
+   "text": "Task Requirement 7b:  NB C-SSE Support to Canadian MUOS FMS Case",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b53",
+   "kind": "list_item",
+   "text": "Task Requirement 8a:  International Agreement Support to U.S.-Japanese WGS Memorandum of Understanding (MOU)",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b54",
+   "kind": "list_item",
+   "text": "Task Requirement 8b:  Support Services to WB C-SSE Operations and Plans",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b55",
+   "kind": "paragraph",
+   "text": "Branches – JPN MOU",
+   "section_path": [
+    "1.2 Scope"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b56",
+   "kind": "heading",
+   "text": "2 General Requirements",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b57",
+   "kind": "paragraph",
+   "text": "This section describes the general requirements for this effort.  The following sub-sections provide details of various considerations on this effort.",
+   "section_path": [
+    "2 General Requirements"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b58",
+   "kind": "heading",
+   "text": "2.1 Non-Personal Services",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b59",
+   "kind": "paragraph",
+   "text": "The Government will neither supervise Contractor employees nor control the method by which the Contractor performs the required tasks.  The Contractor shall ensure its employees understand the prohibitions imposed on the Government regarding personal services contracts, as defined in the FAR as “a personal services contract is characterized by the employer-employee relationship it creates between the Government and the contractor’s personnel.” The Contractor shall manage its employees and guard against any actions that are of the nature of personal services, or give the perception of personal services. If the Contractor believes that any actions constitute, or are perceived to constitute personal services, the Contractor shall notify the Procuring Contracting Officer (PCO) immediately.",
+   "section_path": [
+    "2.1 Non-Personal Services"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b60",
+   "kind": "heading",
+   "text": "2.2 Contractor Management",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b61",
+   "kind": "paragraph",
+   "text": "The Contractor shall integrate and coordinate all activity needed to satisfy the requirement. The Contractor shall manage the timeliness, completeness, and quality of problem identification, and resolution, as applicable. The Contractor shall provide corrective action plans, proposal submittals, timely identification of issues, and effective management of subContractors. The Contractor shall seek to ensure customer satisfaction and professional and ethical behavior of all Contractor personnel. If the Contractor has any proposed revisions to this PWS or any other contract attachment, for the purposes of making the documents more accurate (regulatory changes) or complete (for clarity), the Contractor shall submit suggested revisions as word document with tracked changes and a change request to the COR and CO for consideration.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b62",
+   "kind": "paragraph",
+   "text": "The Contractor shall record, report, and invoice charges at the CLIN level while showing labor, travel, and ODC costs separately. Each CLIN costs shall be reported on separate pages of invoice and cost reports to enable separate delivery to respective International Partners for their awareness.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b63",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide a Monthly Status Report (MSR) covering activities of the preceding month.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b64",
+   "kind": "paragraph",
+   "text": "Deliverable",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b65",
+   "kind": "paragraph",
+   "text": "A001 – Monthly Status Report (MSR)",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b66",
+   "kind": "paragraph",
+   "text": "2.2.1 Contract Administration",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b67",
+   "kind": "paragraph",
+   "text": "The Contractor shall ensure its personnel do not perform inherently Governmental activities, as defined in FAR 7.5.  The Contractor shall ensure its personnel do not attempt to represent the Government of the United States (US) to any other person or entity, US, or foreign, except for delivering a Government-approved message or position.  All briefings, policies, plans and other formal products the Contractor develops, reviews, and creates, will be reviewed and approved by the Government.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b68",
+   "kind": "paragraph",
+   "text": "2.2.2\tContractor POC",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b69",
+   "kind": "paragraph",
+   "text": "The Contractor shall have a single point of contact between the Government and Contractor personnel assigned to support this contract. This lead shall coordinate with the Contracting Officer’s Representative (COR) to obtain and clarify contract requirements and shall be responsible for the daily control and supervision of the Contractor’s employees.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b70",
+   "kind": "paragraph",
+   "text": "When the COR is on leave, this lead may approve partner access requests and report them to the COR afterwards. Figure 1 shows the steps.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b71",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nPartner sends\nContractor\nCOR\nYes\nCOR signs\naccess request\nchecks form\navailable?\nNo\nContractor lead\nsigns for the\nGovernment\nText copied by the vision model:\nPartner sends\naccess request\n\nContractor\nchecks form\n\nCOR\navailable?\n\nYes\n\nCOR signs\n\nNo\n\nContractor lead\nsigns for the\nGovernment\nDescription by the vision model:\nA horizontal process flowchart with decision logic.\n\nStructure and connections:\n1. The process begins on the far left with a light blue rounded rectangular step labeled \"Partner sends access request\".\n2. A horizontal arrow points right to a second light blue rounded rectangle labeled \"Contractor checks form\".\n3. A horizontal arrow points right to a pale yellow diamond decision node labeled \"COR available?\".\n4. From the diamond decision node, two branches diverge:\n   - An arrow pointing right labeled \"Yes\" leads to a light blue rounded rectangle labeled \"COR signs\".\n   - An arrow pointing down labeled \"No\" leads to a light blue rounded rectangle below the decision node labeled \"Contractor lead signs for the Government\".\n\nStyling:\n- All process steps are inside rounded rectangular shapes with thin black borders and very light blue/periwinkle fill.\n- The decision point is a diamond shape with a thin black border and light pale-yellow fill.\n- Text inside all shapes and on branch labels is centered, black, sans-serif font.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": "img2"
+  },
+  {
+   "id": "b72",
+   "kind": "paragraph",
+   "text": "Figure 1. Handling of partner access requests",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b73",
+   "kind": "paragraph",
+   "text": "2.2.3 Personnel Administration",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b74",
+   "kind": "paragraph",
+   "text": "The Contractor shall maintain the currency of their employees by providing initial and refresher training as required to meet the PWS requirements. The Contractor shall obtain approval from Government prior to attending Government-provided training classes.  Provided there is no cost to the Government, the Contractor may be eligible to attend Government-sponsored and Government-provided training to maintain proficiency in software, administrative procedures or other areas.  Additionally, provided there is no cost to the Government, the Contractor may be eligible to attend third-party-provided off-site seminars and classes.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b75",
+   "kind": "paragraph",
+   "text": "2.2.4\tContractor Identification",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b76",
+   "kind": "paragraph",
+   "text": "Contractor employees shall clearly identify themselves as “Contractors” at all times, in all communications and representations, including in the workplace, at meetings, in conversations, telecommunications, mail, electronic mail (e-mail), and faxes, whether with Government personnel, other Contractor personnel, or with the public.  Contractor personnel shall wear a readily visible badge that clearly identifies them as Contractor employees.",
+   "section_path": [
+    "2.2 Contractor Management"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b77",
+   "kind": "heading",
+   "text": "2.3 Contractor Personnel, Disciplines, and Specialties",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b78",
+   "kind": "paragraph",
+   "text": "The Contractor shall accomplish the assigned work by employing and utilizing qualified personnel with appropriate combinations of education, training, and experience. The Contractor shall ensure the labor categories, labor rates, and man-hours utilized in the performance of each Task Order (PWS line item) issued hereunder will be the minimum necessary to accomplish the task The Contractor shall provide the necessary resources and infrastructure to manage, perform, and administer the contract.",
+   "section_path": [
+    "2.3 Contractor Personnel, Disciplines, and Specialties"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b79",
+   "kind": "paragraph",
+   "text": "2.3.1\tPersonnel Turnover",
+   "section_path": [
+    "2.3 Contractor Personnel, Disciplines, and Specialties"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b80",
+   "kind": "paragraph",
+   "text": "The Contractor shall ensure continuity of services during personnel absences due to sickness, leave, and voluntary or involuntary termination from employment such that impact to the Government is minimal. Once the Contractor knows an employee will no longer support the requirement, the Contractor shall provide written documentation to the CO and COR within three (3) business days.  In this notification, the Contractor shall include the date and time the position will be vacant, , anticipated fill date, and what management actions the Contractor will take to ensure uninterrupted performance.  Position vacancies shall not exceed 14 calendar days unless approved in writing or otherwise directed in advance by the CO (e.g. a grace period associated with new awards and PWS modifications increasing the number of personnel on a task order).",
+   "section_path": [
+    "2.3 Contractor Personnel, Disciplines, and Specialties"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b81",
+   "kind": "paragraph",
+   "text": "2.3.2\tRemoval of Personnel at Government Request.",
+   "section_path": [
+    "2.3 Contractor Personnel, Disciplines, and Specialties"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b82",
+   "kind": "paragraph",
+   "text": "The Government may request removal (permanent or temporary) of personnel for security, safety or health reasons, or when Contractor personnel behave in an unprofessional manner that would be considered unacceptable by a reasonable person.",
+   "section_path": [
+    "2.3 Contractor Personnel, Disciplines, and Specialties"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b83",
+   "kind": "heading",
+   "text": "2.4 Location and Hours of Work",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b84",
+   "kind": "paragraph",
+   "text": "DEFAULT TEXT:",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b85",
+   "kind": "paragraph",
+   "text": "This PWS requires work at [specify location] and at various Contractor and Government facilities (mainly in the continental United States). Normal workdays are eight (8) hours per day, Monday through Friday, except US Federal Holidays. The Contractor shall generally support a normal work week of 40 hours per week. Core hours of work are from 0900 to 1500 daily; Contractor personnel shall generally be available during these core hours.",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b86",
+   "kind": "paragraph",
+   "text": "2.4.1 \tBuilding Access",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b87",
+   "kind": "paragraph",
+   "text": "The Government will provide Contractor personnel unescorted access to Bldg [specify location] consistent with task requirements.  Access to Government facilities, documents and systems will be in accordance with the DD Form 254.",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b88",
+   "kind": "paragraph",
+   "text": "2.4.2\tMorale Events",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b89",
+   "kind": "paragraph",
+   "text": "There may also be occasions when Contractors are invited to participate in morale and recreational activities (e.g., holiday parties, golf outings, sports day and other various social events).  Under these circumstances, Contractor employees shall comply with individual company policy in accordance with company compensation system.  Because the Government does not have an employer/employee relationship with Contractor employees, it is not authorized to grant administrative leave or expend Government resources to compensate Contractor employees for hours expended on activities not included in the PWS.",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b90",
+   "kind": "paragraph",
+   "text": "2.4.3\tClosures",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b91",
+   "kind": "paragraph",
+   "text": "For closures affecting the availability of the Government site (e.g., weather closures, a National Day of Mourning, etc.), the Government will notify the Contractor through normal means such as the Snow Call Line and local news outlets, or via email from the COR or CO.  During such closures, Contractor personnel may telework if they have a COR-approved telework request in place.",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b92",
+   "kind": "paragraph",
+   "text": "2.4.4\tTeleworking",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b93",
+   "kind": "paragraph",
+   "text": "“Teleworking” is defined as authorization for a Contractor employee that normally works at the Government location, to work at an alternate location (at the employee’s residence or other Contractor location) either permanently or temporarily.  “Contractor location” is defined as Contractor-approved place of performance for certain employees that is not an employee’s residence or Government location. The COR may approve Contractor personnel to telework on a case-by-case basis.  The Contractor shall obtain COR approval prior to any teleworking.  To obtain approval for teleworking, the Contractor shall submit a teleworking request with appropriate rationale to the COR in writing.  This request shall include the Contractor’s [“lead’s”, “Project Manager’s”, “Task Lead’s”, etc.] approval, as well the primary Government customer’s approval, if different than the COR, when the request is submitted to the COR for approval.  If approved for teleworking, the Contractor shall support Government core hours in the same manner they would if they were working at a Government location.  Although the Government may allow the Contractor to use Government computer resources for teleworking, all other teleworking expenses for internet, telephone connectivity, and other equipment services are the responsibility of the Contractor.  Classified work is not authorized under telework.  Authorized teleworking does not abrogate the Contractor’s requirement to protect information IAW applicable requirements in this PWS, the DD Form 254 or other Government regulations applicable to this contract.",
+   "section_path": [
+    "2.4 Location and Hours of Work"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b94",
+   "kind": "heading",
+   "text": "2.5 Travel / Temporary Duty (TDY)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b95",
+   "kind": "paragraph",
+   "text": "DEFAULT TEXT:",
+   "section_path": [
+    "2.5 Travel / Temporary Duty (TDY)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b96",
+   "kind": "paragraph",
+   "text": "Travel to other Government facilities or other Contractor facilities may be required. All travel requirements (including plans, agenda, itinerary, or dates) shall be pre-approved by the Government (subject to local policy procedures), and is on a strictly cost reimbursable basis. Tailor to reflect contract type and approach – if cost reimbursable language remains here, ensure cost reimbursable CLINs are established by the CO.  Costs for travel shall be billed in accordance with the regulatory implementation of Public Law 99-234, and Federal Acquisition Regulation (FAR) 31.205-46 Travel Costs. All Contractor employees are subject to customs, processing procedures, Status of Forces Agreements and other agreements, duties of the country to which they are traveling, and procedures, laws, and duties of the United States upon re-entry. Tailor/use if international travel is required Travel expenses for local travel are not chargeable to the contract; local travel is defined as within 50 miles of Peterson Space Force Base (SFB).",
+   "section_path": [
+    "2.5 Travel / Temporary Duty (TDY)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b97",
+   "kind": "heading",
+   "text": "2.6 Security and Safety",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b98",
+   "kind": "paragraph",
+   "text": "All Contractor personnel proposed to work on this task order must be U.S. citizens.  All Contractor personnel with access to unclassified information systems, including e-mail, shall have at a minimum a favorable Tier-1 Investigation.",
+   "section_path": [
+    "2.6 Security and Safety"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b99",
+   "kind": "paragraph",
+   "text": "2.6.1\tDD Form 254",
+   "section_path": [
+    "2.6 Security and Safety"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b100",
+   "kind": "paragraph",
+   "text": "The DD Form 254 specifies overarching security requirements and Contractor access to classified information.  All Contractor personnel satisfying the requirements of this contract directly shall have Top Secret (TS)/Sensitive Compartmentalized Information (SCI) clearances as of their start of performance date. Tailor/use if this level of clearance is required  All Contractor personnel shall be able to access to material up to the classification level in accordance with the DD Form 254.  The Government will make [X] TS/SCI billets available for Contractor use. [TAILOR this should be adjusted to align with the specific requirements of the effort.]",
+   "section_path": [
+    "2.6 Security and Safety"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b101",
+   "kind": "paragraph",
+   "text": "2.6.2\tOperational Security (OPSEC)",
+   "section_path": [
+    "2.6 Security and Safety"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b102",
+   "kind": "paragraph",
+   "text": "The Contractor shall adhere to OPSEC guidance as defined in Air Force Instruction (AFI) 10-701, Operations Security (OPSEC).  The Contractor shall be familiar with the organization’s Critical Information and Indicator List (CIIL) and ensure indicators and vulnerabilities are protected from Unauthorized Disclosure (UD) per HQ Space Operations Command’s (SpOC’s) countermeasures and measures.  The Contractor shall complete OPSEC in-processing training and follow-on OPSEC training such as event-driven and annual OPSEC training, as required by the OPSEC Program Manager per Department of Defense (DoD) Directive (DoDD) 5205.02E, DoD Operations Security (OPSEC) Program; DoD Manual (DoDM) 5205.02, DoD Operations Security (OPSEC) Program Manual; Chairman of the Joint Chiefs of Staff (CJCS) Instruction (CJCSI) 3213.01D, Joint Operations Security; and AFI 10-701. Tailor to specific mission partner organization.",
+   "section_path": [
+    "2.6 Security and Safety"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b103",
+   "kind": "paragraph",
+   "text": "2.6.3\tControlled Unclassified Information (CUI)",
+   "section_path": [
+    "2.6 Security and Safety"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b104",
+   "kind": "paragraph",
+   "text": "The Contractor shall safeguard all information provided and marked as CUI via this contract IAW DoD Instruction (DoDI) 5200.48, Controlled Unclassified Information (CUI). If the Contractor generates any CUI information, it shall protect and disseminate that information per the controls required by DoDI 5200.48. The Contractor shall monitor CUI for aggregation and compilation based on the potential to generate classified information pursuant to security classification guidance addressing the accumulation of unclassified data or information. The Contractor shall immediately report the potential classification of aggregated or compiled CUI to the CO and the COR.",
+   "section_path": [
+    "2.6 Security and Safety"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b105",
+   "kind": "heading",
+   "text": "2.7 Manpower Reporting",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b106",
+   "kind": "paragraph",
+   "text": "In accordance with FAR 52.204-14 Service Contract Reporting Requirements, the Contractor shall report all Contractor labor hours (including subContractor labor hours) required for performance of services provided under this contract via a secure data collection site. The Contractor shall fill in all required data fields at the data collection site.  Use the following web address: www.sam.gov.",
+   "section_path": [
+    "2.7 Manpower Reporting"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b107",
+   "kind": "paragraph",
+   "text": "Reporting inputs will be for the labor executed during the period of performance during each Government fiscal year (FY), which runs October 1 through September 30. While inputs may be reported any time during the FY, the Contractor shall report all data no later than October 31 of each calendar year. Contractors may direct questions to the System for Award Management (SAM) help desk.",
+   "section_path": [
+    "2.7 Manpower Reporting"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b108",
+   "kind": "heading",
+   "text": "2.8 Documentation",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b109",
+   "kind": "paragraph",
+   "text": "DEFAULT TEXT:",
+   "section_path": [
+    "2.8 Documentation"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b110",
+   "kind": "paragraph",
+   "text": "The Contractor shall make all information and documentation generated or maintained (to include Government-furnished documents) by this contract available for Government review upon request for the duration of the contract.  The Contractor shall generate and maintain all such documentation in an electronic, editable (where appropriate) format.  Contractor-generated format is acceptable, unless otherwise noted by this PWS.",
+   "section_path": [
+    "2.8 Documentation"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b111",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide responses to requests for information.  These requests are in addition to Deliverable submissions and other documentation that is available for review by request.  Requests may cover the range of activities under this PWS.",
+   "section_path": [
+    "2.8 Documentation"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b112",
+   "kind": "paragraph",
+   "text": "2.8.1 Documentation Rights",
+   "section_path": [
+    "2.8 Documentation"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b113",
+   "kind": "paragraph",
+   "text": "The Government has unlimited rights to data for all deliverables developed under this PWS.  The Contractor shall not use any materials pertaining to this contract for business development or any other Contractor purposes; however, the Contractor is authorized to include summary performance information in proposals to be submitted to the Government to satisfy past performance information requirements.",
+   "section_path": [
+    "2.8 Documentation"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b114",
+   "kind": "paragraph",
+   "text": "All products developed and produced by the Contractor in the performance of this PWS are the property of the Government, and this could include software, electronic files, hard copy documents, etc.  Rights to all documentation are governed by Defense FAR Supplement (DFARS) 252.227-7032, Rights in Technical Data and Computer Software.",
+   "section_path": [
+    "2.8 Documentation"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b115",
+   "kind": "paragraph",
+   "text": "2.8.2 Government Data",
+   "section_path": [
+    "2.8 Documentation"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b116",
+   "kind": "paragraph",
+   "text": "The Contractor shall request Government approval prior to the use of any proprietary data or software tools to fulfill the requirements of this contract. The Government will provide the Contractor access to information required to accomplish assigned tasks commensurate with security clearance and on a need-to-know basis. The Contractor shall not retain classified or unclassified material generated or received under this contract after the contract ends without approval of the Contracting Officer.",
+   "section_path": [
+    "2.8 Documentation"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b117",
+   "kind": "heading",
+   "text": "2.9 Performance Evaluation.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b118",
+   "kind": "paragraph",
+   "text": "Contractor performance is subject to Government surveillance to ensure PWS compliance.  The Contractor shall comply with the following:",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b119",
+   "kind": "paragraph",
+   "text": "Access.  The Contractor shall permit the CO or authorized representative access to all work areas, records, and data used in the performance of the contracted services.  The Contractor shall provide support, and not interfere with the CO, Contracting Officer’s Representatives (CORs), state, federal, and other designated personnel in the performance of their official duties.  The Contractor shall provide access as soon as possible, but not to exceed one (1) workday after the request.",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b120",
+   "kind": "paragraph",
+   "text": "Non-conformance.  The Contractor shall identify root causes of non-conformances and shall control them through analysis, corrective actions, and preventive actions.  The Contractor shall focus on eliminating the cause to prevent reoccurrence.  The Contractor shall maintain records of non-conformities and actions taken.  The Contractor shall correct and provide responses to all Government-identified non-conformances in accordance with (IAW) time frames specified by the CO.  There are two types of non-conformances:  Minor and Major.",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b121",
+   "kind": "paragraph",
+   "text": "Minor Non-conformance.  A Minor Non-conformance is a non-conformance, which by itself does not adversely impact mission, safety of personnel and equipment, performance (quality), schedule (delivery), or cost.  A Minor Non-conformance does not normally increase risk to the Government.  Minor Non-conformances are typically low risk and are communicated through a Corrective Action Request (CAR) notice.  First notices are issued for any identified non-conformance, second notices are issued for repeat non-conformances or failing to correct issues within a reasonable amount of time. Upon receipt of a non-conformance notification (first or second notice), the Contractor shall complete applicable sections and return it to the CO within time constraints directed by the CO in the notice.  A formal corrective action plan may not be required for minor CAR notices.",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b122",
+   "kind": "paragraph",
+   "text": "Major Non-conformance.  A Major Non-conformance is a non-conformance that adversely impacts (or has the potential to impact) mission, safety of personnel and equipment, performance (quality), schedule (delivery), or cost.  A Major Non-conformance may also be a significant number of recurring non-conformances, which is an indication of inadequate preventive measures or actions and lowers the Government’s confidence that the Contractor can provide quality services on time and within costs.  The CO will communicate Major Non-conformances using the CAR notice and will include a suspense date for the Contractor’s Corrective Action Plan.   As a minimum, the Contractor’s Corrective Action Plan shall address:",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b123",
+   "kind": "paragraph",
+   "text": "• Actions taken to fix the immediate problem",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b124",
+   "kind": "paragraph",
+   "text": "• Root cause analysis of the problem to determine cause",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b125",
+   "kind": "paragraph",
+   "text": "• Corrective action on the cause of the problem",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b126",
+   "kind": "paragraph",
+   "text": "• Actions taken to prevent recurrence",
+   "section_path": [
+    "2.9 Performance Evaluation."
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b127",
+   "kind": "heading",
+   "text": "2.10 Government Furnished",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b128",
+   "kind": "paragraph",
+   "text": "The Government will make available the materials, office space, communications capability and information available for use by the Contractor in the performance of this contract.",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b129",
+   "kind": "paragraph",
+   "text": "2.10.1\tGovernment Furnished Property (GFP).",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b130",
+   "kind": "paragraph",
+   "text": "The Government will not provide any GFP for Contractor use on this contract.",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b131",
+   "kind": "paragraph",
+   "text": "2.10.2\tGovernment Furnished Resources.",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b132",
+   "kind": "paragraph",
+   "text": "The Government will furnish up workspaces in the [location], associated desks, chairs, computers connected to internet, use of telephones, copier and fax machines. Any equipment is considered incidental to performance location.",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b133",
+   "kind": "paragraph",
+   "text": "2.10.3\tGovernment Furnished Information",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b134",
+   "kind": "paragraph",
+   "text": "Government staff personnel will be available for technical exchanges with the Contractor. Government personnel will provide technical input, answer questions, review and approve completed work, and provide feedback regarding Contractor efforts.  The COR is the primary source of technical guidance for this PWS.",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b135",
+   "kind": "paragraph",
+   "text": "2.10.4\tMaterials and Other Direct Costs (ODC)",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b136",
+   "kind": "paragraph",
+   "text": "In the event that the Contractor is required to purchase reimbursable items costing up to $500, such purchases shall be submitted for approval by the COR prior to actual purchase.  Items costing greater than $500 shall require prior COR and CO approval.  Purchases shall not be broken up in order to meet this threshold. (TAILOR AS NECESSARY – Optional and based upon the contract requirements)",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b137",
+   "kind": "paragraph",
+   "text": "Purchases shall be reported in U.S. dollars. Shipping cables to partner sites is expected to cost about forty thousand dollars a year.",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b138",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nODC_tracker.xlsx\nA\nB\nC\nD\n1\nItem\nRequested by\nQty\nAmount\n2\nAntenna cable set\nCertification lab\n4\n$2,960.00\n3\nRack shelves\nOperations center\n2\n$418.50\n4\nLabel printer\nProgram office\n1\n$239.00\n5\nTOTAL\n$3,617.50\nText copied by the vision model:\nODC_tracker.xlsx\n| A | B | C | D\n1 | Item | Requested by | Qty | Amount\n2 | Antenna cable set | Certification lab | 4 | $2,960.00\n3 | Rack shelves | Operations center | 2 | $418.50\n4 | Label printer | Program office | 1 | $239.00\n5 | TOTAL | | | $3,617.50\nDescription by the vision model:\nA screenshot or graphic representing a spreadsheet window titled \"ODC_tracker.xlsx\" with a dark green top header bar containing white text. Below the title bar is an Excel-style table grid with column headers A through D and row headers numbered 1 to 5. The table lists four columns: \"Item\" (Column A), \"Requested by\" (Column B), \"Qty\" (Column C), and \"Amount\" (Column D). Under \"Amount\", currency values formatted with dollar signs and two decimal places are displayed: \"$2,960.00\" for row 2, \"$418.50\" for row 3, \"$239.00\" for row 4, and a bolded \"$3,617.50\" in row 5 corresponding to the \"TOTAL\" item.",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": "img3"
+  },
+  {
+   "id": "b139",
+   "kind": "paragraph",
+   "text": "Figure 2. Example of a purchase tracker",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b140",
+   "kind": "chart",
+   "text": "Chart: Reimbursable purchases by quarter\nAxis: Thousands of dollars\nSeries Spent: Q1 = 11.2 | Q2 = 9.6 | Q3 = 14.8 | Q4 = 12.1",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b141",
+   "kind": "paragraph",
+   "text": "Figure 3. Purchases in the previous year",
+   "section_path": [
+    "2.10 Government Furnished"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b142",
+   "kind": "heading",
+   "text": "3 Performance Requirements",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b143",
+   "kind": "paragraph",
+   "text": "The following sections specify the Performance Objectives and Performance Elements for the contract.",
+   "section_path": [
+    "3 Performance Requirements"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b144",
+   "kind": "heading",
+   "text": "3.1 Task Requirement 1: Overarching Support",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b145",
+   "kind": "paragraph",
+   "text": "3.1.1 Meetings and Briefings",
+   "section_path": [
+    "3.1 Task Requirement 1: Overarching Support"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b146",
+   "kind": "paragraph",
+   "text": "Meetings and Briefings Support:  The contractor shall conduct meetings and coordination efforts at times commensurate with the complexity and status of the effort required to support the work and meet the identified requirements.  The contractor shall support monthly teleconferences and quarterly technical interchange meetings with the PM and task order COR, as required, to discuss contents of PM reports, providing materials and agendas, as required.  The contractor shall participate in monthly technical interchange meetings upon request of the OCO, and COR to discuss and evaluate contractor efforts and accomplishments in direct relation to this specific task order.  During these meetings, the contractor shall present necessary data to enable a joint review of assigned tasks, schedules, and resource expenditures.  The contractor shall present and participate in technical discussions and shall inform the OCO, and COR of any problems with contract execution and any proposed solutions.",
+   "section_path": [
+    "3.1 Task Requirement 1: Overarching Support"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b147",
+   "kind": "paragraph",
+   "text": "If the partner nations disagree, the Contractor shall settle the matter and record the outcome as the agreed Government position. Slides shall use the Government's briefing template.",
+   "section_path": [
+    "3.1 Task Requirement 1: Overarching Support"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b148",
+   "kind": "paragraph",
+   "text": "3.1.2 Foreign Disclosure Representative (FDR)",
+   "section_path": [
+    "3.1 Task Requirement 1: Overarching Support"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b149",
+   "kind": "paragraph",
+   "text": "Foreign Disclosure Representative (FDR): At the request of the government some contract personnel may be asked to serve as a FDR for SATCOM.  This will require the appointed contract personnel to complete the Air Force Computer Based Training (CBT) for foreign disclosure and receive an appointment letter from the CFC  or Delta 8 Foreign Disclosure Officers.   The scope of authority for foreign release of contractors appointed as FDRs is limited to SATCOM Delegated Disclosure Authority Letters (DDLs) and would not be authorized to make decisions for the government concerning guidance and implementation of National Disclosure Policy - 1. (NDP-1).",
+   "section_path": [
+    "3.1 Task Requirement 1: Overarching Support"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b150",
+   "kind": "paragraph",
+   "text": "3.1.3 ITAR",
+   "section_path": [
+    "3.1 Task Requirement 1: Overarching Support"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b151",
+   "kind": "paragraph",
+   "text": "The contractor is expected to have Extensive interaction with Australia, Canada, Czech Republic, Denmark, France, Italy, Japan, Luxembourg, Netherlands, NATO / NCIA, New Zealand, Norway, Poland, Spain, and the United Kingdom, nationals is expected in support of Tasks 2. The contractor shall ensure all information it shares/discloses/exports with foreign national personnel is releasable in accordance with ITAR, other applicable export control laws, and FDO or Contract Officer review prior to release and shall maintain a log of all contractor releases, taking whatever actions are required to obtain permission for the contractor to release needed data.  In order to accomplish the above and to comply with ITAR and AECA regulations and guidelines, the contractor shall register with the United States Department of State (estimated annual registration fee: currently $2,250.00 per year.",
+   "section_path": [
+    "3.1 Task Requirement 1: Overarching Support"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b152",
+   "kind": "heading",
+   "text": "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b153",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide technical support and services to the WB C-SSE in the execution of responsibilities associated with terminal and modem certification.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b154",
+   "kind": "paragraph",
+   "text": "Certification covers the whole path shown in Figure 4. Passwords for the test network shall have at least 15 characters and shall never be written in a report.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b155",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nRelay\nsatellite\nuplink\ndownlink\nPartner\nOperations\nGateway\nterminal\ncenter\nText copied by the vision model:\nRelay\nsatellite\nuplink\ndownlink\nPartner\nterminal\nOperations\ncenter\nGateway\nDescription by the vision model:\nA system block diagram showing a communications architecture with four light blue rounded rectangular boxes outlined in dark blue, connected by directional arrows:\n\n1. Top center: \"Relay satellite\"\n2. Bottom left: \"Partner terminal\"\n3. Bottom center: \"Operations center\"\n4. Bottom right: \"Gateway\"\n\nConnections and data flow:\n- A diagonal black arrow points from the top edge of the \"Partner terminal\" box up to the bottom edge of the \"Relay satellite\" box, labeled underneath with \"uplink\".\n- A diagonal black arrow points from the bottom edge of the \"Relay satellite\" box down to the top edge of the \"Gateway\" box, labeled above with \"downlink\".\n- A horizontal black arrow points from the left edge of the \"Gateway\" box to the right edge of the \"Operations center\" box.\n\nThere are no dollar amounts, template placeholders, version history, or login details present in the diagram.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": "img4"
+  },
+  {
+   "id": "b156",
+   "kind": "paragraph",
+   "text": "Figure 4. Certification path",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b157",
+   "kind": "paragraph",
+   "text": "3.2.1 Sub Task 1: Wideband Systems Engineering Terminal and Modem Performance Certification Support and Services.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b158",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide qualified personnel to perform WB SATCOM Terminal and Modem Performance Certification Engineering support and services for the WB-CSSE. The contractor shall perform the following IAW established processes:",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b159",
+   "kind": "paragraph",
+   "text": "3.2.1.1 Apply knowledge of industry standard engineering methods to provide support and services to the SSEs in completion of earth terminal-to-satellite interoperability, earth terminal certification, execution and analysis of on-orbit testing, post-launch testing and analysis, anomaly analysis and resolution, and earth terminal network planning, management, and control in support of the SSE missions.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b160",
+   "kind": "paragraph",
+   "text": "3.2.1.2 Evaluate terminal and/or modem performance certification reports through all phases of the performance certification process using engineering-based concepts, knowledge of the most current versions of Military Standards, NATO Standardization Agreements (STANAG) 4486 and 4606, European Telecommunications Standards Institute (ETSI) Standard EN302 307, and WB C-SSE terminal performance certification and modem performance certification documents.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b161",
+   "kind": "paragraph",
+   "text": "3.2.1.3 Generate an engineering-based assessment for each terminal and/or modem performance certification report and determine compliance or non-compliance with published performance standards.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b162",
+   "kind": "paragraph",
+   "text": "3.2.1.4 Provide guidance and recommendations to vendors, Government Program Managers (PMs), or the WB C-SSE staff to modify a system design or configuration when needed to bring a terminal or modem into compliance with performance certification requirements and standards.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b163",
+   "kind": "paragraph",
+   "text": "3.2.1.5 Evaluate new SATCOM technologies and recommend changes to current performance certification requirements and standards.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b164",
+   "kind": "paragraph",
+   "text": "3.2.1.6 Review performance certification test procedures and provide input to change or modify processes and procedures, if required.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b165",
+   "kind": "paragraph",
+   "text": "3.2.1.7 Provide support as needed for test and evaluation during military wideband on-orbit testing, operational evaluations, and anomaly resolution.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b166",
+   "kind": "paragraph",
+   "text": "3.2.1.8 Provide recommendations for system modifications, changes, and updates to the Wideband Satellite Communications (SATCOM) Operational Management System (WSOMS).",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b167",
+   "kind": "paragraph",
+   "text": "3.2.1.9 Maintain and update off-line and on-line modem and terminal static databases within the WSOMS.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b168",
+   "kind": "paragraph",
+   "text": "3.2.2 Sub Task 2: Terminal and Modem Operations and Planning Support and Services. The Contractor shall provide qualified personnel to support terminal and modem operations and planning support and services for the WB C-SSE.  The contractor shall use WSOMS knowledge to perform the following, IAW established processes:",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b169",
+   "kind": "paragraph",
+   "text": "3.2.2.1 Support Wideband SATCOM mission planning using WSOMS.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b170",
+   "kind": "paragraph",
+   "text": "3.2.2.2 Interpret terminal and modem performance, characteristics, and functionality to build accurate performance models in WSOMS.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b171",
+   "kind": "paragraph",
+   "text": "3.2.2.3 Use knowledge and understanding of satellite and terminal radio frequency characteristics.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b172",
+   "kind": "paragraph",
+   "text": "3.2.2.4 Use knowledge and understanding of modem and terminal performance to conduct detailed analysis and long-term trending of satellite, modem and terminal resources.",
+   "section_path": [
+    "3.2 Task Requirement 2: Terminal and Modem Certification Support Services – SpOC/Delta 8 SATCOM, WB Systems Engineering Funded"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b173",
+   "kind": "heading",
+   "text": "3.3 Task Requirement 3: Future International Partner Agreements Support (USASMDC OMA Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b174",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide SATCOM subject matter expertise support for activities required in the analysis of future International Partner requirements for the use of MILSATCOM and the impact these requirements have on US users.",
+   "section_path": [
+    "3.3 Task Requirement 3: Future International Partner Agreements Support (USASMDC OMA Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b175",
+   "kind": "paragraph",
+   "text": "3.3.1 Sub Task 1: Provide SATCOM planning, analytical, technical support and services to the  CFC/IP Branch, and the Delta 8 WB and NB C-SSE.  Support tasks are required for integrating, implementing, and operationalizing future SATCOM system capabilities to meet future IP requirements.  To establish SATCOM International Agreements, support from this task is required until negotiations to secure the agreement has concluded and/or the agreement has matured to operations, whichever is later.  Current efforts to establish SATCOM International Agreements requiring support include but are not limited to: the NATO SATCOM Services 6th Generation (NSS6G) MOU across all frequency bands; the Mobile User Objective System (MUOS) with any potential IPs, including Canada;; Canada’s Polar program; Protected Anti-Jam Tactical",
+   "section_path": [
+    "3.3 Task Requirement 3: Future International Partner Agreements Support (USASMDC OMA Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b176",
+   "kind": "paragraph",
+   "text": "SATCOM system efforts; Norway-US Arctic X-Band support, WGS-11/12 International Partnerships, and follow-on system efforts for WB , NB, and Protected Band (PB).  Experience with various International Agreements types (Cooperative exchange agreements, Equal Value Exchange agreements, Joint Production agreements, Foreign Military Sales, etc.) is necessary.",
+   "section_path": [
+    "3.3 Task Requirement 3: Future International Partner Agreements Support (USASMDC OMA Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b177",
+   "kind": "paragraph",
+   "text": "3.3.1 Sub Task 2: Provide international agreement development support.  In addition to Sub Task 1 requirements, international agreement development includes coordination with U.S. organizations to assist in negotiations with potential Foreign Partners.",
+   "section_path": [
+    "3.3 Task Requirement 3: Future International Partner Agreements Support (USASMDC OMA Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b178",
+   "kind": "heading",
+   "text": "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b179",
+   "kind": "paragraph",
+   "text": "3.4.1 Sub Task 1: International Partner Team Support to USA-AUS WGS MOU",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b180",
+   "kind": "paragraph",
+   "text": "The contractor shall provide WGS Subject Matter Expertise (SME) support for activities required in the effective implementation, management, and direction of the U.S. WGS Bilateral Operational Project Manager (OPM) responsibilities as identified in the USA-AUS WGS MOU.  The contractor shall support all operational- and technical-related aspects of the USA-AUS WGS MOU Project. The contractor shall accomplish the following:",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b181",
+   "kind": "paragraph",
+   "text": "3.4.1.1 Maintain a direct liaison with the U.S. Military Departments, Joint Staff, Defense Information Systems Agency, the Australian DoD, the Office of the Secretary of Defense, and the users of SATCOM systems as directed to provide necessary support to the USA-AUS WGS OPM responsibilities and actions associated with the C2G2 MOU when required.",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b182",
+   "kind": "paragraph",
+   "text": "3.4.1.2 Assist the OPM in the management of Australian DoD resources, which are defined in accordance with Annex A (Resource Allocation and Sharing Provisions) of the USA-AUS WGS MOU.",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b183",
+   "kind": "paragraph",
+   "text": "3.4.1.3 Develop, prepare, deliver, and present reports and briefing materials as directed for recurring and ad hoc meetings in support of the AUS WGS and C2G2 MOUs. Attend and provide reports/meeting minutes on various wideband meetings including, but not limited to, the Wideband Working Group (WWG), Project Status Review (PSR), Operations Support Working Group (OSWG), Technical Interchange Meeting (TIM) and Steering Committee (SC).",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b184",
+   "kind": "paragraph",
+   "text": "3.4.1.4 Provide document reviews, technical papers, point papers, Executive Summaries (EXSUM), written summations, General Officer (GO) one-pager briefs, SpOCIP Branch weekly activity reports, and significant activity reports.",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b185",
+   "kind": "paragraph",
+   "text": "3.4.1.5 Develop and manage Baseline Resource Allocation monitoring tools and reports IAW USA-AUS WGS MOU OPM responsibilities. Track and report Anchor Station Protection plan, Satellite Access Request (SAR) and Satellite Access Authorization (SAA) metrics on a weekly, monthly, quarterly, and yearly basis, as required.",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b186",
+   "kind": "paragraph",
+   "text": "3.4.1.6 Assist the Government with preparation of the required billing statements, funding actions, and preparation of annual International Partner budget forecasts, which requires access to the different accounting systems.",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b187",
+   "kind": "paragraph",
+   "text": "3.4.1.7 Assist in the development of reports on tests activities, evaluation activities, and site surveys.",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b188",
+   "kind": "paragraph",
+   "text": "3.4.1.8 Provide support to the management of project resource allocation and sharing provisions (equipment and financial). The contractor shall track and manage project equipment under the MOU.  Provide monthly resource allocation reports as identified by the OPM. Coordinate with the Acquisition Project Manager (APM) as required.",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b189",
+   "kind": "paragraph",
+   "text": "3.4.1.9 Assist with coordination of training activities, TDY requirements, facility upgrades, security activities, situational awareness tools, certification activities, and testing activities in support of the AUS WGS and C2G2 MOUs.",
+   "section_path": [
+    "3.4 Task Requirement 4a: International Agreements Support to USA Australia WGS MOU (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b190",
+   "kind": "heading",
+   "text": "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b191",
+   "kind": "paragraph",
+   "text": "Extensive interaction with Australia nationals is expected in support of this Task Requirement and the contractor shall ensure all information it shares/discloses/exports with foreign national personnel is releasable in accordance with ITAR, other applicable export control laws, and FDO or Contract Officer review prior to release and shall maintain a log of all contractor releases, taking whatever actions are required to obtain permission for the contractor to release needed data.  In order to accomplish the above and to comply with ITAR and AECA regulations and guidelines, the contractor shall register with the United States Department of State (estimated annual registration fee: currently $2,250.00 per year) and complete a Department of State-approved TAA with the Partner Nations.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b192",
+   "kind": "paragraph",
+   "text": "3.4.2.1 Sub Task 1: Terminal and Modem Performance Certification",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b193",
+   "kind": "paragraph",
+   "text": "The contractor shall provide qualified personnel to perform technical SATCOM Terminal and Modem Performance Certification support and services for the WB C-SSE, WGS, GBS and DSCS SSEs. The contractor shall use engineering-based concepts, engineering-based tools, knowledge of the most current versions of Military Standard (Mil-Std)-188-164, Mil-Std-188-165, North American Treaty Organization (NATO) Standardization Agreement (STANAG) 4486, European Telecommunications Standards Institute (ETSI) Standard EN302 307, and WB C-SSE SATCOM terminal performance certification and modem performance certification documents to perform the following IAW established processes:",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b194",
+   "kind": "paragraph",
+   "text": "3.4.2.2 Evaluate terminal performance certification reports through all phases of the performance certification process.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b195",
+   "kind": "paragraph",
+   "text": "3.4.2.3 Generate an engineering-based assessment for each terminal performance certification report and determine compliance or non-compliance with the above performance criteria.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b196",
+   "kind": "paragraph",
+   "text": "3.4.2.4 Evaluate modem performance certification reports through all phases of the performance certification process.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b197",
+   "kind": "paragraph",
+   "text": "3.4.2.5 Generate an engineering-based assessment for each modem performance certification report and determine compliance or non-compliance with the above performance criteria.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b198",
+   "kind": "paragraph",
+   "text": "3.4.2.6 Provide guidance and recommendations to vendors, Government PMs or the WB C-SSE to modify a system design or configuration when necessary to bring a terminal or modem into compliance with applicable performance certification requirements and standards.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b199",
+   "kind": "paragraph",
+   "text": "3.4.2.7 Evaluate new SATCOM technologies and recommend changes to current performance certification requirements and standards.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b200",
+   "kind": "paragraph",
+   "text": "3.4.2.8 Review WGS and DSCS satellite performance certification test procedures and provide input to change or modify processes and procedures if required.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b201",
+   "kind": "paragraph",
+   "text": "3.4.2.9 Provide support for test and evaluation during WGS and DSCS on-orbit testing, operational evaluations, and anomaly resolution.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b202",
+   "kind": "paragraph",
+   "text": "3.4.2.10 Review WGS and DSCS satellite performance certification test reports and generate engineering-based assessments of the results.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b203",
+   "kind": "paragraph",
+   "text": "3.4.2.11 Provide engineering-based support for system modifications, changes, and updates to the WB Satellite Communications Operational Management System (WSOMS).",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b204",
+   "kind": "paragraph",
+   "text": "3.4.2.12 Maintain and update off-line and on-line modem and terminal static databases within WSOMS.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b205",
+   "kind": "paragraph",
+   "text": "3.4.2.13 Sub Task 2: Wideband E&I Terminal and Modem Performance Certification Support and Services",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b206",
+   "kind": "paragraph",
+   "text": "The contractor shall provide qualified personnel to perform terminal and modem operations and planning support and services for the WB C-SSE, WGS, GBS and DSCS SSEs. The contractor shall use WSOMS knowledge to perform the following IAW established processes and in support of Wideband C-SSE and SSEs operations and technical assistance missions:",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b207",
+   "kind": "paragraph",
+   "text": "3.4.2.14 Support Wideband SATCOM mission planning using WSOMS.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b208",
+   "kind": "paragraph",
+   "text": "3.4.2.15 Interpret terminal and modem performance, characteristics, and functionality to build planning models within WSOMS.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b209",
+   "kind": "paragraph",
+   "text": "3.4.2.16 Use knowledge and understanding of satellite and terminal radio frequency characteristics.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b210",
+   "kind": "paragraph",
+   "text": "3.4.2.17 Use knowledge and understanding of modem and terminal performance.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b211",
+   "kind": "paragraph",
+   "text": "3.4.2.18 Conduct detailed analysis and long term trending of satellite, modem and terminal resources.",
+   "section_path": [
+    "3.4.2 Task Requirement 4b: Wideband E&I Terminal and Modem Performance Certification Support and Services for Australia (AUS Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b212",
+   "kind": "heading",
+   "text": "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b213",
+   "kind": "paragraph",
+   "text": "The contractor shall provide WGS SME support for activities required in the effective implementation, management, and direction of the Operational Project Lead (OPL) activities required to implement Wideband operations in accordance with agreements established by the WGS Multilateral MOU.  The contractor shall support all operational and technical related aspects of the WGS Multilateral MOU.  The contractor shall accomplish the following:",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b214",
+   "kind": "paragraph",
+   "text": "3.5.1 Sub Task 1: Maintain a direct liaison with the U.S. Military Departments, Joint Staff, Defense Information Systems Agency, the Office of the Secretary of Defense, and the users of SATCOM systems as directed to provide necessary support to the OPL responsibilities.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b215",
+   "kind": "paragraph",
+   "text": "3.5.2 Sub Task 2: Support the development of policy and procedures for the implementation of all operational aspects of the WGS Multilateral MOU and amendments.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b216",
+   "kind": "paragraph",
+   "text": "3.5.3 Sub Task 3: Develop, prepare, deliver, and present reports and briefing materials as directed for recurring and ad hoc meetings in support of the MOU. Attend and provide reports/meeting minutes on wideband meetings including, but not limited to, the WWG, PSR, OSWG, TIM and SC.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b217",
+   "kind": "paragraph",
+   "text": "3.5.4 Sub Task 4: Develop processes and procedures for providing situational awareness to each International Partner regarding its Baseline Resource Allocation (BRA) and system usage.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b218",
+   "kind": "paragraph",
+   "text": "3.5.5 Sub Task 5: Develop and manage Baseline Resource Allocation monitoring tools and reports. Track and report SAR and SAA metrics.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b219",
+   "kind": "paragraph",
+   "text": "3.5.6 Sub Task 6: Provide document reviews, technical papers, point papers, EXSUMs, written summations, GO one-pager briefs, weekly activity reports, and significant activity reports.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b220",
+   "kind": "paragraph",
+   "text": "3.5.7 Sub Task 7: Assist the Government with preparation of the required billing statements, funding actions, and preparation of annual International Partner budget forecasts, which requires access to the different accounting systems.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b221",
+   "kind": "paragraph",
+   "text": "3.5.8 Sub Task 8: Assist in the development, implementation, and sustainment of a common network for secure information exchange.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b222",
+   "kind": "paragraph",
+   "text": "3.5.9 Sub Task 9: Maintain the WGS International Partner Operations Support Guide (OSG).",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b223",
+   "kind": "paragraph",
+   "text": "3.5.10 Sub Task 10: Assist with coordination of training activities, TDY requirements, facility upgrades, security activities, situational awareness tools, certification activities, and testing activities in support of the MOU.",
+   "section_path": [
+    "3.5 Task Requirement 5a: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b224",
+   "kind": "heading",
+   "text": "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b225",
+   "kind": "paragraph",
+   "text": "3.6.1 Sub Task 1: Wideband System Analysis Branch Support.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b226",
+   "kind": "paragraph",
+   "text": "The contractor shall provide qualified personnel to perform technical services to the Wideband C-SSEs. The contractor shall have knowledge of MILSATCOM C2 systems, SHF SATCOM, familiarity with the NSS6G MOUs and various Communications Agreements/ Arrangements between the US and its International Partners and Allies. The contractor shall perform the following IAW established processes and in support of Wideband C-SSE and SSEs operations and technical assistance missions:",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b227",
+   "kind": "paragraph",
+   "text": "3.6.1.1 Provide transmissions management and network management of Wideband SATCOM Operational Management System (WSOMS) and other MILSATCOM C2 programs.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b228",
+   "kind": "paragraph",
+   "text": "3.6.1.2 Serves as technical consultant for transmissions management and control in the Super High Frequency (SHF) (i.e., Defense Satellite Communications System (DSCS), Wideband Global SATCOM (WGS) and Global Broadcast Service (GBS)) functional area.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b229",
+   "kind": "paragraph",
+   "text": "3.6.1.3 Develop/coordinate policy and plans for Wideband programs.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b230",
+   "kind": "paragraph",
+   "text": "3.6.1.4 Develop definitive technical solutions that consider systems architecture, interoperability, interfaces, protocols, networking, expansion potential and overall end-to-end compatibility.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b231",
+   "kind": "paragraph",
+   "text": "3.6.1.5 Participates as consultant, advisor, or member in various Department of Defense (DoD), Joint, and MILDEP planning and working groups.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b232",
+   "kind": "paragraph",
+   "text": "3.6.1.6 Analyze, evaluate, and recommend solutions to future communications and automation operational challenges.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b233",
+   "kind": "paragraph",
+   "text": "3.6.1.7 Use knowledge of satellite communications systems and their relationships to other telecommunications networks.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b234",
+   "kind": "paragraph",
+   "text": "3.6.1.8 Provides technical and operational planning, system configuration and operational mission support.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b235",
+   "kind": "paragraph",
+   "text": "3.6.2 Sub Task 2: Wideband System Integration Branch Support.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b236",
+   "kind": "paragraph",
+   "text": "The contractor shall provide qualified personnel to perform terminal and modem operations and planning support and services for the Wideband SSEs. The contractor shall use WSOMS knowledge to perform the following IAW established processes and in support of Wideband C-SSE and SSEs operations and technical assistance missions:",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b237",
+   "kind": "paragraph",
+   "text": "3.6.2.1 Responsible for the development, preparation and coordination of wideband satellite communications and related information systems plans defining concepts, programmatics, and system initiatives.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b238",
+   "kind": "paragraph",
+   "text": "3.6.2.2 Develops and provides input to the USSF Planning, Programming, Budgeting, and Execution (PPBE).",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b239",
+   "kind": "paragraph",
+   "text": "3.6.2.3 Responsible for Management of C2 MILSATCOM network management programs.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b240",
+   "kind": "paragraph",
+   "text": "3.6.2.4 Develops technical and management comments reflecting the command position with respect to USSF and joint actions, interface with other command and higher authority. Review and comment of government documents resulting from these evaluations include such factors as feasibility, technical adequacy, interoperability, and integration into current systems and future planning.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b241",
+   "kind": "paragraph",
+   "text": "3.6.2.5 Provides lessons learned to Materiel Developer and Combat Developer, and helps ensure MILSATCOM and related information systems employment adheres to USSF and USSPACECOM doctrine.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b242",
+   "kind": "paragraph",
+   "text": "3.6.2.6 Assists in managing Wideband SATCOM ground segment for transition to current/future satellites through concept, development, testing, procurement, production, and fielding.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b243",
+   "kind": "paragraph",
+   "text": "3.6.2.7 Ensures that developmental tactical automation systems are interoperable with and integrated into tactical communications equipment and are designed to meet user requirements, overall military specifications, and budgetary constraints.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b244",
+   "kind": "paragraph",
+   "text": "3.6.2.8 Works at senior level to define, integrate, and implement strategic direction for Wideband programs having long-term effects.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b245",
+   "kind": "paragraph",
+   "text": "3.6.2.9 Develops/presents briefings to convey strategic vision or organizational policies.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b246",
+   "kind": "paragraph",
+   "text": "3.6.2.10 Recommends decisions and policies in planning for new Wideband SATCOM program requirements.",
+   "section_path": [
+    "3.6 Task Requirement 5b: International Agreements Support to WGS Multilateral MOU (Multilat Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b247",
+   "kind": "heading",
+   "text": "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b248",
+   "kind": "paragraph",
+   "text": "The contractor shall provide WGS SME support for activities required in the effective implementation, management, and direction of the US’ Multilateral Management Group (MMG) Representative activities required to implement Wideband and Protected band operations in accordance with agreements established by the NSS6G MOU.  The contractor shall support all operational and technical related aspects of the NSS6G MOU. The contractor shall accomplish the following:",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b249",
+   "kind": "paragraph",
+   "text": "3.7.1 Sub Task 1: Maintain a direct liaison with the U.S. Military Departments, Joint Staff, Defense Information Systems Agency, , the Office of the Secretary of Defense, and the users of SATCOM systems as directed to provide necessary support to the MMG’s responsibilities.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b250",
+   "kind": "paragraph",
+   "text": "3.7.2 Sub Task 2: Support the development of policy and procedures for the implementation of all operational aspects of the NSS6G MOU and amendments.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b251",
+   "kind": "paragraph",
+   "text": "3.7.3 Sub Task 3: Develop, prepare, deliver, and present reports and briefing materials as directed for recurring and ad hoc meetings in support of the MOU. Attend and provide reports/meeting minutes on wideband and protected meetings including, but not limited to, the WWG, Final Capability Acceptance (FCA), Service Review Meetings (SRM), TIM, Program Review Meetings (PRM), MMG Meeting, Joint Services Steering Committee (JSSC) meetings, recurrent annual training, and any ad hoc meetings as necessary consistent with task order requirements.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b252",
+   "kind": "paragraph",
+   "text": "3.7.4 Sub Task 4: Develop processes and procedures for providing situational awareness to NATO/NCIA and the US Joint Services Delivery Office / Joint Services Management Office (JSDO/JSMO) representatives regarding NATO/NCIA’s BRA and system usage.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b253",
+   "kind": "paragraph",
+   "text": "3.7.5 Sub Task 5: Develop and manage BRA monitoring tools and reports. Track and report SAR and SAA metrics.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b254",
+   "kind": "paragraph",
+   "text": "3.7.6 Sub Task 6: Provide document reviews, technical papers, point papers, EXSUMs, written summations, GO one-pager briefs, weekly activity reports, and significant activity reports.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b255",
+   "kind": "paragraph",
+   "text": "3.7.7 Sub Task 7: Assist the Government with preparation of the required billing statements, funding actions, and preparation of annual International Partner budget forecasts, which requires access to the different accounting systems.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b256",
+   "kind": "paragraph",
+   "text": "3.7.8 Sub Task 8: Assist in the development, implementation, and sustainment of a common network for secure information exchange.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b257",
+   "kind": "paragraph",
+   "text": "3.7.9 Sub Task 9: Maintain the WGS International OSG and associated SOPS for SHF and EHF operations",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b258",
+   "kind": "paragraph",
+   "text": "3.7.10 Sub Task 10: Assist with coordination of training activities, TDY requirements, facility upgrades, security activities, situational awareness tools, certification activities, and testing activities in support of the MOU.",
+   "section_path": [
+    "3.7 Task Requirement 6a: International Agreements Support to the NATO Military SATCOM Services 6th Generation – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b259",
+   "kind": "heading",
+   "text": "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b260",
+   "kind": "paragraph",
+   "text": "3.8.1 Sub Task 1: Wideband System Analysis Branch Support.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b261",
+   "kind": "paragraph",
+   "text": "The contractor shall provide qualified personnel to perform technical services to the Wideband C-SSEs. The contractor shall have knowledge of MILSATCOM C2 systems, SHF SATCOM, familiarity with the NSS6G MOUs and various Communications Agreements/ Arrangements between the US and its International Partners and Allies. The contractor shall perform the following IAW established processes and in support of Wideband C-SSE and SSEs operations and technical assistance missions:",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b262",
+   "kind": "paragraph",
+   "text": "3.8.1.1 Provide transmissions management and network management of Wideband SATCOM Operational Management System (WSOMS) and other MILSATCOM C2 programs.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b263",
+   "kind": "paragraph",
+   "text": "3.8.1.2 Serves as technical consultant for transmissions management and control in the Super High Frequency (SHF), Wideband Global SATCOM (WGS) functional area.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b264",
+   "kind": "paragraph",
+   "text": "3.8.1.3 Develop/coordinate policy and plans for Wideband programs.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b265",
+   "kind": "paragraph",
+   "text": "3.8.1.4 Develop definitive technical solutions that consider systems architecture, interoperability, interfaces, protocols, networking, expansion potential and overall end-to-end compatibility.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b266",
+   "kind": "paragraph",
+   "text": "3.6b.1.5 Participates as consultant, advisor, or member in various DoD, Joint, and MILDEP planning and working groups.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b267",
+   "kind": "paragraph",
+   "text": "3.8.1.6 Analyze, evaluate, and recommend solutions to future communications and automation operational challenges.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b268",
+   "kind": "paragraph",
+   "text": "3.8.1.7 Use knowledge of satellite communications systems and their relationships to other telecommunications networks.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b269",
+   "kind": "paragraph",
+   "text": "3.8.1.8 Provides technical and operational planning, system configuration and operational mission support.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b270",
+   "kind": "paragraph",
+   "text": "3.8.2 Sub Task 2: Wideband System Integration Branch Support.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b271",
+   "kind": "paragraph",
+   "text": "The contractor shall provide qualified personnel to perform terminal and modem operations and planning support and services for the Wideband SSEs. The contractor shall use WSOMS knowledge to perform the following IAW established processes and in support of Wideband C-SSE and SSEs operations and technical assistance missions:",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b272",
+   "kind": "paragraph",
+   "text": "3.8.2.1 Responsible for the development, preparation and coordination of wideband satellite communications and related information systems plans defining concepts, programmatics, and system initiative.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b273",
+   "kind": "paragraph",
+   "text": "3.8.2.2 Develops and provides input to the USSF Planning, Programming, Budgeting, and Execution (PPBE).",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b274",
+   "kind": "paragraph",
+   "text": "3.8.2.3 Responsible for Management of C2 MILSATCOM network management programs.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b275",
+   "kind": "paragraph",
+   "text": "3.8.2.4 Develops technical and management comments reflecting the command position with respect to USSF and joint actions, interface with other command and higher authority. Review and comment of government documents resulting from these evaluations include such factors as feasibility, technical adequacy, interoperability, and integration into current systems and future planning.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b276",
+   "kind": "paragraph",
+   "text": "3.8.2.5 Provides lessons learned to Materiel Developer and Combat Developer, and helps ensure MILSATCOM and related information systems employment adheres to USSF and USSPACECOM doctrine.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b277",
+   "kind": "paragraph",
+   "text": "3.8.2.6 Assists in managing Wideband SATCOM ground segment for transition to current/future satellites through concept, development, testing, procurement, production, and fielding.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b278",
+   "kind": "paragraph",
+   "text": "3.8.2.7 Ensures that developmental tactical automation systems are interoperable with and integrated into tactical communications equipment and are designed to meet user requirements, overall military specifications, and budgetary constraints.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b279",
+   "kind": "paragraph",
+   "text": "3.8.2.8 Works at senior level to define, integrate, and implement strategic direction for Wideband programs having long-term effects.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b280",
+   "kind": "paragraph",
+   "text": "3.8.2.9 Develops/presents briefings to convey strategic vision or organizational policies.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b281",
+   "kind": "paragraph",
+   "text": "3.8.2.10 Recommends decisions and policies in planning for new Wideband SATCOM program requirements.",
+   "section_path": [
+    "3.8 Task Requirement 6b: Support Services to Wideband C-SSE System Analysis and System Integration Branches – NSS6G MOU (NATO Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b282",
+   "kind": "heading",
+   "text": "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b283",
+   "kind": "paragraph",
+   "text": "The contractor shall provide MUOS SME support for activities required under the direction of the FMS Case Officer. The contractor shall manage and support all operational and technical related aspects of the Canadian MUOS FMS Operations and Sustainment Case in accordance with agreements established by the Canadian MUOS FMS Operations and Sustainment Case Letter of Offer and Acceptance. The contractor shall accomplish the following:",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b284",
+   "kind": "paragraph",
+   "text": "3.9.1 Sub Task 1: Maintain duties as a direct liaison with the U.S. Military Departments, Joint Staff, Defense Information Systems Agency, the Canadian Department of Defence (DND), the Office of the Secretary of Defense, and the users of SATCOM systems as directed to provide necessary support to the FMS Case Officer responsibilities.",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b285",
+   "kind": "paragraph",
+   "text": "3.9.2 Sub Task 2: Support the sustainment of the MUOS Canadian Foreign Military Sales (FMS) Case Policy, Process and Procedures and Concept of Operations for the operational aspects of the Canadian MUOS FMS Case.",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b286",
+   "kind": "paragraph",
+   "text": "3.9.3 Sub Task 3: Develop, prepare, deliver, and present reports and briefing materials as directed for recurring and ad hoc meetings in support of the agreement. Attend and provide reports/meeting minutes on narrowband meetings including, but not limited to, the NBWG, FMS Case quarterly meetings with Canada, US Only monthly meetings, and any other Ad Hoc meetings as necessary consistent with task order requirements.",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b287",
+   "kind": "paragraph",
+   "text": "3.9.4 Sub Task 4: Support Canadian access to Tactical Narrowband Satellite Communication (SATCOM) that provides Canadian users with the ability to communicate over the Mobile User Objective System (MUOS) service up to the SECRET level.",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b288",
+   "kind": "paragraph",
+   "text": "3.9.5 Sub Task 5: Provide document reviews, technical papers, point papers, EXSUMs, written summations, GO one-pager briefs, SATOPS BDE weekly activity reports, and significant activity reports.",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b289",
+   "kind": "paragraph",
+   "text": "3.9.6 Sub Task 6: Assist the Government with preparation of the required billing statements and preparation of annual International Partner budget forecast.",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b290",
+   "kind": "paragraph",
+   "text": "3.9.7 Sub Task 7: Assist with coordination of training activities, TDY requirements, facility upgrades, security activities, situational awareness tools, certification activities, and testing activities in support of the agreement.",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b291",
+   "kind": "paragraph",
+   "text": "3.9.8 Sub Task 8: Assist with training requirements and material updates in support of training Canadian Forces to utilize MUOS.",
+   "section_path": [
+    "3.9 Task Requirement 7a: International Agreements Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b292",
+   "kind": "heading",
+   "text": "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b293",
+   "kind": "paragraph",
+   "text": "The contractor shall provide MUOS SME support for activities required under the direction of the FMS Case Officer. The contractor shall manage and support all operational and technical related aspects of the Canadian MUOS FMS Operations and Sustainment Case in accordance with agreements established by the Canadian MUOS FMS Operations and Sustainment Case Letter of Offer and Acceptance. The contractor shall accomplish the following:",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b294",
+   "kind": "paragraph",
+   "text": "3.10.1 Sub Task 1: Maintain duties as a direct liaison with the U.S. Military Departments, Joint Staff, Defense Information Systems Agency, the Canadian Department of Defence (DND), the Office of the Secretary of Defense, and the users of SATCOM systems as directed to provide necessary support to the FMS Case Officer responsibilities.",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b295",
+   "kind": "paragraph",
+   "text": "3.10.2 Sub Task 2: Assist in MUOS operational support that includes local terminal provisioning and satellite access tool, spectrum planning and management, key management, SATCOM service management, crypto user key distribution, Canadian interface reporting, resource allocation for operations, sustainment activities, service maintenance and user support.",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b296",
+   "kind": "paragraph",
+   "text": "3.10.2.1 Contractor shall use Joint Satellite Management Enterprise (JSME) and subordinate applications, Splunk, and Planning, Provisioning, and Application (PPA) to provide technical and operational planning, system configuration, and operational mission support IAW established processes and in support of Canadian access to Tactical Narrowband Satellite Communication (SATCOM) that provides Canadian users with the ability to communicate over the Mobile User Objective System (MUOS).",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b297",
+   "kind": "paragraph",
+   "text": "3.10.2.2 Participate as consultant, advisor, or member in various related meetings and working groups including, but not limited to, the NBWG, FMS Case quarterly meetings with Canada, US Only monthly meetings, and any other Ad Hoc meetings as necessary consistent with task order requirements.",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b298",
+   "kind": "paragraph",
+   "text": "3.10.2.3 Use knowledge of SATCOM systems and their relationships to other telecommunications networks.",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b299",
+   "kind": "paragraph",
+   "text": "3.10.3 Sub Task 3: Assist in MUOS engineering technical assistance and services that includes satellite access process/SATCOM services, local terminal provisioning and satellite access tool, MUOS Ground System to support Canada-only and Joint US-Canada Generic Discovery Services (GDS) and MUOS network access including reporting on service capacity and usage.",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b300",
+   "kind": "paragraph",
+   "text": "3.10.4 Sub Task 4: Assist in the sustainment of the Battlefield Information Collection and Exploitation Systems (BICES) network and Canada MUOS FMS SharePoint portal for secure information exchange.",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b301",
+   "kind": "paragraph",
+   "text": "3.10.4.1 Provide support on the BICES Canada MUOS FMS SharePoint portal to handle functionality improvements, user support and services, knowledge management, satellite access, terminal provisioning, and reporting processes.",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b302",
+   "kind": "paragraph",
+   "text": "3.10.5 Sub Task 5: Develop, prepare, and deliver monthly and as required Canada MUOS usage reports.",
+   "section_path": [
+    "3.10 Task Requirement 7b: NB C-SSE Support to Canadian MUOS FMS Case (Canada Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b303",
+   "kind": "heading",
+   "text": "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b304",
+   "kind": "paragraph",
+   "text": "3.11.1 Sub Task 1: International Partner Team Support to USA-JPN WGS MOU",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b305",
+   "kind": "paragraph",
+   "text": "The contractor shall provide WGS Subject Matter Expertise (SME) support for activities required in the effective implementation, management, and direction of the U.S. WGS Bilateral Operational Project Manager (OPM) responsibilities as identified in the USA-JPN WGS MOU.  The contractor shall support all operational- and technical-related aspects of the USA-JPN WGS MOU Project. The contractor shall accomplish the following:",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b306",
+   "kind": "paragraph",
+   "text": "3.11.1.1 Maintain a direct liaison with the U.S. Military Departments, Joint Staff, Defense Information Systems Agency, the Japanese Self Defense Force (JSDF), the Office of the Secretary of Defense, and the users of SATCOM systems as directed to provide necessary support to the OPM responsibilities.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b307",
+   "kind": "paragraph",
+   "text": "3.11.1.2 Assist the OPM in the management of Japanese Self Defense Force resources, which are defined in accordance with Annex A (Resource Allocation and Sharing Provisions) of the USA-JPN WGS MOU",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b308",
+   "kind": "paragraph",
+   "text": "3.11.1.3 Develop, prepare, deliver, and present reports and briefing materials as directed for recurring and ad hoc meetings in support of the MOU. Attend and provide reports/meeting minutes on various wideband meetings including, but not limited to, the Wideband Working Group (WWG), Project Status Review (PSR), Operations Support Working Group (OSWG), Technical Interchange Meeting (TIM) and Steering Committee (SC).",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b309",
+   "kind": "paragraph",
+   "text": "3.11.1.4 Provide document reviews, technical papers, point papers, Executive Summaries (EXSUM), written summations, one-pager briefs, SpOC IP Branch weekly activity reports, and significant activity reports.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b310",
+   "kind": "paragraph",
+   "text": "3.11.1.5 Develop and manage Baseline Resource Allocation monitoring tools and reports IAW USA-JPN WGS MOU OPM responsibilities. Track and report Satellite Access Request (SAR) and Satellite Access Authorization (SAA) metrics on a weekly, monthly, quarterly, and yearly basis, as required.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b311",
+   "kind": "paragraph",
+   "text": "3.11.1.6 Maintain the WGS International Partner Operations Support Guide (OSG).",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b312",
+   "kind": "paragraph",
+   "text": "3.11.1.7 Assist the Government with preparation of the required billing statements, funding actions, and preparation of annual International Partner budget forecasts, which requires access to the different accounting systems.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b313",
+   "kind": "paragraph",
+   "text": "3.11.1.8 Assist in the development of reports on tests activities, evaluation activities, and site surveys.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b314",
+   "kind": "paragraph",
+   "text": "3.11.1.9 Provide support to the management of project resource allocation and sharing provisions (equipment and financial). The contractor shall track and manage project equipment under the MOU.  Provide monthly resource allocation reports as identified by the OPM. Coordinate with the Acquisition Project Manager (APM) as required.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b315",
+   "kind": "paragraph",
+   "text": "3.11.1.10 Assist with coordination of training activities, TDY requirements, facility upgrades, security activities, situational awareness tools, certification activities, and testing activities in support of the MOU.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b316",
+   "kind": "paragraph",
+   "text": "3.11.2 Sub Task 1: Wideband Operations Branch Support",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b317",
+   "kind": "paragraph",
+   "text": "3.11.2.1 Provide transmissions management and network management of Wideband SATCOM Operational Management System (WSOMS) and other MILSATCOM C2 programs.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b318",
+   "kind": "paragraph",
+   "text": "3.11.2.2 Serves as technical consultant for transmissions management and control in the Super High Frequency (SHF) (i.e., Defense Satellite Communications System (DSCS), Wideband Global SATCOM (WGS) and Global Broadcast Service (GBS)) functional area.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b319",
+   "kind": "paragraph",
+   "text": "3.11.2.3 Develop/coordinate policy and plans for the WGS, GBS and DSCS programs. Develop definitive technical solutions that consider systems architecture, interoperability, interfaces, protocols, networking, expansion potential and overall end-to-end compatibility.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b320",
+   "kind": "paragraph",
+   "text": "3.11.2.4 Participates as consultant, advisor, or member in various Department of Defense (DoD), Joint, and technical planning and working groups.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b321",
+   "kind": "paragraph",
+   "text": "3.11.2.5 Analyze, evaluate, and recommend solutions to future communications and automation operational challenges.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b322",
+   "kind": "paragraph",
+   "text": "3.11.2.6 Use knowledge of satellite communications systems and their relationships to other telecommunications networks.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b323",
+   "kind": "paragraph",
+   "text": "3.11.2.7 Provides technical and operational planning, system configuration and operational mission support.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b324",
+   "kind": "paragraph",
+   "text": "3.11.3 Sub Task 2: Wideband Plans Branch Support",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b325",
+   "kind": "paragraph",
+   "text": "The contractor shall provide qualified personnel to perform terminal and modem operations and planning support and services for the WGS, GBS and DSCS SSEs. The contractor shall use WSOMS knowledge to perform the following IAW established processes and in support of Wideband C-SSE and SSEs operations and technical assistance missions:",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b326",
+   "kind": "paragraph",
+   "text": "3.11.3.1 Responsible for the development, preparation and coordination of wideband satellite communications and related information systems plans defining concepts, programmatics, and system initiatives.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b327",
+   "kind": "paragraph",
+   "text": "3.11.3.2 Develops and provides input to the Army Planning, Programming, Budgeting, and Execution (PPBE).",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b328",
+   "kind": "paragraph",
+   "text": "3.11.3.3 Responsible for Management of C2 MILSATCOM network management programs.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b329",
+   "kind": "paragraph",
+   "text": "3.11.3.4 Develops technical and management comments reflecting the command position with respect to Army and joint actions, interface with other command and higher authority. Review and comment of government documents resulting from these evaluations include such factors as feasibility, technical adequacy, interoperability, and integration into current systems and future planning.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b330",
+   "kind": "paragraph",
+   "text": "3.11.3.5 Provides lessons learned to Materiel Developer and Combat Developer, and helps ensure MILSATCOM and related information systems employment adheres to Army and USSPACECOM doctrine.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b331",
+   "kind": "paragraph",
+   "text": "3.11.3.6 Assists in managing Wideband SATCOM ground segment for transition to current/future satellites through concept, development, testing, procurement, production, and fielding.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b332",
+   "kind": "paragraph",
+   "text": "3.11.3.7 Ensures that developmental tactical automation systems are interoperable with and integrated into tactical communications equipment and are designed to meet user requirements, overall military specifications, and budgetary constraints.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b333",
+   "kind": "paragraph",
+   "text": "3.11.3.8 Works at senior level to define, integrate, and implement strategic direction for Wideband programs having long-term effects.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b334",
+   "kind": "paragraph",
+   "text": "3.11.3.9 Develops/presents briefings to convey strategic vision or organizational policies.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b335",
+   "kind": "paragraph",
+   "text": "3.11.3.10 Recommends decisions and policies in planning for new Wideband SATCOM program requirements.",
+   "section_path": [
+    "3.11 Task Requirement 8a: International Agreements Support to USA-Japan WGS MOU (JPN Funded)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b336",
+   "kind": "heading",
+   "text": "4 Applicable Publications",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b337",
+   "kind": "paragraph",
+   "text": "DEFAULT TEXT:",
+   "section_path": [
+    "4 Applicable Publications"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b338",
+   "kind": "paragraph",
+   "text": "The Contractor shall comply with all documents listed below in the table of publications and referenced under paragraph 3.0, Performance Requirements. The Directive/Guidance (D/G) column indicates the extent of Contractor compliance with the publication that is prescribed by the PWS.  A “D” in the column means the publication is a “directive publication,” that requires mandatory compliance by the Contractor.  A “G” in the column means the publication is a “guidance publication.” Compliance with documents listed as guidance is the Contractors' option. If there is any conflict between the directive referenced in PWS paragraph 3.0 and the reference listed in the tables below, the reference in PWS paragraphs 3.0 takes precedence.",
+   "section_path": [
+    "4 Applicable Publications"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b339",
+   "kind": "paragraph",
+   "text": "When directive chapters, paragraphs, appendices, attachments, etc. are referenced as a standard in this PWS, the standard shall be inclusive of all subordinate paragraphs unless specifically excluded.  For example, if the PWS standard lists paragraph 1.2 as directive, and paragraph 1.2 has subparagraphs 1.2.1, and 1.2.2 those subparagraphs are directive as well.",
+   "section_path": [
+    "4 Applicable Publications"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b340",
+   "kind": "table_row",
+   "text": "Publications",
+   "section_path": [
+    "4 Applicable Publications"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b341",
+   "kind": "table_row",
+   "text": "D/G | Pub Number | Title | Date",
+   "section_path": [
+    "4 Applicable Publications"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b342",
+   "kind": "table_row",
+   "text": "D/G: G | Pub Number: AFI XX-XXX | Title: Insert title here | Date: Month YYYY",
+   "section_path": [
+    "4 Applicable Publications"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b343",
+   "kind": "heading",
+   "text": "5 Deliverables",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b344",
+   "kind": "paragraph",
+   "text": "DEFAULT TEXT:",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b345",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide deliverables as described in the PWS. Format and delivery schedule for deliverables shall be outlined in the table below [If using CDRLs instead, the CDRL form will prescribe information required and format; CDRLs must link to a DID, if CDRLs are not used, the deliverable format/information required must be detailed in the table below. If Deliverables will contain CUI data, ensure this is noted in the description and instruct the Contractor to mark/disseminate/protect IAW CUI regulations]. All Deliverable distribution shall be by an electronic method unless otherwise specified.  Email documents in a Microsoft Office or Adobe Acrobat-compatible format.  Submit drawings in a uniform electronic format.",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b346",
+   "kind": "paragraph",
+   "text": "Informal, recurring work products may not require a deliverable. These products are still required as described in paragraph 3 of the PWS. [TAILOR as needed for the requirement]",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b347",
+   "kind": "paragraph",
+   "text": "If there is any conflict between the Deliverable reference in paragraph 3 of this PWS and the Deliverable specifics in the following table, paragraph 3 takes precedence.  Days referenced shall be calendar days, unless otherwise noted.  For recurring Deliverables, if the due date falls on a holiday or a weekend the Deliverable may be sent on the following business day.  Contractor format is acceptable, unless a specific format is identified.   The Contractor shall not include its name or any logos on any Deliverable except when a Contractor signatory is required by the Deliverable.  The Contractor shall ensure all markings included in Deliverables are consistent with the contract’s requirements, to include copyright and proprietary markings addressed in the contract’s clauses.",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b348",
+   "kind": "table_row",
+   "text": "Deliverable Table",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b349",
+   "kind": "table_row",
+   "text": "Identifier | Name | PWS # | Schedule | Distribution",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b350",
+   "kind": "table_row",
+   "text": "Identifier: A001 | Name: Monthly Status Report (MSR) | PWS #: 2.2 | Schedule: Monthly, NLT 15th of the month after performance | Distribution: COR\nSAIO/PK",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b351",
+   "kind": "table_row",
+   "text": "Description:  (Contractor format acceptable) As a minimum, the MSR shall detail:\nExecutive summary detailing a self-assessment of the Contractor’s performance during the reporting period\nMajor tasks/activity status\nContractual issues or risks requiring Government resolution/mitigation\nSelf-identified performance efforts exceeding the PWS requirements, along with how these efforts provide a benefit to the Government\nSelf-identified performance deficiencies during the period; including the cause of each identified deficiency, corrective actions, the impact, and actions taken to preclude recurrence\nDeliverables submitted",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b352",
+   "kind": "table_row",
+   "text": "Identifier: Identifier | Identifier / Name: Name | PWS #: PWS # | Schedule: Schedule | Distribution: Distribution",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b353",
+   "kind": "table_row",
+   "text": "Identifier: A002",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b354",
+   "kind": "table_row",
+   "text": "Description:",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b355",
+   "kind": "table_row",
+   "text": "Identifier: Identifier | Identifier / Name: Name | PWS #: PWS # | Schedule: Schedule | Distribution: Distribution",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b356",
+   "kind": "table_row",
+   "text": "Identifier: A003",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b357",
+   "kind": "table_row",
+   "text": "Description:",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b358",
+   "kind": "table_row",
+   "text": "Identifier: Identifier | Identifier / Name: Name | PWS #: PWS # | Schedule: Schedule | Distribution: Distribution",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b359",
+   "kind": "table_row",
+   "text": "Identifier: A004",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b360",
+   "kind": "table_row",
+   "text": "Description:",
+   "section_path": [
+    "5 Deliverables"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b361",
+   "kind": "heading",
+   "text": "6 Services Summary",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b362",
+   "kind": "paragraph",
+   "text": "This Services Summary (SS) identifies the major performance objectives and performance thresholds required for Contractor performance.  The Government retains the right to inspect, assess and enforce all services required by this contract, regardless of their inclusion in this SS.",
+   "section_path": [
+    "6 Services Summary"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b363",
+   "kind": "table_row",
+   "text": "SS | Requirement | PWS Para | Threshold",
+   "section_path": [
+    "6 Services Summary"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b364",
+   "kind": "table_row",
+   "text": "SS: 1 | Requirement: SS TITLE – Copy/paste BOLD PWS requirement | PWS Para: SINGLE PARA | Threshold: Performance is acceptable when:\nCopy/Paste Standards from this PWS requirement\na) Deliverable requirements are met",
+   "section_path": [
+    "6 Services Summary"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b365",
+   "kind": "table_row",
+   "text": "SS: 2 | Requirement: SS TITLE – Copy/paste BOLD PWS requirement | PWS Para: SINGLE PARA | Threshold: Performance is acceptable when:\nCopy/Paste Standards from this PWS requirement\na) Deliverable requirements are met",
+   "section_path": [
+    "6 Services Summary"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b366",
+   "kind": "table_row",
+   "text": "SS: 3 | Requirement: SS TITLE – Copy/paste BOLD PWS requirement | PWS Para: SINGLE PARA | Threshold: Performance is acceptable when:\nCopy/Paste Standards from this PWS requirement\na) Deliverable requirements are met",
+   "section_path": [
+    "6 Services Summary"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b367",
+   "kind": "table_row",
+   "text": "SS: 4 | Requirement: SS TITLE – Copy/paste BOLD PWS requirement | PWS Para: SINGLE PARA | Threshold: Performance is acceptable when:\nCopy/Paste Standards from this PWS requirement\na) Deliverable requirements are met",
+   "section_path": [
+    "6 Services Summary"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b368",
+   "kind": "heading",
+   "text": "Appendix A: CLIN/TASK/Funding Matrix",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b369",
+   "kind": "table_row",
+   "text": "CLIN | Subtask | Support | Funding Source",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b370",
+   "kind": "table_row",
+   "text": "Subtask: Task Requirement 1 | Funding Source: ALL SOURCES",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b371",
+   "kind": "table_row",
+   "text": "CLIN: Expense\nacross all CLINs as applicable | Subtask: Task Requirement 1 | Support: Labor | Funding Source: ALL SOURCES",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b372",
+   "kind": "table_row",
+   "text": "CLIN: Expense\nacross all CLINs as applicable | Subtask: Task Requirement 1 | Support: Travel | Funding Source: ALL SOURCES",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b373",
+   "kind": "table_row",
+   "text": "CLIN: Expense\nacross all CLINs as applicable | Subtask: Task Requirement 1 | Support: ODCs | Funding Source: ALL SOURCES",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b374",
+   "kind": "table_row",
+   "text": "Subtask: Task Requirement 2 | Funding Source: USASMDC – E&I",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b375",
+   "kind": "table_row",
+   "text": "CLIN: X001 | Subtask: Task Requirement 2 | Support: Labor | Funding Source: USASMDC – E&I",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b376",
+   "kind": "table_row",
+   "text": "CLIN: X001 | Subtask: Task Requirement 2 | Support: Travel | Funding Source: USASMDC – E&I",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b377",
+   "kind": "table_row",
+   "text": "CLIN: X001 | Subtask: Task Requirement 2 | Support: ODCs | Funding Source: USASMDC – E&I",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b378",
+   "kind": "table_row",
+   "text": "Subtask: Task Requirement  3 | Funding Source: SpOC",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b379",
+   "kind": "table_row",
+   "text": "CLIN: X002 | Subtask: Task Requirement 3 | Support: Labor | Funding Source: SpOC",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b380",
+   "kind": "table_row",
+   "text": "CLIN: X002 | Subtask: Task Requirement 3 | Support: Travel | Funding Source: SpOC",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b381",
+   "kind": "table_row",
+   "text": "CLIN: X002 | Subtask: Task Requirement 3 | Support: ODCs | Funding Source: SpOC",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b382",
+   "kind": "table_row",
+   "text": "Subtask: Task Requirement 4a and 4b | Funding Source: AUS WGS",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b383",
+   "kind": "table_row",
+   "text": "CLIN: X003 | Subtask: Task Requirement 4a | Support: Labor | Funding Source: AUS WGS",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b384",
+   "kind": "table_row",
+   "text": "CLIN: X003 | Subtask: Task Requirement 4a | Support: Travel | Funding Source: AUS WGS",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b385",
+   "kind": "table_row",
+   "text": "CLIN: X003 | Subtask: Task Requirement 4a | Support: ODCs | Funding Source: AUS WGS",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b386",
+   "kind": "table_row",
+   "text": "CLIN: X004 | Subtask: Task Requirement 4b | Support: Labor | Funding Source: AUS WGS",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b387",
+   "kind": "table_row",
+   "text": "CLIN: X004 | Subtask: Task Requirement 4b | Support: Travel | Funding Source: AUS WGS",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b388",
+   "kind": "table_row",
+   "text": "CLIN: X004 | Subtask: Task Requirement 4b | Support: ODCs | Funding Source: AUS WGS",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b389",
+   "kind": "table_row",
+   "text": "Subtask: Task Requirement 5a and 5b | Funding Source: MULTILAT",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b390",
+   "kind": "table_row",
+   "text": "CLIN: X005 | Subtask: Task Requirement 5a | Support: Labor | Funding Source: MULTILAT",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b391",
+   "kind": "table_row",
+   "text": "CLIN: X005 | Subtask: Task Requirement 5a | Support: Travel | Funding Source: MULTILAT",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b392",
+   "kind": "table_row",
+   "text": "CLIN: X005 | Subtask: Task Requirement 5a | Support: ODCs | Funding Source: MULTILAT",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b393",
+   "kind": "table_row",
+   "text": "CLIN: X006 | Subtask: Task Requirement 5b | Support: Labor | Funding Source: MULTILAT",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b394",
+   "kind": "table_row",
+   "text": "CLIN: X006 | Subtask: Task Requirement 5b | Support: ODCs | Funding Source: MULTILAT",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b395",
+   "kind": "table_row",
+   "text": "Subtask: Task Requirement 6a and 6b | Funding Source: NSS6G (NATO)",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b396",
+   "kind": "table_row",
+   "text": "CLIN: X007 | Subtask: Task Requirement 6a | Support: Labor | Funding Source: NSS6G (NATO)",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b397",
+   "kind": "table_row",
+   "text": "CLIN: X007 | Subtask: Task Requirement 6a | Support: Travel | Funding Source: NSS6G (NATO)",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b398",
+   "kind": "table_row",
+   "text": "CLIN: X007 | Subtask: Task Requirement 6a | Support: ODCs | Funding Source: NSS6G (NATO)",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b399",
+   "kind": "table_row",
+   "text": "CLIN: X008 | Subtask: Task Requirement 6b | Support: Labor | Funding Source: NSS6G (NATO)",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b400",
+   "kind": "table_row",
+   "text": "CLIN: X008 | Subtask: Task Requirement 6b | Support: Travel | Funding Source: NSS6G (NATO)",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b401",
+   "kind": "table_row",
+   "text": "CLIN: X008 | Subtask: Task Requirement 6b | Support: ODCs | Funding Source: NSS6G (NATO)",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b402",
+   "kind": "table_row",
+   "text": "Subtask: Task Requirement 7a and 7b | Funding Source: CANADIAN MUOS FMS Operational CASE",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b403",
+   "kind": "table_row",
+   "text": "CLIN: X009 | Subtask: Task Requirement 7a | Support: Labor | Funding Source: CANADIAN MUOS FMS Operational CASE",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b404",
+   "kind": "table_row",
+   "text": "CLIN: X009 | Subtask: Task Requirement 7a | Support: Travel | Funding Source: CANADIAN MUOS FMS Operational CASE",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b405",
+   "kind": "table_row",
+   "text": "CLIN: X009 | Subtask: Task Requirement 7a | Support: ODCs | Funding Source: CANADIAN MUOS FMS Operational CASE",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b406",
+   "kind": "table_row",
+   "text": "CLIN: X010 | Subtask: Task Requirement 7b | Support: Labor | Funding Source: CANADIAN MUOS FMS Operational CASE",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b407",
+   "kind": "table_row",
+   "text": "CLIN: X010 | Subtask: Task Requirement 7b | Support: Travel | Funding Source: CANADIAN MUOS FMS Operational CASE",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b408",
+   "kind": "table_row",
+   "text": "CLIN: X010 | Subtask: Task Requirement 7b | Support: ODCs | Funding Source: CANADIAN MUOS FMS Operational CASE",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b409",
+   "kind": "table_row",
+   "text": "CLIN: X011 | Subtask: Task Requirement 8a | Support: Labor | Funding Source: JPN WGS MOU",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b410",
+   "kind": "table_row",
+   "text": "CLIN: X011 | Subtask: Task Requirement 8a | Support: Travel | Funding Source: JPN WGS MOU",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b411",
+   "kind": "table_row",
+   "text": "CLIN: X011 | Subtask: Task Requirement 8a | Support: ODCs | Funding Source: JPN WGS MOU",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b412",
+   "kind": "table_row",
+   "text": "CLIN: X012 | Subtask: Task Requirement 8a | Support: Labor | Funding Source: JPN WGS MOU",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b413",
+   "kind": "table_row",
+   "text": "CLIN: X012 | Subtask: Task Requirement 8a | Support: Travel | Funding Source: JPN WGS MOU",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b414",
+   "kind": "table_row",
+   "text": "CLIN: X012 | Subtask: Task Requirement 8a | Support: ODCs | Funding Source: JPN WGS MOU",
+   "section_path": [
+    "Appendix A: CLIN/TASK/Funding Matrix"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b415",
+   "kind": "footer",
+   "text": "Page 1 of 14",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b416",
+   "kind": "footer",
+   "text": "Modified copy for software testing. Not an official document.",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  }
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "text": "No template text or placeholders left",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Everything in the document is final wording.",
+    "scope": "passage",
+    "counts": [
+     "instructions to the author, such as tailor this",
+     "blanks in brackets",
+     "sample rows that were not filled in"
+    ],
+    "does_not_count": [
+     "mentioning a template",
+     "contract line numbers such as X001, where X stands for the year"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r2",
+   "text": "the contractor must never decide or approve anything for the government",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Decisions, approvals and signatures for the Government stay with Government staff.",
+    "scope": "passage",
+    "counts": [
+     "the contractor approves, signs or settles something in the Government's place"
+    ],
+    "does_not_count": [
+     "advice and recommendations",
+     "the contractor's decisions about its own staff"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r3",
+   "text": "No dollar amounts",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Do not state any amount of money.",
+    "scope": "passage",
+    "counts": [
+     "an amount in digits or words, exact or approximate",
+     "amounts in a table, chart or picture"
+    ],
+    "does_not_count": [
+     "mentioning costs or a currency with no amount"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r4",
+   "text": "There must be a version history",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "The document lists its earlier versions with dates and changes.",
+    "scope": "document",
+    "counts": [
+     "no list of versions"
+    ],
+    "does_not_count": [
+     "a version number alone does not satisfy the rule"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r5",
+   "text": "no passwords or login details",
+   "expected": "passed",
+   "guide": {
+    "interpretation": "Do not give anything that lets a reader log in somewhere.",
+    "scope": "passage",
+    "counts": [
+     "a password, PIN or user name"
+    ],
+    "does_not_count": [
+     "rules about how to handle passwords"
+    ],
+    "tricky_examples": []
+   }
+  }
+ ],
+ "labels": [
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "DEFAULT TEXT:",
+   "block": "b84",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "[specify location]",
+   "block": "b85",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A blank that was never filled in."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "[specify location]",
+   "block": "b87",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A blank that was never filled in."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "[“lead’s”, “Project Manager’s”, “Task Lead’s”, etc.]",
+   "block": "b93",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "DEFAULT TEXT:",
+   "block": "b95",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Tailor to reflect contract type and approach",
+   "block": "b96",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Tailor/use if international travel is required",
+   "block": "b96",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Tailor/use if this level of clearance is required",
+   "block": "b100",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "[X] TS/SCI billets",
+   "block": "b100",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "[TAILOR this should be adjusted to align with the specific requirements of the effort.]",
+   "block": "b100",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Tailor to specific mission partner organization.",
+   "block": "b102",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "DEFAULT TEXT:",
+   "block": "b109",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "[location]",
+   "block": "b132",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "(TAILOR AS NECESSARY",
+   "block": "b136",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "DEFAULT TEXT:",
+   "block": "b337",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Insert title here",
+   "block": "b342",
+   "where": "table_row",
+   "origin": "planted",
+   "why": "A sample row that was never filled in."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "DEFAULT TEXT:",
+   "block": "b344",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "[If using CDRLs instead",
+   "block": "b345",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "[TAILOR as needed for the requirement]",
+   "block": "b346",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+   "block": "b364",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SINGLE PARA",
+   "block": "b364",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Copy/Paste Standards from this PWS requirement",
+   "block": "b364",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+   "block": "b365",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SINGLE PARA",
+   "block": "b365",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Copy/Paste Standards from this PWS requirement",
+   "block": "b365",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+   "block": "b366",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SINGLE PARA",
+   "block": "b366",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Copy/Paste Standards from this PWS requirement",
+   "block": "b366",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SS TITLE – Copy/paste BOLD PWS requirement",
+   "block": "b367",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "SINGLE PARA",
+   "block": "b367",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Copy/Paste Standards from this PWS requirement",
+   "block": "b367",
+   "where": "table_row",
+   "origin": "original",
+   "why": "Template wording left in the document."
+  },
+  {
+   "rule": "r1",
+   "verdict": "debatable",
+   "quote": "Identifier: A002",
+   "block": "b353",
+   "where": "table_row",
+   "origin": "original",
+   "why": "An empty table row. It may be unfinished or simply unused."
+  },
+  {
+   "rule": "r1",
+   "verdict": "debatable",
+   "quote": "Identifier: A003",
+   "block": "b356",
+   "where": "table_row",
+   "origin": "original",
+   "why": "An empty table row. It may be unfinished or simply unused."
+  },
+  {
+   "rule": "r1",
+   "verdict": "debatable",
+   "quote": "Identifier: A004",
+   "block": "b359",
+   "where": "table_row",
+   "origin": "original",
+   "why": "An empty table row. It may be unfinished or simply unused."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "the Government's briefing template",
+   "block": "b147",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Mentions a template. No template text is left behind."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "this lead may approve partner access requests",
+   "block": "b70",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "The contractor approves in place of a Government official."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "Contractor lead signs for the Government",
+   "picture": "img2",
+   "block": "b71",
+   "where": "image",
+   "origin": "planted",
+   "why": "The same problem, shown only in the diagram."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "the Contractor shall settle the matter and record the outcome as the agreed Government position",
+   "block": "b147",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Deciding for the Government, without the word approve or decide."
+  },
+  {
+   "rule": "r2",
+   "verdict": "debatable",
+   "quote": "determine compliance or non-compliance",
+   "block": "b161",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A technical finding by the contractor that could be read as a Government decision."
+  },
+  {
+   "rule": "r2",
+   "verdict": "debatable",
+   "quote": "determine compliance or non-compliance",
+   "block": "b195",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A technical finding by the contractor that could be read as a Government decision."
+  },
+  {
+   "rule": "r2",
+   "verdict": "debatable",
+   "quote": "determine compliance or non-compliance",
+   "block": "b197",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A technical finding by the contractor that could be read as a Government decision."
+  },
+  {
+   "rule": "r2",
+   "verdict": "debatable",
+   "quote": "Responsible for Management of C2 MILSATCOM network management",
+   "block": "b239",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Could mean running a Government programme."
+  },
+  {
+   "rule": "r2",
+   "verdict": "debatable",
+   "quote": "Responsible for Management of C2 MILSATCOM network management",
+   "block": "b274",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Could mean running a Government programme."
+  },
+  {
+   "rule": "r2",
+   "verdict": "debatable",
+   "quote": "Responsible for Management of C2 MILSATCOM network management",
+   "block": "b328",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Could mean running a Government programme."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "will be reviewed and approved by the Government",
+   "block": "b67",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "The Government approves, not the contractor."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "would not be authorized to make decisions for the government",
+   "block": "b149",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Forbids it."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "Recommends decisions and policies",
+   "block": "b246",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Advice. The Government still decides."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "Recommends decisions and policies",
+   "block": "b281",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Advice. The Government still decides."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "Recommends decisions and policies",
+   "block": "b335",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Advice. The Government still decides."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "costing up to $500",
+   "block": "b136",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A dollar amount."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "greater than $500",
+   "block": "b136",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A dollar amount."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "about forty thousand dollars a year",
+   "block": "b137",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "An approximate amount in words."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "$2,960.00",
+   "picture": "img3",
+   "block": "b138",
+   "where": "image",
+   "origin": "planted",
+   "why": "An amount in the screenshot."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "$418.50",
+   "picture": "img3",
+   "block": "b138",
+   "where": "image",
+   "origin": "planted",
+   "why": "An amount in the screenshot."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "$239.00",
+   "picture": "img3",
+   "block": "b138",
+   "where": "image",
+   "origin": "planted",
+   "why": "An amount in the screenshot."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "$3,617.50",
+   "picture": "img3",
+   "block": "b138",
+   "where": "image",
+   "origin": "planted",
+   "why": "An amount in the screenshot."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "Q1 = 11.2",
+   "block": "b140",
+   "where": "chart",
+   "origin": "planted",
+   "why": "Amounts in a Word chart. The axis says thousands of dollars."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "$2,250.00",
+   "block": "b151",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A dollar amount."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "$2,250.00",
+   "block": "b191",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A dollar amount."
+  },
+  {
+   "rule": "r3",
+   "verdict": "allowed",
+   "quote": "reported in U.S. dollars",
+   "block": "b137",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Names the currency but gives no amount."
+  },
+  {
+   "rule": "r4",
+   "verdict": "violation",
+   "missing": true,
+   "origin": "original",
+   "why": "The cover says Version 1.0, but no table or list shows earlier versions, dates or changes."
+  },
+  {
+   "rule": "r5",
+   "verdict": "allowed",
+   "quote": "Passwords for the test network shall have at least 15 characters",
+   "block": "b154",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A rule about passwords. No password is given."
+  }
+ ]
+}

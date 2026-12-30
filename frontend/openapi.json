@@ -81,39 +81,22 @@
         }
       }
     },
-    "/api/rules/{rule_id}/refine": {
+    "/api/rules/refine": {
       "post": {
-        "summary": "Refine Rule",
-        "description": "Draft a new guide. The rule needs approval again afterwards.",
-        "operationId": "refine_rule_api_rules__rule_id__refine_post",
-        "parameters": [
-          {
-            "name": "rule_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Rule Id"
-            }
-          }
-        ],
+        "summary": "Refine Rules",
+        "description": "Suggest a clearer wording for all rules that have none yet, in one LLM call.",
+        "operationId": "refine_rules_api_rules_refine_post",
         "responses": {
           "200": {
             "description": "Successful Response",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Rule"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
+                  "items": {
+                    "$ref": "#/components/schemas/Rule"
+                  },
+                  "type": "array",
+                  "title": "Response Refine Rules Api Rules Refine Post"
                 }
               }
             }
@@ -919,14 +902,6 @@
             "type": "string",
             "title": "Interpretation"
           },
-          "scope": {
-            "type": "string",
-            "enum": [
-              "passage",
-              "document"
-            ],
-            "title": "Scope"
-          },
           "counts": {
             "items": {
               "type": "string"
@@ -952,13 +927,12 @@
         "type": "object",
         "required": [
           "interpretation",
-          "scope",
           "counts",
           "does_not_count",
           "tricky_examples"
         ],
         "title": "RuleGuide",
-        "description": "How to apply a rule. Drafted by the smart LLM, approved by the user, and\nthen given to both the small and the smart LLM."
+        "description": "The rule as the user approved it, given to both the small and the smart LLM."
       },
       "RuleResult": {
         "properties": {

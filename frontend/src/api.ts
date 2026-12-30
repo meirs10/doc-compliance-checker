@@ -35,8 +35,17 @@ export const api = {
 
   listRules: () => request<Rule[]>("/rules"),
   createRule: (text: string) => send<Rule>("POST", "/rules", { text }),
-  refineRule: (id: string) => send<Rule>("POST", `/rules/${id}/refine`),
-  approveRule: (id: string, guide: RuleGuide) => send<Rule>("POST", `/rules/${id}/approve`, guide),
+  /** Suggests a wording for every rule that has none yet. */
+  refineRules: () => send<Rule[]>("POST", "/rules/refine"),
+  approveRule: (id: string, wording: string) => {
+    const guide: RuleGuide = {
+      interpretation: wording,
+      counts: [],
+      does_not_count: [],
+      tricky_examples: [],
+    };
+    return send<Rule>("POST", `/rules/${id}/approve`, guide);
+  },
   setRuleEnabled: (id: string, enabled: boolean) => send<Rule>("PATCH", `/rules/${id}`, { enabled }),
   deleteRule: (id: string) => send<void>("DELETE", `/rules/${id}`),
 

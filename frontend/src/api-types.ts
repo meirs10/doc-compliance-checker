@@ -39,7 +39,7 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/api/rules/{rule_id}/refine": {
+    "/api/rules/refine": {
         parameters: {
             query?: never;
             header?: never;
@@ -49,10 +49,10 @@ export interface paths {
         get?: never;
         put?: never;
         /**
-         * Refine Rule
-         * @description Draft a new guide. The rule needs approval again afterwards.
+         * Refine Rules
+         * @description Suggest a clearer wording for all rules that have none yet, in one LLM call.
          */
-        post: operations["refine_rule_api_rules__rule_id__refine_post"];
+        post: operations["refine_rules_api_rules_refine_post"];
         delete?: never;
         options?: never;
         head?: never;
@@ -374,17 +374,11 @@ export interface components {
         };
         /**
          * RuleGuide
-         * @description How to apply a rule. Drafted by the smart LLM, approved by the user, and
-         *     then given to both the small and the smart LLM.
+         * @description The rule as the user approved it, given to both the small and the smart LLM.
          */
         RuleGuide: {
             /** Interpretation */
             interpretation: string;
-            /**
-             * Scope
-             * @enum {string}
-             */
-            scope: "passage" | "document";
             /** Counts */
             counts: string[];
             /** Does Not Count */
@@ -521,13 +515,11 @@ export interface operations {
             };
         };
     };
-    refine_rule_api_rules__rule_id__refine_post: {
+    refine_rules_api_rules_refine_post: {
         parameters: {
             query?: never;
             header?: never;
-            path: {
-                rule_id: string;
-            };
+            path?: never;
             cookie?: never;
         };
         requestBody?: never;
@@ -538,16 +530,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["Rule"];
-                };
-            };
-            /** @description Validation Error */
-            422: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["HTTPValidationError"];
+                    "application/json": components["schemas"]["Rule"][];
                 };
             };
         };

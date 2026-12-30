@@ -1,7 +1,15 @@
 import pytest
 from pydantic import ValidationError
 
-from app.contracts import Finding, FindingStatus, Rule, RuleResult
+from app.contracts import (
+    Finding,
+    FindingStatus,
+    ImageReading,
+    OcrLine,
+    Rule,
+    RuleResult,
+    VisionReading,
+)
 
 
 def finding(status: FindingStatus) -> Finding:
@@ -43,3 +51,36 @@ def test_quote_finding_needs_a_location():
 def test_rule_cannot_be_approved_without_a_guide():
     with pytest.raises(ValidationError):
         Rule(text="No performance figures", approved=True)
+
+
+LINE = OcrLine(text="50 km", confidence=0.99, low_confidence=False)
+VISION = VisionReading(transcription="50 km", description="A label", unreadable=[])
+
+
+@pytest.mark.parametrize(
+    ("ocr", "vision", "status"),
+    [
+        ([LINE], VISION, "checked"),
+        ([], VISION, "checked"),
+        ([LINE], None, "partly_checked"),
+        (None, VISION, "partly_checked"),
+        (None, None, "not_checked"),
+    ],
+)
+def test_image_status_follows_from_the_readers(ocr, vision, status):
+    reading = ImageReading(ocr=ocr, vision=vision)
+    assert reading.status == status
+    assert ImageReading.model_validate_json(reading.model_dump_json()).status == status
+
+
+def test_a_problem_keeps_a_picture_from_counting_as_checked():
+    reading = ImageReading(ocr=[LINE], vision=VISION, problems=["Only the first page was read."])
+    assert reading.status == "partly_checked"
+
+
+def test_quote_found_only_in_a_description_cannot_be_confirmed():
+    fields = {"rule_id": "r", "kind": "quote", "explanation": "x", "block_id": "b", "quote": "q"}
+    with pytest.raises(ValidationError):
+        Finding(**fields, status="confirmed", quote_sources=["vision_description"])
+    Finding(**fields, status="needs_review", quote_sources=["vision_description"])
+    Finding(**fields, status="confirmed", quote_sources=["ocr", "vision_description"])

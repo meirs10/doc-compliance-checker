@@ -6,7 +6,7 @@ import pytest
 
 from app import runner
 from app.config import REPO_ROOT
-from app.contracts import CheckRun, Judgment
+from app.contracts import CheckRun, ImageAsset, ImageReading, Judgment, ParsedDocument, RuleResult
 from app.main import create_app
 from app.storage import Storage
 
@@ -91,6 +91,26 @@ def test_rule_left_out_by_the_judge_shows_as_not_checked(client, docx_bytes, mon
     add_approved_rule(client)
     run = wait_until_finished(client, upload(client, docx_bytes).json()["id"])
     assert run["judgment"]["results"][0]["outcome"] == "not_checked"
+
+
+def test_no_rule_passes_when_a_picture_could_not_be_read(client, docx_bytes, monkeypatch):
+    async def extract(_source, _images_dir, document_id, filename, _rules, _llm):
+        image = ImageAsset(id="i1", filename="i1.emf", media_type="x", reading=ImageReading())
+        return ParsedDocument(
+            id=document_id, filename=filename, blocks=[], images=[image], token_count=0
+        )
+
+    async def nothing_found(_document, rules, *_args):
+        results = [RuleResult.from_findings(rule.id, []) for rule in rules]
+        return Judgment(path="direct", results=results)
+
+    monkeypatch.setattr(runner.documents, "extract_document", extract)
+    monkeypatch.setattr(runner.judging, "judge_document", nothing_found)
+    add_approved_rule(client)
+    run = wait_until_finished(client, upload(client, docx_bytes).json()["id"])
+    result = run["judgment"]["results"][0]
+    assert result["outcome"] == "not_checked"
+    assert "could not be read" in result["not_checked_reason"]
 
 
 @pytest.mark.parametrize(

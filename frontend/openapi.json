@@ -640,6 +640,38 @@
         "title": "CheckRun",
         "description": "One document checked against a snapshot of the approved rules."
       },
+      "Disagreement": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "number",
+              "word"
+            ],
+            "title": "Kind"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "found_by": {
+            "type": "string",
+            "enum": [
+              "ocr",
+              "vision"
+            ],
+            "title": "Found By"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "text",
+          "found_by"
+        ],
+        "title": "Disagreement",
+        "description": "A number or word that only one of the two readers found."
+      },
       "ExtractionWarning": {
         "properties": {
           "message": {
@@ -715,6 +747,19 @@
               }
             ],
             "title": "Quote"
+          },
+          "quote_sources": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "ocr",
+                "vision_transcription",
+                "vision_description"
+              ]
+            },
+            "type": "array",
+            "title": "Quote Sources",
+            "default": []
           }
         },
         "type": "object",
@@ -725,7 +770,8 @@
           "status",
           "explanation",
           "block_id",
-          "quote"
+          "quote",
+          "quote_sources"
         ],
         "title": "Finding",
         "description": "One violation. `quote` findings point at text; `missing` findings report\nsomething the document should contain but does not."
@@ -756,15 +802,84 @@
           "media_type": {
             "type": "string",
             "title": "Media Type"
+          },
+          "reading": {
+            "$ref": "#/components/schemas/ImageReading"
           }
         },
         "type": "object",
         "required": [
           "id",
           "filename",
-          "media_type"
+          "media_type",
+          "reading"
         ],
         "title": "ImageAsset"
+      },
+      "ImageReading": {
+        "properties": {
+          "ocr": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/OcrLine"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ocr"
+          },
+          "vision": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/VisionReading"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "disagreements": {
+            "items": {
+              "$ref": "#/components/schemas/Disagreement"
+            },
+            "type": "array",
+            "title": "Disagreements",
+            "default": []
+          },
+          "problems": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Problems",
+            "default": []
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "checked",
+              "partly_checked",
+              "not_checked"
+            ],
+            "title": "Status",
+            "description": "Worked out from the readers, so it cannot claim more than was read.",
+            "readOnly": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "ocr",
+          "vision",
+          "disagreements",
+          "problems",
+          "status"
+        ],
+        "title": "ImageReading",
+        "description": "What two independent readers found in one picture, kept apart."
       },
       "Judgment": {
         "properties": {
@@ -802,6 +917,29 @@
           "candidate_count"
         ],
         "title": "Judgment"
+      },
+      "OcrLine": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "confidence": {
+            "type": "number",
+            "title": "Confidence"
+          },
+          "low_confidence": {
+            "type": "boolean",
+            "title": "Low Confidence"
+          }
+        },
+        "type": "object",
+        "required": [
+          "text",
+          "confidence",
+          "low_confidence"
+        ],
+        "title": "OcrLine"
       },
       "ParsedDocument": {
         "properties": {
@@ -1083,6 +1221,33 @@
           "type"
         ],
         "title": "ValidationError"
+      },
+      "VisionReading": {
+        "properties": {
+          "transcription": {
+            "type": "string",
+            "title": "Transcription"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "unreadable": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Unreadable"
+          }
+        },
+        "type": "object",
+        "required": [
+          "transcription",
+          "description",
+          "unreadable"
+        ],
+        "title": "VisionReading",
+        "description": "The vision model's answer. It never sees the OCR result."
       }
     }
   }

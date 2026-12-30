@@ -258,6 +258,24 @@ export interface components {
             created_at: string;
         };
         /**
+         * Disagreement
+         * @description A number or word that only one of the two readers found.
+         */
+        Disagreement: {
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "number" | "word";
+            /** Text */
+            text: string;
+            /**
+             * Found By
+             * @enum {string}
+             */
+            found_by: "ocr" | "vision";
+        };
+        /**
          * ExtractionWarning
          * @description Something in the file that could not be read, so it was not checked.
          */
@@ -296,6 +314,11 @@ export interface components {
             block_id: string | null;
             /** Quote */
             quote: string | null;
+            /**
+             * Quote Sources
+             * @default []
+             */
+            quote_sources: ("ocr" | "vision_transcription" | "vision_description")[];
         };
         /** HTTPValidationError */
         HTTPValidationError: {
@@ -310,6 +333,32 @@ export interface components {
             filename: string;
             /** Media Type */
             media_type: string;
+            reading: components["schemas"]["ImageReading"];
+        };
+        /**
+         * ImageReading
+         * @description What two independent readers found in one picture, kept apart.
+         */
+        ImageReading: {
+            /** Ocr */
+            ocr: components["schemas"]["OcrLine"][] | null;
+            vision: components["schemas"]["VisionReading"] | null;
+            /**
+             * Disagreements
+             * @default []
+             */
+            disagreements: components["schemas"]["Disagreement"][];
+            /**
+             * Problems
+             * @default []
+             */
+            problems: string[];
+            /**
+             * Status
+             * @description Worked out from the readers, so it cannot claim more than was read.
+             * @enum {string}
+             */
+            readonly status: "checked" | "partly_checked" | "not_checked";
         };
         /** Judgment */
         Judgment: {
@@ -322,6 +371,15 @@ export interface components {
             results: components["schemas"]["RuleResult"][];
             /** Candidate Count */
             candidate_count: number | null;
+        };
+        /** OcrLine */
+        OcrLine: {
+            /** Text */
+            text: string;
+            /** Confidence */
+            confidence: number;
+            /** Low Confidence */
+            low_confidence: boolean;
         };
         /** ParsedDocument */
         ParsedDocument: {
@@ -438,6 +496,18 @@ export interface components {
             input?: unknown;
             /** Context */
             ctx?: Record<string, never>;
+        };
+        /**
+         * VisionReading
+         * @description The vision model's answer. It never sees the OCR result.
+         */
+        VisionReading: {
+            /** Transcription */
+            transcription: string;
+            /** Description */
+            description: string;
+            /** Unreadable */
+            unreadable: string[];
         };
     };
     responses: never;

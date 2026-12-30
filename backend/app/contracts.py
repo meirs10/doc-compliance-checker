@@ -9,7 +9,7 @@ from datetime import UTC, datetime
 from typing import Literal, Self
 from uuid import uuid4
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, computed_field, model_validator
 
 
 def new_id() -> str:
@@ -91,7 +91,57 @@ class Block(Contract):
     section_path: list[str] = []
     """Headings above this block, outermost first."""
     image_id: str | None = None
-    """Set when the text was read from a picture, so it may contain errors."""
+    """Set when the text was read from a picture, so it may contain errors. A
+    picture used in several places has one block per place, all with its ID."""
+
+
+class OcrLine(Contract):
+    text: str
+    confidence: float
+    low_confidence: bool
+
+
+class VisionReading(Contract):
+    """The vision model's answer. It never sees the OCR result."""
+
+    transcription: str
+    """Text copied from the picture."""
+    description: str
+    """What the picture shows, in the model's own words. Not document text."""
+    unreadable: list[str]
+
+
+class Disagreement(Contract):
+    """A number or word that only one of the two readers found."""
+
+    kind: Literal["number", "word"]
+    text: str
+    found_by: Literal["ocr", "vision"]
+
+
+ImageStatus = Literal["checked", "partly_checked", "not_checked"]
+
+
+class ImageReading(Contract):
+    """What two independent readers found in one picture, kept apart."""
+
+    ocr: list[OcrLine] | None = None
+    """None if OCR failed. An empty list means it ran and found no text."""
+    vision: VisionReading | None = None
+    """None if the vision model failed."""
+    disagreements: list[Disagreement] = []
+    problems: list[str] = []
+    """Anything that kept part of the picture from being read, such as a failed reader."""
+
+    @computed_field
+    @property
+    def status(self) -> ImageStatus:
+        """Worked out from the readers, so it cannot claim more than was read."""
+        if self.ocr is None and self.vision is None:
+            return "not_checked"
+        if self.ocr is None or self.vision is None or self.problems:
+            return "partly_checked"
+        return "checked"
 
 
 class ImageAsset(Contract):
@@ -99,6 +149,7 @@ class ImageAsset(Contract):
     filename: str
     """File name inside the document's images folder."""
     media_type: str
+    reading: ImageReading
 
 
 class ExtractionWarning(Contract):
@@ -123,6 +174,7 @@ class ParsedDocument(Contract):
 FindingStatus = Literal["confirmed", "needs_review", "dismissed"]
 Outcome = Literal["violated", "needs_review", "passed", "not_checked"]
 CheckPath = Literal["direct", "chunked"]
+QuoteSource = Literal["ocr", "vision_transcription", "vision_description"]
 
 
 class Finding(Contract):
@@ -136,11 +188,20 @@ class Finding(Contract):
     explanation: str
     block_id: str | None = None
     quote: str | None = None
+    quote_sources: list[QuoteSource] = []
+    """For a quote from a picture: every reader whose output contains it. A match
+    in the description alone is not document text, so it cannot be confirmed."""
 
     @model_validator(mode="after")
     def quote_finding_has_location(self) -> Self:
         if self.kind == "quote" and not (self.block_id and self.quote):
             raise ValueError("a quote finding needs a block_id and a quote")
+        return self
+
+    @model_validator(mode="after")
+    def description_alone_is_not_proof(self) -> Self:
+        if self.status == "confirmed" and self.quote_sources == ["vision_description"]:
+            raise ValueError("a quote found only in a picture's description needs review")
         return self
 
 

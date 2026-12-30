@@ -5,7 +5,7 @@ PLACEHOLDER. Brief: docs/sessions/2-documents.md
 
 from pathlib import Path
 
-from app.contracts import Block, ExtractionWarning, ParsedDocument
+from app.contracts import Block, ExtractionWarning, ParsedDocument, Rule
 from app.llm import LLMClient
 from app.tokens import estimate_tokens
 
@@ -13,7 +13,12 @@ IS_PLACEHOLDER = True
 
 
 async def extract_document(
-    source: Path, images_dir: Path, document_id: str, filename: str, llm: LLMClient
+    source: Path,
+    images_dir: Path,
+    document_id: str,
+    filename: str,
+    rules: list[Rule],
+    llm: LLMClient,
 ) -> ParsedDocument:
     """Turn a DOCX file into ordered blocks.
 

@@ -119,7 +119,7 @@ ai-transcripts/   Exported AI conversations
 
 ```python
 rules.refine_rule(text, llm) -> RuleGuide
-documents.extract_document(source, images_dir, document_id, filename, llm) -> ParsedDocument
+documents.extract_document(source, images_dir, document_id, filename, rules, llm) -> ParsedDocument
 judging.judge_document(document, rules, images_dir, llm, settings, on_progress) -> Judgment
 ```
 

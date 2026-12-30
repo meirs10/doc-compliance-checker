@@ -1,0 +1,10 @@
+# Send only what the image needs, so .env and data/ can never end up in it.
+*
+!backend/pyproject.toml
+!backend/uv.lock
+!backend/app
+!frontend
+frontend/node_modules
+frontend/dist
+**/__pycache__
+**/.env*

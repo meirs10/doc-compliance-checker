@@ -63,9 +63,21 @@ The reasoning behind these choices is in [docs/decisions.md](docs/decisions.md).
 
 ## Run it
 
-Needs [uv](https://docs.astral.sh/uv/) and Node.js 22 or newer.
+Needs only [Docker](https://docs.docker.com/get-started/get-docker/). On Windows and Mac, start Docker Desktop first.
 
-1. Copy `.env.example` to `.env` and set `OPENROUTER_API_KEY`. The placeholders work without a key.
+1. Copy `.env.example` to `.env` and set `OPENROUTER_API_KEY`.
+2. Start the app from the repo root, then open http://localhost:8000:
+   ```
+   docker compose up --build
+   ```
+
+Press Ctrl+C to stop. After changing `.env` or the code, run the same command again. Rules and past checks are kept in a Docker volume; `docker compose down --volumes` deletes them.
+
+### Without Docker
+
+For development. Needs [uv](https://docs.astral.sh/uv/) and Node.js 22 or newer. Data is kept in `data/`, separate from Docker's.
+
+1. Create `.env` as above.
 2. Build the UI:
    ```
    cd frontend

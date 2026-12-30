@@ -13,6 +13,7 @@
 | `needs_review` as a fourth outcome | An uncertain finding should be visible, not counted as a violation or hidden. | Only violated, passed and not checked. |
 | No special handling when a document produces very many candidates | It may never happen. `Judgment.candidate_count` records the number so the evaluation can show it. | Sending the whole section once most of it is flagged. |
 | OpenRouter as the provider | One key gives access to several model vendors, so a model can be swapped in `.env`, for example if one refuses military text. | Calling one vendor directly. |
+| One Docker container for the UI and the API | The API already serves the built UI, so one command starts everything and the reviewer needs only Docker. It runs as a non-root user and is reachable only from the same computer, because the app has no login. | Separate containers for the UI and the API; installing Python and Node by hand. |
 | One `contracts.py` for all components | Components can be built separately and still fit together. Frontend types are generated from it. | Separate types per component. |
 | SQLite with JSON records | No server to install, and the records are the same objects the code uses. | PostgreSQL; plain files. |
 | Polling once a second for progress | Simple to build and explain. | Server-sent events. |

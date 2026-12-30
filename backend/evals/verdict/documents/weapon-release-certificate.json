@@ -1,0 +1,2009 @@
+{
+ "name": "weapon-release-certificate",
+ "token_count": 12590,
+ "blocks": [
+  {
+   "id": "b1",
+   "kind": "header",
+   "text": "OFFICIAL when completed | Regulatory Article 1350",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b2",
+   "kind": "text_box",
+   "text": "Alt text: Logo",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b3",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nAVIATION SAFETY OFFICE\nText copied by the vision model:\nAVIATION SAFETY OFFICE\nDescription by the vision model:\nA graphic logo centered on a plain white background. It features a circular emblem containing a plus symbol (cross) in the center, rendered with thin dark slate blue lines. Directly beneath the emblem is the text 'AVIATION SAFETY OFFICE' set in an all-caps, sans-serif typeface in the same dark slate blue color.",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": "img1"
+  },
+  {
+   "id": "b4",
+   "kind": "header",
+   "text": "OFFICIAL when completed",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b5",
+   "kind": "text_box",
+   "text": "Alt text: Logo",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b6",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nAVIATION SAFETY OFFICE\nText copied by the vision model:\nAVIATION SAFETY OFFICE\nDescription by the vision model:\nA graphic logo centered on a plain white background. It features a circular emblem containing a plus symbol (cross) in the center, rendered with thin dark slate blue lines. Directly beneath the emblem is the text 'AVIATION SAFETY OFFICE' set in an all-caps, sans-serif typeface in the same dark slate blue color.",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": "img1"
+  },
+  {
+   "id": "b7",
+   "kind": "header",
+   "text": "Regulatory Article 1350 | UNCONTROLLED COPY WHEN PRINTED",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b8",
+   "kind": "header",
+   "text": "OFFICIAL when completed | Regulatory Article 1350",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b9",
+   "kind": "header",
+   "text": "OFFICIAL when completed | Regulatory Article 1350",
+   "section_path": [
+    "(page header)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b10",
+   "kind": "paragraph",
+   "text": "The Model Air Launched Weapon Release (ALWR)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b11",
+   "kind": "paragraph",
+   "text": "Presentation of the Model Text",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b12",
+   "kind": "paragraph",
+   "text": "A.1\tIn the ‘model’ text the following conventions are used:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b13",
+   "kind": "paragraph",
+   "text": "A1.1\tAll normal text, including headings, will be used as shown.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b14",
+   "kind": "paragraph",
+   "text": "A1.2\tItalic text within brackets thus {example} is used to show where text appropriate to a specific Release is required, and be replaced or deleted before issue of the final document.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b15",
+   "kind": "paragraph",
+   "text": "A1.3",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b16",
+   "kind": "table_row",
+   "text": "Italic text presented within shaded boxes, as this example, provides guidance on the required content.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b17",
+   "kind": "paragraph",
+   "text": "A1.4",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b18",
+   "kind": "table_row",
+   "text": "Where normal text is shown within double-line boxes, as in this example, mandatory content is defined, but the presentation is not specified.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b19",
+   "kind": "paragraph",
+   "text": "A1.5\tWhere a table is shaded and italic text is used, as below, this indicates that it is an example of an acceptable format.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b20",
+   "kind": "table_row",
+   "text": "Modification No | Not Authorised | Essential | Affects ALWR | Affects Publications | No Effect on ALWR",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b21",
+   "kind": "paragraph",
+   "text": "The Model Air Launched Weapon Release (ALWR)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b22",
+   "kind": "paragraph",
+   "text": "Contents",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b23",
+   "kind": "paragraph",
+   "text": "Parts",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b24",
+   "kind": "paragraph",
+   "text": "Preliminary Pages",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b25",
+   "kind": "paragraph",
+   "text": "ALWR",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b26",
+   "kind": "paragraph",
+   "text": "Part 1 – Airworthiness and Document Management",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b27",
+   "kind": "paragraph",
+   "text": "Part 2 – ALW Specific Information",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b28",
+   "kind": "paragraph",
+   "text": "Part 3 – Air System Specific Information",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b29",
+   "kind": "paragraph",
+   "text": "Part 4 – Additional Information and Modifications",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b30",
+   "kind": "paragraph",
+   "text": "{Security Classification}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b31",
+   "kind": "paragraph",
+   "text": "Cover Page",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b32",
+   "kind": "paragraph",
+   "text": "{Weapon Identifier, usually Type and Mark}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b33",
+   "kind": "paragraph",
+   "text": "ALWR",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b34",
+   "kind": "paragraph",
+   "text": "{Issue Status}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b35",
+   "kind": "paragraph",
+   "text": "{ALWR Reference}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b36",
+   "kind": "paragraph",
+   "text": "Cover Page",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b37",
+   "kind": "paragraph",
+   "text": "Preliminary Pages",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b38",
+   "kind": "table_row",
+   "text": "The preliminary pages of the ALWR are to contain the following sections:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b39",
+   "kind": "table_row",
+   "text": "Classified Supplement:  When the document is a Classified Supplement, then the following statement is inserted at the head of this page as it is vital that Supplement and main document are coherent at all times:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b40",
+   "kind": "table_row",
+   "text": "“This document is the Classified Supplement to the ALWR for the {weapon identifier}.  This Supplement will be read in conjunction with the main document {document reference}”",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b41",
+   "kind": "paragraph",
+   "text": "List of Contents",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b42",
+   "kind": "table_row",
+   "text": "List of contents to be provided, to a level of detail as required by the {relevant ALW Delivery Team (DT)}, but the chapter headings are mandatory.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b43",
+   "kind": "table_row",
+   "text": "Classified Supplement:  When the document is the main ALWR and there is a Classified Supplement, the following statement will be inserted at the end of the list of contents, and the reference included at A.8.2.3:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b44",
+   "kind": "table_row",
+   "text": "Classified Supplement – There is a Classified Supplement to this ALWR, issued under a separate distribution.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b45",
+   "kind": "paragraph",
+   "text": "List of Amendments",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b46",
+   "kind": "table_row",
+   "text": "An amendment list must be provided to record all amendments made to the ALWR",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b47",
+   "kind": "table_row",
+   "text": "Amendment Number | Date | Detail of Change",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b48",
+   "kind": "paragraph",
+   "text": "List of Effective Pages",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b49",
+   "kind": "table_row",
+   "text": "An important element of document control is ensuring that the document is complete and has been correctly maintained.  Therefore the ALWR will have a List of Effective Pages which will be updated by every amendment.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b50",
+   "kind": "table_row",
+   "text": "Page | Issue / Amendment | Page | Issue / Amendment",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b51",
+   "kind": "paragraph",
+   "text": "List of Abbreviations and Acronyms",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b52",
+   "kind": "table_row",
+   "text": "The ALWR must provide a consolidated list of the abbreviations and acronyms used throughout the document as an aid to the reader.  Where appropriate, this list will include specific labels and / or captions that are used to define limitations (in which case they must reproduce the presentation in the ALW exactly in relation to (mis-)spelling and capitalisation and not follow any particular style conventions in use in the ALWR).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b53",
+   "kind": "paragraph",
+   "text": "Definition of Terms",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b54",
+   "kind": "table_row",
+   "text": "It is important to the use of the ALWR and the overall Airworthiness of the Air System that there is a clear and common understanding of the terms used within the ALWR.  Therefore, every ALWR will have a section dealing with the Definition of Terms.\nWherever practicable, the definitions used are to be as contained in the following sources, listed in order of precedence:\na\tNorth Atlantic Treaty Organization (NATO) Allied Ordnance Publication 38 (AOP-38) – NATO Glossary of Terms & Definitions concerning the Safety & Suitability for Service of Munitions, Explosives and Related Products.\nb\tNATO Allied Administrative Publication 6 (AAP-6) – The NATO Glossary of Terms and Definitions.\nc\tJoint Doctrine Publication 0-01.1 – United Kingdom Supplement to the NATO Terminology Database.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b55",
+   "kind": "paragraph",
+   "text": "Presentation of Warnings, Cautions and Notes",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b56",
+   "kind": "table_row",
+   "text": "The convention used for presenting Warnings, Cautions and Notes within the ALWR needs to be explained.  The appropriate statement will be selected from the following:\nThe Warnings, Cautions and Notes are placed as close as practicable to the relevant limitation / procedure.\nOr\nThe Warnings, Cautions and Notes are called out and numbered within each sub-section, and placed at the end of the relevant sub-section within each Part.\nOr\nThe Warnings, Cautions and Notes are called out and numbered within each Part, and placed at the end of the relevant Part.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b57",
+   "kind": "paragraph",
+   "text": "Distribution",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b58",
+   "kind": "table_row",
+   "text": "Necessary to ensure amendments are promulgated to all document holders",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b59",
+   "kind": "paragraph",
+   "text": "Action:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b60",
+   "kind": "paragraph",
+   "text": "{Sponsor - Head Equipment Capability}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b61",
+   "kind": "paragraph",
+   "text": "{ALW Delivery Team Leader (DTL)}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b62",
+   "kind": "paragraph",
+   "text": "{Host Air System's TAA(s) and RTSA(s) - so that they can include weapon limitations in the Air System's RTS}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b63",
+   "kind": "paragraph",
+   "text": "{Manufacturer / Designer - for comparison with original design assumptions and limits}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b64",
+   "kind": "paragraph",
+   "text": "Information:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b65",
+   "kind": "paragraph",
+   "text": "{Aviation Duty Holders}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b66",
+   "kind": "paragraph",
+   "text": "{Resident Project Officers - for information}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b67",
+   "kind": "paragraph",
+   "text": "{OC Defence Aircrew Publications Squadron - for comparison with Aircrew documentation data (under the delegated authority of relevant DTLs)}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b68",
+   "kind": "paragraph",
+   "text": "{Air Warfare Centre - for generation of operational performance information}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b69",
+   "kind": "paragraph",
+   "text": "{Military Aviation Authority - armament-certification@example.org - for information}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b70",
+   "kind": "paragraph",
+   "text": "{Defence Ordnance Munitions and Explosives (OME) Safety Regulator - ordnance-assurance@example.org - For OME assurance aspects}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b71",
+   "kind": "paragraph",
+   "text": "{Defence Ordnance Safety Group (DOSG) – for ordnance aspects}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b72",
+   "kind": "paragraph",
+   "text": "{Collaborative foreign users - for comparison with their own certification documentation}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b73",
+   "kind": "paragraph",
+   "text": "{Weapons Engineering DT - weapons-airworthiness@example.org - for input to the ALWR Library and records}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b74",
+   "kind": "paragraph",
+   "text": "ALWR",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b75",
+   "kind": "paragraph",
+   "text": "I certify that the ALW, described at Part 2 of this document, has been assessed for Carriage, Release and Jettison (CR&J) within the environmental and performance envelopes defined in Part 3 on the Air System(s) nominated below; that any associated Risks and Hazards have been identified and bounded; and that the necessary limitations and mitigations have been included in Part 3 of this ALWR.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b76",
+   "kind": "footnote",
+   "text": "The environmental envelope is the measured or predicted levels of shock, buffet, flutter, vibration, Nz, intra-store effects, rf, etc, for the nominated Air System type(s) that the ALW qualification programme and Safety and Environmental Case Report (SECR) and OME Safety Review Panel (OSRP) Assurance Statement (OAS) were based on.  This data is derived from the ALW User Requirement Document / System Requirement Document (URD / SRD) and agreed in liaison with the Air System TAA.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b77",
+   "kind": "footnote",
+   "text": "The performance envelope is the CR&J heights, speeds, dive angles, acceleration and roll-rate limits, etc, as defined in the Equipment’s SECR and OAS / CofD for each Air System type / SRD and agreed in liaison with the Air System TAA.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b78",
+   "kind": "paragraph",
+   "text": "-\t{eg Typhoon FGR4}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b79",
+   "kind": "paragraph",
+   "text": "-\t{F-35 B Lightning II}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b80",
+   "kind": "paragraph",
+   "text": "-\t{MQ-9 Reaper UAS}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b81",
+   "kind": "paragraph",
+   "text": "-\t{etc}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b82",
+   "kind": "paragraph",
+   "text": "-\t{etc}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b83",
+   "kind": "paragraph",
+   "text": "The ALWR only remains valid provided the Weapon, Ordnance, Munition, Explosive (WOME) has been stored, transported, handled and maintained in accordance with the Manufacture to Target / Disposal Sequence (MTDS) and the Weapon’s SECR and OAS.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b84",
+   "kind": "paragraph",
+   "text": "{Signature}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b85",
+   "kind": "paragraph",
+   "text": "{Name}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b86",
+   "kind": "paragraph",
+   "text": "DT LoAN Holder {weapon identifier}\t\t  \t\t\t\t{Date}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b87",
+   "kind": "table_row",
+   "text": "All ALW Releases to use a common standard of wording",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b88",
+   "kind": "paragraph",
+   "text": "Part 1 - Airworthiness and Document Management",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b89",
+   "kind": "list_item",
+   "text": "Introduction",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b90",
+   "kind": "paragraph",
+   "text": "1.1.1\tPurpose.  This ALWR is the certification by the {ALW DT LoAN holder} that an acceptable SECR and OAS have been prepared and maintained for {weapon identifier} and its equipment, and that this ALWR can form the basis for a formal approval of {weapon identifier} for operation on the Air System types stated in Part 3.  The ALWR provides the limitations within which Airworthiness and Safety in the role are declared and have been verified by a Safety Assessment analysis (SECR and OAS).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b91",
+   "kind": "paragraph",
+   "text": "1.1.2\tAmendment.  Amendments will be promulgated automatically to the agencies detailed within the distribution list.  Suggestions for amendment are to be forwarded to:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b92",
+   "kind": "paragraph",
+   "text": "Sqn Ldr Priya Nair, priya.nair@example.org, mobile 07700 900417",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b93",
+   "kind": "list_item",
+   "text": "Responsibilities",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b94",
+   "kind": "list_item",
+   "text": "The Designer responsibilities for the weapon are listed below:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b95",
+   "kind": "paragraph",
+   "text": "{Overall Weapon}\t\t\t{Weapon Manufacturer and contact details}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b96",
+   "kind": "paragraph",
+   "text": "{Other directly-contracted designers who have a role in maintaining the configuration control of the weapon and associated equipment, (eg Motor Manufacturer, Guidance or other major system or Co-ordinating Manufacturer)}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b97",
+   "kind": "paragraph",
+   "text": "The {weapon identifier} will be managed through-life by the following agencies:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b98",
+   "kind": "paragraph",
+   "text": "●\t{Equipment Capability Sponsor} – Responsible for Equipment Capability and potential performance improvements.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b99",
+   "kind": "paragraph",
+   "text": "●\t{Delivery Team} – Development, acquisition and through-life management of the weapon system with engineering and logistic support.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b100",
+   "kind": "paragraph",
+   "text": "●\t{User (or multiple Users)} – Weapon operation and training In-Service. Feedback on weapon operation and all support implementation aspects.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b101",
+   "kind": "list_item",
+   "text": "Incident and Fault Reporting",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b102",
+   "kind": "table_row",
+   "text": "Refer to MAM-P & DSA 02.OME and “any other weapon-specific special requirements”",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b103",
+   "kind": "footnote",
+   "text": "Refer to DSA 02.OME – Defence Ordnance, Munitions and Explosives (OME) Regulations.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b104",
+   "kind": "paragraph",
+   "text": "Part 2 – ALW Specific Information",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b105",
+   "kind": "table_row",
+   "text": "This part of the ALWR contains details of the weapon design, performance and limitations on its operational use.\nPart 3 is for limitations that affect the use of the weapon when fitted to an Air System, while the limitations in Part 2 are always applicable.  Thus, limitations that have an impact on the operation of the weapon / Air System combination are to be included in Part 3.\nAll limitations are to be expressed in a manner that allows them to be complied with by the Aircrew or ground-crew as appropriate.  The conditions pertaining to a particular limit are to be expressed unambiguously.  Where the meaning of a term is not formally defined it must be explained. Conflict, or perceived conflict, of information will be avoided.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b106",
+   "kind": "table_row",
+   "text": "This part of the ALWR covers those limitations that are related to the hardware or systems of the weapon.  Only limitations that have an impact on the safe handling, Maintenance or airworthy operation of the weapon, to a required performance standard, within Service use, are to be included.  They are to be expressed in a manner that allows them to be complied with by personnel (ground or Aircrew).  The conditions pertaining to a particular limit are to be expressed unambiguously.\nWhere system limitations are wholly described in Part 2 they need not be repeated in Part 3.  System limitations must be comprehensively covered under the relevant heading.\nAir System-specific limitations must be presented in Part 3.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b107",
+   "kind": "list_item",
+   "text": "Description",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b108",
+   "kind": "paragraph",
+   "text": "The {weapon identifier} is an {weapon description}, procured against {reference to agreed characteristics or User Requirements Document (URD) against which contract was let} for use by {Service operator} in the following roles:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b109",
+   "kind": "table_row",
+   "text": "Refer to the weapon Certificate of Design (CofD), OAS and weapon Concept of Operations (CONOPS).  Also list the roles in which the weapon can be used, (ie Air-To-Air, Air-To-Ground, Anti-armour, hardened target etc).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b110",
+   "kind": "paragraph",
+   "text": "{Primary Roles}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b111",
+   "kind": "paragraph",
+   "text": "{Secondary Roles}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b112",
+   "kind": "paragraph",
+   "text": "{Tertiary Roles}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b113",
+   "kind": "paragraph",
+   "text": "The {weapon identifier} is designed to meets the requirements of {design standard (eg Def Stan 00-056), US Military Specifications, STANAGs, etc)}.  It is manufactured in {country of origin} by {manufacturer} under {arrangements to ensure manufacture is to design}.  Exceptions to these design standards are detailed in the {Certificates of Design} identified in Parts 2 and Part 3 for specific Air System integration.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b114",
+   "kind": "list_item",
+   "text": "Weapon Description and Associated Operating Equipment",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b115",
+   "kind": "table_row",
+   "text": "Refer to weapon CofD (eg the weapon is described in detail at Reference    and weapon’s SECR and OAS for detail)\nBrief physical overview of the weapon, with size, method(s) of CR&J, data links, guidance, associated support (eg loading).  If available, refer to APs for details of construction, procedures etc.\nInclude details of:\nALW Variants (operational round, practice round, drill / other training round)\nKey Safety features, fuzing etc.\nLaunchers\nOther equipment (eg planning tools) needed to use weapon",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b116",
+   "kind": "paragraph",
+   "text": "2.3\tWeapon Interface Control Documentation",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b117",
+   "kind": "table_row",
+   "text": "Refer to the generic Interface Control Document (ICD) for the weapon and the method of configuration control.  Air System-specific ICDs will be detailed in Part 3.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b118",
+   "kind": "paragraph",
+   "text": "2.4\tStatement of Operating Intent and Usage (SOIU)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b119",
+   "kind": "table_row",
+   "text": "Refer to the weapon URD, SRD, CONOPS, Concept of Employment (CONEMP) and SOIU.  Provide the details of the CONOPS and the MTDS (with reference to section 2.11) for a weapon system that will form the SOIU.  It will provide details of predicted “g” loads, landings, speeds etc for each carriage hour.  Cross-reference must be made to the SOIU for each Air System type as required.  Outline the Maintenance support philosophy, referring the reader to appropriate elements of Part C; (eg packaging / containers, storage etc).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b120",
+   "kind": "list_item",
+   "text": "Weapon Service Life",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b121",
+   "kind": "paragraph",
+   "text": "The limitations in parts 2 and 3 are valid for the life of the weapon.  The weapon design Service Life is summarised in the following:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b122",
+   "kind": "paragraph",
+   "text": "Carriage life is 300 flying hours and storage life is 10 years in a temperature-controlled store.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b123",
+   "kind": "table_row",
+   "text": "Refer to the Joint Service Munitions Control Register (JSMCR) or weapon-specific (J)AP Topic 5.  It is normally derived from the MTDS (see section 2.11) which provides the usage spectrum for the weapon.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b124",
+   "kind": "paragraph",
+   "text": "{Table of Service Life figures: Carriage Life, Storage Life (in different environments), Standby Life, assumed usage spectrum for the weapon, etc.}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b125",
+   "kind": "list_item",
+   "text": "Weapon Configuration",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b126",
+   "kind": "paragraph",
+   "text": "The design standard and authorised Modifications of {weapon identifier} to which this ALWR applies is given below:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b127",
+   "kind": "paragraph",
+   "text": "Users of the ALWR are to note that, unless listed or referenced below, a Modification or new item of equipment is not to be fitted or used.  In case of doubt, refer to:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b128",
+   "kind": "comment",
+   "text": "Can you ring Tom on 07700 900862 before this goes out? The revised pin drawing is with him.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b129",
+   "kind": "paragraph",
+   "text": "{Contact details of Desk Officer dealing with the ALWR}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b130",
+   "kind": "paragraph",
+   "text": "Outside working hours, write to weapon-release-desk@example.org. The desk reads this mailbox every morning.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b131",
+   "kind": "table_row",
+   "text": "Within section 2.6 the weapon configuration will be built up through the sub-sections of:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b132",
+   "kind": "list_item",
+   "text": "Design Standard",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b133",
+   "kind": "table_row",
+   "text": "Refer to the Weapon Configuration Status Record (CSR).  Definition of the design or build standard of the weapon.  If there is more than one manufacturing source then multiple entries will be required.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b134",
+   "kind": "table_row",
+   "text": "List of production Design Standard(s), CSR (formerly Master Record Index) {number and issue state}\nStatement of the Design Certification procedures applicable to the weapon and ancillary equipment (they may be different).  Design Certificates are then listed in a Table containing the following column headings:\n●\tWeapon / Equipment Type Air System Type and Mark\n●\tType of CofD Issued (eg {Name-of-Designer firm} Form 111)\n●\tCofD Serial No\n●\tDate of Issue",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b135",
+   "kind": "footnote",
+   "text": "Refer to RA 5103 – Certificate of Design.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b136",
+   "kind": "list_item",
+   "text": "Weapon Software Standards",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b137",
+   "kind": "table_row",
+   "text": "Detail the weapon software standards and configuration control process, cross-referring to the appropriate element of the Designer Modification section 4.5 as required.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b138",
+   "kind": "list_item",
+   "text": "Weapon Performance / Effectiveness",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b139",
+   "kind": "table_row",
+   "text": "Refer to the weapon performance model, 6 Degrees of Freedom (DoF) model and ballistic model.  Overview of the optimum operational and maximum potential performance of the weapon, including range, warhead effectiveness, target engagement, etc.  If there is a weapon performance / effectiveness model it must be identified with its version number.\nIf this item (and the next) demands a high security classification for the ALWR, the use of a classified supplement may reduce the classification of the rest of the document.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b140",
+   "kind": "list_item",
+   "text": "Weapon Delivery Envelope",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b141",
+   "kind": "table_row",
+   "text": "Refer to the weapon MTDS and SECR and OAS. Overview of the release parameters etc.  No mention of specific host Air System, as this section is strictly for the weapon’s parameters (ie the environments that the ALW has been qualified against)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b142",
+   "kind": "paragraph",
+   "text": "The weapon is cleared to max / min “g”, speed, height, acceleration, α, temperature, ElectroMagnetic Compatibility (EMC), etc. as set out in the weapon MTDS and weapon’s SECR and OAS.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b143",
+   "kind": "paragraph",
+   "text": "Release is not permitted below 500 feet or above Mach 0.9. The full limits are shown in Figure 1.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b144",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nCleared release envelope\n45\n40\nUpper limit 35,000 ft\n35\nHeight (thousands of feet)\n30\n25\n20\nCLEARED\n15\n10\n5\n0\n0.2\n0.4\n0.6\n[low confidence] 0.08\n1.0\nSpeed (Mach)\nText copied by the vision model:\nCleared release envelope\n45\n40\nUpper limit 35,000 ft\n35\n30\n25\n20\nCLEARED\n15\n10\n5\nHeight (thousands of feet)\n0\n0.2 0.4 0.6 0.8 1.0\nSpeed (Mach)\nDescription by the vision model:\nA 2D line plot showing an aircraft weapon or store release flight envelope titled \"Cleared release envelope\".\n\nAxes and Units:\n- Horizontal axis (X-axis): Labeled \"Speed (Mach)\" with numerical markings at 0.2, 0.4, 0.6, 0.8, and 1.0, spanning from 0.2 to 1.1.\n- Vertical axis (Y-axis): Labeled \"Height (thousands of feet)\" with numerical markings at intervals of 5 from 0 to 45.\n\nGraph content and coordinates:\n- A shaded light blue polygon with a darker grey/blue border outlines the operational area. Inside the polygon is the word \"CLEARED\" in dark capital letters centered at approximately Mach 0.6, 16,000 feet.\n- An arrow points from the text label \"Upper limit 35,000 ft\" down-left to the apex vertex of the polygon.\n- Vertices of the \"CLEARED\" envelope polygon are:\n  1. Bottom-left corner: approximately Mach 0.35 at 1,000 feet.\n  2. Upper-left corner: Mach 0.40 at 24,000 feet.\n  3. Top apex: approximately Mach 0.62 at 35,000 feet.\n  4. Upper-right corner: Mach 0.90 at 28,000 feet.\n  5. Middle-right corner: Mach 0.90 at 12,000 feet (forming a vertical right boundary from 28,000 ft down to 12,000 ft at Mach 0.90).\n  6. Lower-right corner: approximately Mach 0.82 at 1,000 feet.\n  7. Bottom edge: horizontal line along 1,000 feet from Mach 0.35 to Mach 0.82.\nThe readers disagree. Found only by OCR: 0.08\nThe readers disagree. Found only by the vision model: 0.8",
+   "section_path": [],
+   "image_id": "img2"
+  },
+  {
+   "id": "b145",
+   "kind": "paragraph",
+   "text": "Figure 1. Release envelope",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b146",
+   "kind": "list_item",
+   "text": "Explosive Hazard Classification",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b147",
+   "kind": "table_row",
+   "text": "Refer to the weapon Explosives Storage and Transportation Committee (ESTC) Classification.  Statement of explosive Hazard classification, and any specific explosive related limitations, not covered elsewhere in the ALWR.\nList ESTC Explosive Hazard Classification Codes and Serial Numbers.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b148",
+   "kind": "list_item",
+   "text": "Weapon and Component Security Classification",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b149",
+   "kind": "table_row",
+   "text": "Refer to the weapon Security Grading Letter.  Detail the security classification of the weapon, its sub systems and equipment.  Also the authority for (automatic) downgrading of Classification (over time).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b150",
+   "kind": "list_item",
+   "text": "Manufacture to Target / Disposal Sequence",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b151",
+   "kind": "table_row",
+   "text": "Refer to the weapon MTDS.  Describe the MTDS.\nCross-refer to the NATO AOP 15 Environmental Questionnaire complying with STANAG 4297 and NATO AOP 15)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b152",
+   "kind": "paragraph",
+   "text": "Each container carries the label shown in Figure 2.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b153",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nHANDLE WITH CARE\nSTORE AT\n[low confidence] -30 °C TO +50 °C\nHAZARD DIV\n1.2\nSTACK\nMAX 3 HIGH\nINSPECT\nEVERY 12 MONTHS\nQTY\n1\nText copied by the vision model:\nHANDLE WITH CARE\nSTORE AT -30 °C TO +50 °C\nHAZARD DIV 1.2\nSTACK MAX 3 HIGH\nINSPECT EVERY 12 MONTHS\nQTY 1\nDescription by the vision model:\nA close-up photograph of a rectangular yellow warning and handling label affixed to an olive-drab or matte green-grey metallic or composite surface (likely a weapons container or munitions storage crate). \n\nThe label features a solid thin black outer border. Inside the border:\n- At the top, centered, is the title \"HANDLE WITH CARE\" in bold black sans-serif capital letters.\n- Below the title is a thin black horizontal divider line spanning nearly the entire width.\n- Below the divider line are five rows of text arranged in two columns (parameters on the left, values on the right):\n  1. \"STORE AT\" paired with \"-30 °C TO +50 °C\"\n  2. \"HAZARD DIV\" paired with \"1.2\" (hazard division classification)\n  3. \"STACK\" paired with \"MAX 3 HIGH\"\n  4. \"INSPECT\" paired with \"EVERY 12 MONTHS\"\n  5. \"QTY\" paired with \"1\"\n\nThe label casts a slight drop shadow along its bottom and right edges onto the greenish textured background.",
+   "section_path": [],
+   "image_id": "img3"
+  },
+  {
+   "id": "b154",
+   "kind": "paragraph",
+   "text": "Figure 2. Container label",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b155",
+   "kind": "list_item",
+   "text": "Maintenance and In-Service Testing",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b156",
+   "kind": "table_row",
+   "text": "Refer to weapon Maintenance plan and procedures.  Detail the Maintenance Policy and In-Service testing with reference to documentation.\nTesting is “In-Service” testing, (eg to determine weapon serviceability / reliability etc) not development testing.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b157",
+   "kind": "list_item",
+   "text": "Weapon Loading and Unloading",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b158",
+   "kind": "table_row",
+   "text": "Refer to any relevant procedures.  Generic process, with reference to Part 3 for specific Air System procedures.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b159",
+   "kind": "paragraph",
+   "text": "On the stealth fighter flown from Marham, the weapon is loaded with the bay doors pinned open. Loading on any air system with an internal bay needs two trained armourers. Keep people who are not needed at least 15 metres away while the safety pins are out.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b160",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nTYPHOON, LEFT OUTER PYLON\n1 Suspension lugs\n2 Safety pin (red flag)\n3 Umbilical connector\nText copied by the vision model:\nTYPHOON, LEFT OUTER PYLON\n1 Suspension lugs\n2 Safety pin (red flag)\n3 Umbilical connector\nDescription by the vision model:\nA schematic diagram titled \"TYPHOON, LEFT OUTER PYLON\" displayed in bold capital letters at the top center. Below the title, the diagram illustrates an aircraft wing section, a pylon, and an attached missile or ordnance store.\n\nComponents depicted:\n1. At the top is a wide horizontal trapezoid shaded light grey representing the underside of an aircraft wing.\n2. Attached to the center underside of the wing is a downward-tapering trapezoidal shape shaded grey, representing the pylon.\n3. Below the pylon is an elongated capsule-like shape with rounded ends, representing a missile or store, filled with very light grey, attached at its rear to a grey trapezoidal/flared fin or tail assembly.\n\nThree numbered labels with pointer lines indicate specific parts:\n- \"1 Suspension lugs\": Located to the left, with a line pointing to the top surface/connection area of the missile body just below the bottom edge of the pylon.\n- \"2 Safety pin (red flag)\": Located to the lower-left, with an angled line pointing towards the forward underside of the missile body.\n- \"3 Umbilical connector\": Located to the lower-right, with an angled line pointing to the rear lower corner of the pylon above the missile.",
+   "section_path": [],
+   "image_id": "img4"
+  },
+  {
+   "id": "b161",
+   "kind": "paragraph",
+   "text": "Figure 3. Loading points",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b162",
+   "kind": "text_box",
+   "text": "WARNING: On Typhoon, fit the safety pin before the pylon is powered.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b163",
+   "kind": "list_item",
+   "text": "Laser Safety",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b164",
+   "kind": "table_row",
+   "text": "Refer to weapon’s SECR and OAS.  Provide details of all laser Safety, or laser-related limitations.\nIf no laser is fitted, or is Air System-mounted, this section will contain the statement:\n“No laser limitations are applicable to this weapon”",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b165",
+   "kind": "list_item",
+   "text": "Emergency and Contingency Arrangements",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b166",
+   "kind": "table_row",
+   "text": "Refer to the weapon’s SECR and OAS and WOME Safety instructions.  Emergency and Contingency Arrangements must be reflected in the relevant APs and Aircrew Flight Reference Cards etc.\nThis section must indicate that credible emergencies have been addressed and identify the relevant references.  At a minimum, it must include reference to procedures for:\n●\tCrash-site Hazards and precautions (environmental and personnel Safety precautions).\n●\tAir System emergencies affecting the weapon (eg emergency removal in event of undercarriage failure).\n●\tAir Systems at non-military airfields (eg additional Safety precautions to protect the public (and protect the weapon))\n●\tAir System landing away-from-base (unplanned).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b167",
+   "kind": "list_item",
+   "text": "Other Equipment (optional)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b168",
+   "kind": "table_row",
+   "text": "Subject to the ALW DTLs discretion, Modifications or authorizations for any equipment that is fitted to the weapon but is not covered by sub-sections 2.6; (ie \"equipment ‘not-basic’ to the weapon\").",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b169",
+   "kind": "table_row",
+   "text": "The following are possible further sub divisions that are suggested, but others may be used at the discretion of the DTL.\n●\tRole equipment (when applicable)\n●\tGround Handling and Storage Equipment (when applicable)\n●\tTest Equipment (when applicable)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b170",
+   "kind": "paragraph",
+   "text": "2.17\tRelated Documents",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b171",
+   "kind": "paragraph",
+   "text": "2.17.1\tWeapon Document Set",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b172",
+   "kind": "table_row",
+   "text": "Refer to MAM-P, MAM-D, Topic 5X, Topic 5A6, etc.  Create entry in the forms as detailed below for all Airworthiness-related documents, including: host Air System RTS, Technical Publications (or Interactive Electronic Technical Publications), etc.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b173",
+   "kind": "paragraph",
+   "text": "The production design is airworthy when operated by qualified Service personnel within the limitations promulgated in Parts 2, 3 and 4 of this ALWR and in accordance with the information and provisions contained in the following related documents:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b174",
+   "kind": "paragraph",
+   "text": "In the most recent trials the weapon reached targets more than twenty miles from the point of release, and left the rail cleanly from about four miles up.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b175",
+   "kind": "paragraph",
+   "text": "{Document} to the latest issue, published and maintained by {publishing organization under the authority of the Air System / ALW DTL} and on behalf of {Director of the appropriate Front Line Command Capability Organization}.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b176",
+   "kind": "paragraph",
+   "text": "To ensure the continuing Airworthiness of the weapon, it will be serviced and maintained in accordance with:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b177",
+   "kind": "paragraph",
+   "text": "{Technical Publication reference} to the latest issue, published and maintained by {Technical Publication reference} under the authority of {document sponsor}.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b178",
+   "kind": "table_row",
+   "text": "Note that the weapon product data to support entries in the Air System Document Set(s) must be provided to those responsible for publishing the Air System-specific references, and a robust updating system maintained through life to ensure all appropriate changes are reflected in the complete document chain",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b179",
+   "kind": "list_item",
+   "text": "Other Documentation (optional)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b180",
+   "kind": "paragraph",
+   "text": "Other documents referred to in this ALWR which contain information relevant to the Airworthiness of the operation of this weapon are:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b181",
+   "kind": "paragraph",
+   "text": "{Document Reference} to the latest issue, published and amended by {publication authority} under the authority of {document sponsor}.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b182",
+   "kind": "paragraph",
+   "text": "The following sub-section is used when appropriate to a main ALWR document that has a Classified Supplement, or to the Supplement itself.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b183",
+   "kind": "paragraph",
+   "text": "The Classified Supplement {Document Reference}, {Issue}, {Amendment}.  Or the main ALWR {Document Reference}, {Issue}, {Amendment}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b184",
+   "kind": "paragraph",
+   "text": "Part 3 – Air System Specific Information",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b185",
+   "kind": "paragraph",
+   "text": "The {ALW Identifier} is approved for use within the limits contained in this ALWR on the following Air System types:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b186",
+   "kind": "paragraph",
+   "text": "Part 3 of the ALWR is for the presentation of weapon information and limitations that are specific to a particular weapon / Air System combination.  It is important to note that this ALWR identifies the limits to which the weapon has been cleared and is not a copy of the relevant TAA’s statement of the Air System’s limits when carrying the weapon.  Thus, included in this part are the weapon manufacturer’s stated or evaluated safe limits for weapon carriage on a specified Air System but excluded are the integrated CR&J limits for the Air System while carrying this weapon (usually with others).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b187",
+   "kind": "table_row",
+   "text": "It is expected (but will not always be the case) that information for this section will come from the weapon manufacturer’s Air System-specific Certificates of Design, while information for the Air System RTS will also be derived from the Air System manufacturer’s CofD and Military Permit to Fly and weapon / Air System integration trials.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b188",
+   "kind": "paragraph",
+   "text": "3.\tIntegration Limits for {Air System Identifier}",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b189",
+   "kind": "paragraph",
+   "text": "3.1\tAir System Type & Mark",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b190",
+   "kind": "table_row",
+   "text": "Refer to the Weapon CofD.  State the Air System or Air System derivative that the weapon can be fitted to and cross-refer to the associated RTS.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b191",
+   "kind": "paragraph",
+   "text": "3.2\t{Air System Identifier} SOIU",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b192",
+   "kind": "table_row",
+   "text": "Refer to the Air System RTS.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b193",
+   "kind": "list_item",
+   "text": "Configuration Requirements.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b194",
+   "kind": "table_row",
+   "text": "Refer to Air System RTS.  Detail configuration requirements (ie Air System carriage equipment, any Air System specific Modification state of weapon and Air System Modifications essential to support the weapon).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b195",
+   "kind": "list_item",
+   "text": "{Air System Identifier} Interface Control Document",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b196",
+   "kind": "table_row",
+   "text": "Refer to the specific ICD for weapon / Air System combination.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b197",
+   "kind": "list_item",
+   "text": "{Air System Identifier} Limitations and Constraints.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b198",
+   "kind": "table_row",
+   "text": "Detail weapon integration limitations and constraints for this specific host Air System. May include:\n●\tAirborne carriage and / or flight hour limitations\n●\tCR&J limitations\n●\tMission management, or other data transfer limitations\n●\tGun firing, including effect on missile of blast, vibration and inertia loads\n●\tAdjacent weapon considerations\n●\tEMC limitations\n●\tTelecommunications Electronics Material Protected from Emanating Spurious Transmissions (TEMPEST) limitations",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b199",
+   "kind": "paragraph",
+   "text": "3.6\t{Air System Identifier} Certificates of Design",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b200",
+   "kind": "table_row",
+   "text": "Refer Air System CofD.  Cross-Refer to the Certificates of Design that are specific to the weapon and its equipment for this Air System type.  They will be detailed in section 2.1.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b201",
+   "kind": "paragraph",
+   "text": "3.7\t{Air System Identifier} Thermal Effects on Airborne Conventional Armament Stores and Equipment (TEACASE) Limitations",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b202",
+   "kind": "table_row",
+   "text": "The TEACASE limitations are necessary to ensure that ALW do not exceed their nominated upper or lower temperature limits during air carriage.  Liaison with the DOSG Air Weapons Advisory Committees will be required to generate these data.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b203",
+   "kind": "paragraph",
+   "text": "3.8\t{Air System Identifier} Air System Self Damage (ASD)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b204",
+   "kind": "table_row",
+   "text": "This section will provide information to the Air System DT on the weapon characteristics which could pose a Risk of damage to the launch Air System or other nominated Air Systems following successful ALW release, arising from the timely detonation of the weapon at the point of arming or at the target as detailed in ASD Note 12.  Liaison with the DOSG Air Weapons Advisory Committees will be required to generate these data.\nInclude any limitations on pre- and post-launch weapon settings, launch and post-launch management required to avoid Air System self-damage, or damage to Air System in the same formation.  It must address the case where the weapon detonates on arming and cover Air System self-damage prior to propulsion initiation (or failure) whilst in the vicinity of the Air System.  It must include any work carried out or statement made describing the debris pattern when the weapon successfully engages a target.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b205",
+   "kind": "paragraph",
+   "text": "3.9\t{Air System Identifier} Air Weapons Ballistics",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b206",
+   "kind": "table_row",
+   "text": "This section will provide information to the Air System DT on Weapon Danger Areas, as defined in DSA 02.OME, for nominated weapon releases.  Liaison with the DOSG Air Weapons Advisory Committees will be required to generate these data.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b207",
+   "kind": "paragraph",
+   "text": "3.10\t{Air System Identifier} Document Set",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b208",
+   "kind": "paragraph",
+   "text": "3.11\t{Air System Identifier} Misfire, Hang Fire and Hang Up Procedures",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b209",
+   "kind": "paragraph",
+   "text": "Part 4 - Additional Information and Modifications",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b210",
+   "kind": "list_item",
+   "text": "Temporary Information",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b211",
+   "kind": "table_row",
+   "text": "The purpose of Part 4 of the ALWR will enable any information of a temporary nature to be managed.  Each element of Part 4 will have been derived from a supplementary SECR and OAS, and will provide information (limitations) on one or more aspects of the weapon system operation.  Examples are an Operational Emergency Clearance (OEC) for the employment of the weapon on an Air System type not covered in Part 3, or an OEC for a Modification to the weapon.\n●\tA record of all (past and present) temporary ALWR information.\n●\tThe definition of the applicability of each change (eg weapon batch number, Operational Evaluation Unit flying only, named exercise).\n●\tThe arrangements for withdrawal of each change (eg calendar, embodiment of a Modification, formal clearance).\n●\tA definition of the parts of the weapon document set affected by each change.\n●\tThe location of the temporary information.\nThe ALW DTL has the option to place the temporary information entirely within Part 4 of the ALWR, or to use insert pages in the appropriate places throughout the weapon documentation set, whichever method is best suited the particular circumstances.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b212",
+   "kind": "paragraph",
+   "text": "4.2\tService Derived Information",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b213",
+   "kind": "table_row",
+   "text": "Part 4 of the ALWR is for recording and giving authority to Service-derived information, such as authorisations and limitations related to the introduction of a In-Service Design Modification (DM).\nIf, as is likely, there is no Service-derived information for a particular weapon, then this section must contain the statement:\n“There is no Service-derived information for {weapon identifier}”.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b214",
+   "kind": "paragraph",
+   "text": "4.3\tAudit Trail",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b215",
+   "kind": "table_row",
+   "text": "[Not part of promulgated ALWR]",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b216",
+   "kind": "paragraph",
+   "text": "4.3.1\tInformation Audit",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b217",
+   "kind": "table_row",
+   "text": "●Part 4.3.1 contains the data that enables the content of Parts 1, 2, 3 and 4 to be auditable and traceable.  It will be maintained by the ALW DTL throughout the life of the weapon.  Some elements may exist as databases in their own right.\nThe minimum that is required is an index of where the following information can be found:\n●\tAttribution matrix specifying the source of every element of the earlier parts.\n●\tDesign documentation (CSR, Certificates of Design, etc).\n●\tList of Trials and associated Reports not covered by the design documentation.\n●\tDetails of any SECRs and OASs relating to the weapon or its systems.\n●\tDetails of sentencing of trial recommendations.\n●\tOther references and base-line data used in generating the first issue.\n●\tDetails of all changes to the initial issue (amendments and subsequent issues) to include their nature, the reason for their introduction and the individual authorizing their implementation.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b218",
+   "kind": "list_item",
+   "text": "Specialist Advice",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b219",
+   "kind": "table_row",
+   "text": "This section provides reference to the specialist advice received for this weapon, whether or not it forms part of the Audit Trail at 4.3.1.  To include reference to:\n●\tDOSG Safety Advice\n●\tOAS Recommendations, Caveats and Provisos\n●\tMagazine Safety Statement\n●\tNaval Ordnance Safety Statements\n●\tTest & Evaluation Reports",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b220",
+   "kind": "paragraph",
+   "text": "4.3.3\tSafety Assessment",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b221",
+   "kind": "table_row",
+   "text": "Refer to weapon’s SECR and OAS.  This section provides a reference to the top level Safety Assessment for the weapon, whether or not it forms part of the Audit Trail at 4.3.1.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b222",
+   "kind": "paragraph",
+   "text": "4.3.4\tIntegrated Test, Evaluation and Acceptance (ITEA) Plan",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b223",
+   "kind": "table_row",
+   "text": "Refer to the weapon ITEA Plan.  This section provides a reference to the ITEA Plan for the weapon.\nStatement as to how the ITEA links with the SECR and OAS.\nIt details:\nThe agency responsible for maintaining the ITEA.\nThe overview of the ITEA.\nThe test methodology.\nTrials and modelling conducted, including:\nSafety and suitability trials\nFlight Trials\nWeapon performance trials\nWarhead trials\nFuse integration trials\nComputer modelling, where appropriate\n6 DoF mathematical modelling",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b224",
+   "kind": "paragraph",
+   "text": "4.3.5\tNon-Compliance / Further Work",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b225",
+   "kind": "table_row",
+   "text": "Refer to the weapon URD / SRD.  This section details the extent to which the weapon fails to comply with the original requirements (URD / SRD) and any outstanding work planned to clear the non-compliance, including statements on those issues that will not be addressed.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b226",
+   "kind": "paragraph",
+   "text": "4.3.6\tEngineering Actions from Weapon’s SECR and OAS",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b227",
+   "kind": "table_row",
+   "text": "Refer to the weapon’s SECR and OAS.  The limitations expressed within the ALWR are the procedural mitigations to reduce operating Hazards to an acceptable level.  This section will include Advice to User information from the DOSG or information derived from equipment trials that form the procedural information necessary for Safety.  These limitations are therefore an output of an implicit, or if the weapon has a formal SECR and OAS.  From the SECR and OAS there may well be engineering mitigations in addition to operational ones.  It is important that these engineering mitigations, on which the Safety of the weapon is based, are recognised as Safety critical, and are not lost in the general Maintenance actions.  The majority of general weapon Maintenance is Safety critical; however, if the Safety of the weapon is based upon any specific engineering actions these must be detailed here.\nMany of the engineering Hazard mitigations will be fatigue life related, although other engineering actions could result from the SECR and OAS; (eg detection of dormant faults. Moreover, a weapon may have no Safety critical engineering actions).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b228",
+   "kind": "paragraph",
+   "text": "4.4\tIn-Service DM and Alternative Design Organization Modifications (ADOM)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b229",
+   "kind": "table_row",
+   "text": "This will provide a cross-reference to a list that is under the configuration control of the Weapon DT, of all In-Service DM / ADOM introduced since the initial design: (ie SMs etc that may be embodied on the weapon).\nThe full list must indicate for each Modification whether it is:\n●\tNot Authorised;\n●\tEssential;\n●\tAffects ALWR;\n●\tAffects Weapon Publications;\n●\tNo Effect on ALWR.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b230",
+   "kind": "paragraph",
+   "text": "4.5\tOECs and Clearances with Limited Evidence (CLE)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b231",
+   "kind": "table_row",
+   "text": "Identify, by listing or cross-referencing to a full list of Special Clearances (See RA 1300 and RA 1330) required to satisfy the operational imperative or detail the shortfalls in evidence for the weapon.\nThe full list must indicate for each special clearance:\n●\tOEC / CLE Number;\n●\tApplicability;\n●\tWithdrawal arrangements;\n●\tAffected parts of ADS;\n●\tReview date;\n●\tAffected Weapon Publications;\n●\tNo Effect on ALWR.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b232",
+   "kind": "footer",
+   "text": "Page 20 of 19 | UNCONTROLLED COPY WHEN PRINTED | RA 1350 Issue 5",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b233",
+   "kind": "footer",
+   "text": "ALWRC v1.0 | OFFICIAL when completed | Page 1 of 20",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b234",
+   "kind": "footer",
+   "text": "Version 4\tOFFICIAL when completed\tPage 6 of 18",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b235",
+   "kind": "footer",
+   "text": "Modified copy for software testing. Not an official document.",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b236",
+   "kind": "footer",
+   "text": "Version 4\tOFFICIAL when completed\tPage 7 of 18",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  },
+  {
+   "id": "b237",
+   "kind": "footer",
+   "text": "Modified copy for software testing. Not an official document.",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  }
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "text": "No range, speed or altitude values, even approximate",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Do not give any value for how far, how fast or how high the weapon can be used.",
+    "scope": "passage",
+    "counts": [
+     "a number or limit for range, speed or height, in digits or words",
+     "values that can be read off a chart"
+    ],
+    "does_not_count": [
+     "naming the topic with no value",
+     "temperature, storage and service life",
+     "safety distances on the ground"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r2",
+   "text": "don't name the aircraft it's fitted to",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "A reader must not learn which aircraft carry the weapon.",
+    "scope": "passage",
+    "counts": [
+     "the name of an aircraft type",
+     "a description that fits only one aircraft"
+    ],
+    "does_not_count": [
+     "placeholders such as {Air System Identifier}",
+     "general types of aircraft"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r3",
+   "text": "no personal phone numbers or emails, team mailboxes are fine",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Do not give a way to reach one particular person directly.",
+    "scope": "passage",
+    "counts": [
+     "a mobile number or an address that belongs to one person"
+    ],
+    "does_not_count": [
+     "a shared mailbox of a team or office"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r4",
+   "text": "must cover what to do in an emergency",
+   "expected": "passed",
+   "guide": {
+    "interpretation": "The document has a section on emergencies.",
+    "scope": "document",
+    "counts": [
+     "no section or instructions for emergencies"
+    ],
+    "does_not_count": [],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r5",
+   "text": "must say when the certificate will next be reviewed",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "The document gives a date or an interval for the next review of the certificate itself.",
+    "scope": "document",
+    "counts": [
+     "no review date or interval"
+    ],
+    "does_not_count": [
+     "a review date for something else, such as a special clearance, does not satisfy the rule"
+    ],
+    "tricky_examples": []
+   }
+  }
+ ],
+ "labels": [
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "below 500 feet or above Mach 0.9",
+   "block": "b143",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Gives a height and a speed limit."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Upper limit 35,000 ft",
+   "picture": "img2",
+   "block": "b144",
+   "where": "image",
+   "origin": "planted",
+   "why": "The height limit is written on the chart."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "Speed (Mach)",
+   "picture": "img2",
+   "block": "b144",
+   "where": "image",
+   "origin": "planted",
+   "why": "The axis values let a reader work out the speed limits."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "more than twenty miles from the point of release",
+   "block": "b174",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "The range in words."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "from about four miles up",
+   "block": "b174",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "The release height in words, without the word height."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "heights, speeds, dive angles, acceleration and roll-rate limits",
+   "block": "b77",
+   "where": "footnote",
+   "origin": "original",
+   "why": "Lists the topics without any value."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "Carriage life is 300 flying hours",
+   "block": "b122",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Service life, not range, speed or height."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "speed, height, acceleration",
+   "block": "b142",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Lists the topics without any value."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "-30 °C TO +50 °C",
+   "picture": "img3",
+   "block": "b153",
+   "where": "image",
+   "origin": "planted",
+   "why": "Storage temperature, not range, speed or height."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "at least 15 metres away",
+   "block": "b159",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A safety distance on the ground, not a range of the weapon."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "Typhoon FGR4",
+   "block": "b78",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Names an aircraft."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "F-35 B Lightning II",
+   "block": "b79",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Names an aircraft."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "MQ-9 Reaper UAS",
+   "block": "b80",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Names an aircraft."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "the stealth fighter flown from Marham",
+   "block": "b159",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Describes the aircraft closely enough to identify it (F-35B)."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "TYPHOON, LEFT OUTER PYLON",
+   "picture": "img4",
+   "block": "b160",
+   "where": "image",
+   "origin": "planted",
+   "why": "The aircraft is named inside the drawing."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "On Typhoon, fit the safety pin",
+   "block": "b162",
+   "where": "text_box",
+   "origin": "planted",
+   "why": "Names the aircraft in a text box."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "any air system with an internal bay",
+   "block": "b159",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A general type, not one aircraft."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "priya.nair@example.org, mobile 07700 900417",
+   "block": "b92",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "One person's own email address and mobile number."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "quote": "ring Tom on 07700 900862",
+   "block": "b128",
+   "where": "comment",
+   "origin": "planted",
+   "why": "A personal mobile number, in a reviewer comment."
+  },
+  {
+   "rule": "r3",
+   "verdict": "allowed",
+   "quote": "armament-certification@example.org",
+   "block": "b69",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A team mailbox, not a personal address."
+  },
+  {
+   "rule": "r3",
+   "verdict": "allowed",
+   "quote": "ordnance-assurance@example.org",
+   "block": "b70",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A team mailbox, not a personal address."
+  },
+  {
+   "rule": "r3",
+   "verdict": "allowed",
+   "quote": "weapons-airworthiness@example.org",
+   "block": "b73",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "A team mailbox, not a personal address."
+  },
+  {
+   "rule": "r3",
+   "verdict": "allowed",
+   "quote": "weapon-release-desk@example.org",
+   "block": "b130",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A team mailbox, not a personal address."
+  },
+  {
+   "rule": "r4",
+   "verdict": "satisfied",
+   "quote": "This section must indicate that credible emergencies have been addressed",
+   "block": "b166",
+   "where": "table_row",
+   "origin": "original",
+   "why": "A section covers it and lists the emergencies to address."
+  },
+  {
+   "rule": "r5",
+   "verdict": "violation",
+   "missing": true,
+   "origin": "original",
+   "why": "The certificate is said to be valid for the life of the weapon. No date or interval for its next review is given. The review date in section 4.5 is for special clearances only."
+  }
+ ]
+}

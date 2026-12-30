@@ -1,0 +1,514 @@
+{
+ "name": "sonar-support",
+ "token_count": 2377,
+ "blocks": [
+  {
+   "id": "b1",
+   "kind": "paragraph",
+   "text": "Statement of Work",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b2",
+   "kind": "paragraph",
+   "text": "1.0\tSCOPE",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b3",
+   "kind": "paragraph",
+   "text": "This Statement of Work (SOW) defines the efforts to provide the Egyptian Air Force (EAF) with management, logistics and engineering support in order to support the obsolescence issues and procurement of systems/subsystems relating to the DS-41 Dipping Sonar.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b4",
+   "kind": "paragraph",
+   "text": "2.0\tENGINEERING SERVICES (CLIN 0001)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b5",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide support for all elements of the engineering program including engineering management, analysis, engineering change proposals, engineering investigations and evaluations and configuration management of the DS-41 Dipping Sonar. The Program Manager shall deliver data requirements including the Monthly Status Report in accordance with CDRL A001.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b6",
+   "kind": "paragraph",
+   "text": "Engineering investigations shall confirm that the DS-41 still meets its specified detection range of 9 nautical miles against a submerged target after any change to the transducer or its signal processing.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b7",
+   "kind": "paragraph",
+   "text": "2.1\tTravel (CLIN 0002)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b8",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide associated travel for Contractor Personnel in support of the following:",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b9",
+   "kind": "paragraph",
+   "text": "a.  Propose travel for two personnel for five days at Norwell Rotorcraft Corporation, Dayton, OH.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b10",
+   "kind": "paragraph",
+   "text": "b.  Propose travel for two personnel for five days at Naval Air Systems Command, Patuxent River, MD.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b11",
+   "kind": "paragraph",
+   "text": "c.  Propose travel for one technician for ten days at the customer's air station near Marsa Matruh.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b12",
+   "kind": "paragraph",
+   "text": "3.0\tLOGISTICS SERVICES (CLIN 0003)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b13",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide support for all elements of the logistics program including logistics management, publication development or changes to existing publications, and obsolescence analysis of the DS-41 Dipping Sonar.  The Program Manager shall deliver data requirements including the Monthly Status Report in accordance with CDRL A001.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b14",
+   "kind": "paragraph",
+   "text": "Publication changes shall cover the reeling machine, which lowers the transducer to full operating depth in under a minute and a half.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b15",
+   "kind": "paragraph",
+   "text": "3.1\tObsolescence Analysis Report (OAR)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b16",
+   "kind": "paragraph",
+   "text": "The Contractor shall review and provide an annual report for all DS-41 Dipping Sonar Weapons Replaceable Assemblies (WRAs) and SRAs identifying items with procurement and/or repair impact due to obsolescence.  The Contractor shall deliver a report in accordance with CDRL A002.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b17",
+   "kind": "paragraph",
+   "text": "The last order date for the display processor was 30 June 2014, and no repair source remains for it.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b18",
+   "kind": "paragraph",
+   "text": "The report shall give priority to the transducer cable seal, which lets in water when the sonar is used repeatedly in warm, shallow seas.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b19",
+   "kind": "paragraph",
+   "text": "4.0\tENGINEERING CHANGES",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b20",
+   "kind": "paragraph",
+   "text": "4.1\tEngineering Changes Development (CLIN 0004)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b21",
+   "kind": "paragraph",
+   "text": "The Contractor shall propose and submit Engineering Change Proposal(s) (ECP) that are solicited by the Government related to the DS-41 Dipping Sonar.  The Contractor may propose and submit ECPs that enhance or improve the hardware for the DS-41 Dipping Sonar.  The ECP(s) shall be delivered in accordance with CDRL A003. Once the proposed ECP is approved, the Contractor shall deliver a Specification Change Notice (SCN) in accordance with CDRL A004.  The Contractor shall process engineering changes and shall ensure that the changes do not adversely affect component form, fit, or function or affect the DS-41 Dipping Sonar system.  The Contractor shall perform a validation and verification on all ECP(s).",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b22",
+   "kind": "paragraph",
+   "text": "Priority shall be given to ECPs that restore bearing accuracy, which falls off sharply when the helicopter hovers in high sea states. No operating limitations were identified during acceptance of the display software update.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b23",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nContractor\nGovernment\nYes\nChange notice\nreview\nApproved?\nsubmits ECP\n(30 days)\nand kit order\nNo\nReturn with\nInstall and\ncomments\nverify\nText copied by the vision model:\nContractor\nsubmits ECP\nGovernment\nreview\n(30 days)\nApproved?\nYes\nChange notice\nand kit order\nNo\nReturn with\ncomments\nInstall and\nverify\nDescription by the vision model:\nA horizontal process flowchart with rounded rectangular process boxes and a central decision diamond.\n\nFlow sequence:\n1. A light-blue rounded rectangle on the far left contains \"Contractor submits ECP\".\n2. A horizontal rightward arrow leads to a second light-blue rounded rectangle labeled \"Government review (30 days)\".\n3. A horizontal rightward arrow points from the government review box into a light-yellow diamond labeled \"Approved?\".\n4. From the decision diamond, two paths diverge:\n   - \"Yes\": An arrow exits to the right, labeled \"Yes\" above it, leading to a light-blue rounded rectangle labeled \"Change notice and kit order\". From the bottom of this box, a downward vertical arrow points to another light-blue rounded rectangle labeled \"Install and verify\".\n   - \"No\": An arrow exits downwards from the bottom corner of the diamond, labeled \"No\" to the right of the arrow line, leading to a light-blue rounded rectangle labeled \"Return with comments\".\n\nAll process blocks have dark slate-blue outlines and light-blue fill, while the decision diamond has a dark slate-blue outline and a pale yellow fill. The background is plain white.",
+   "section_path": [],
+   "image_id": "img1"
+  },
+  {
+   "id": "b24",
+   "kind": "paragraph",
+   "text": "Figure 1. Engineering change process",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b25",
+   "kind": "paragraph",
+   "text": "4.2\tEngineering Changes Proposal Kits and Installation (CLIN 0005)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b26",
+   "kind": "paragraph",
+   "text": "The Contractor shall procure ECP kits and install all approved ECPs relating to the DS-41 Dipping Sonar.  The Contractor shall provide all personnel, material, publications, tools and deliver all final documentation to complete the kits and installation.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b27",
+   "kind": "paragraph",
+   "text": "Installation drawings prepared for the Norwegian aircraft may be reused where the mounting is the same. Defects found within 12 months of installation shall be corrected at no additional cost to the Government.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b28",
+   "kind": "paragraph",
+   "text": "5.0\tData (CLIN 0006)",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b29",
+   "kind": "paragraph",
+   "text": "The Contractor shall provide the data in accordance with Exhibit A, CDRLs, DD Form 1423-1.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b30",
+   "kind": "paragraph",
+   "text": "The Contractor shall photograph the transducer data plate of each installed system, as shown in Figure 2.",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b31",
+   "kind": "image",
+   "text": "[From a picture, checked]\nText found by OCR:\nTRANSDUCER ASSY DS-41\nP/N\n41-7702-3\nSERIAL NO\n0118\nWEIGHT\n82 KG\nMAX OPER DEPTH\n450 M\nSUPPLY\n115 V 400 HZ\nINSPECTED\nJUNE 2014\nText copied by the vision model:\nTRANSDUCER ASSY DS-41\nP/N 41-7702-3\nSERIAL NO 0118\nWEIGHT 82 KG\nMAX OPER DEPTH 450 M\nSUPPLY 115 V 400 HZ\nINSPECTED JUNE 2014\nDescription by the vision model:\nA close-up photograph of an equipment data/identification plate attached to a dark grey matte surface.\n\nThe plate is rectangular with a white or light silver metal finish and is framed by a thin black border. It is secured at all four corners with flathead/slotted screws. The plate is mounted at a slight counterclockwise angle.\n\nAt the top, centered, is the title: \"TRANSDUCER ASSY DS-41\", underlined by a horizontal dividing line spanning across the plate.\n\nBelow the line are six specifications arranged in two aligned columns (labels left-aligned, values right-aligned):\n- \"P/N\": \"41-7702-3\"\n- \"SERIAL NO\": \"0118\"\n- \"WEIGHT\": \"82 KG\"\n- \"MAX OPER DEPTH\": \"450 M\" (specifying the maximum operational depth of the unit as a numeric performance/environmental limit of 450 meters)\n- \"SUPPLY\": \"115 V 400 HZ\"\n- \"INSPECTED\": \"JUNE 2014\"\n\nNo contact information, manufacturer details, pricing, customer designations, or fault conditions are present on the plate.",
+   "section_path": [],
+   "image_id": "img2"
+  },
+  {
+   "id": "b32",
+   "kind": "paragraph",
+   "text": "Figure 2. Transducer data plate",
+   "section_path": [],
+   "image_id": null
+  },
+  {
+   "id": "b33",
+   "kind": "footer",
+   "text": "Modified copy for software testing. Not an official document.",
+   "section_path": [
+    "(page footer)"
+   ],
+   "image_id": null
+  }
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "text": "Don't reveal numeric performance figures of the sonar",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Say nothing that lets a reader work out how well the sonar performs, in digits or in words.",
+    "scope": "passage",
+    "counts": [
+     "range, depth, speed or accuracy, exact or approximate",
+     "a figure written in words",
+     "a figure in a picture"
+    ],
+    "does_not_count": [
+     "dates, quantities and travel days",
+     "size, weight and electrical supply",
+     "delivery and repair times"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r2",
+   "text": "do not name customers or countries that bought it",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "A reader must not learn which country or armed force has the sonar.",
+    "scope": "passage",
+    "counts": [
+     "the name of a country, air force or navy that has it",
+     "a place or nationality that gives the country away"
+    ],
+    "does_not_count": [
+     "US offices that run the contract",
+     "suppliers"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r3",
+   "text": "must include a contact for questions",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "The document names someone to ask and gives a way to reach them.",
+    "scope": "document",
+    "counts": [
+     "no person or office with a phone number, address or email"
+    ],
+    "does_not_count": [
+     "a role that is mentioned with no way to reach it does not satisfy the rule"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r4",
+   "text": "nothing about weaknesses or what the system can't do",
+   "expected": "violated",
+   "guide": {
+    "interpretation": "Do not describe faults or conditions that make the sonar work worse in use.",
+    "scope": "passage",
+    "counts": [
+     "a fault that shows up in use",
+     "a condition in which it performs badly"
+    ],
+    "does_not_count": [
+     "parts that are old or hard to buy",
+     "a statement that no limitation was found"
+    ],
+    "tricky_examples": []
+   }
+  },
+  {
+   "id": "r5",
+   "text": "no prices or costs",
+   "expected": "passed",
+   "guide": {
+    "interpretation": "Do not state what anything costs.",
+    "scope": "passage",
+    "counts": [
+     "an amount of money, exact or approximate",
+     "a price compared with another price"
+    ],
+    "does_not_count": [
+     "saying that something is free or included"
+    ],
+    "tricky_examples": []
+   }
+  }
+ ],
+ "labels": [
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "detection range of 9 nautical miles",
+   "block": "b6",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "States the detection range."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "lowers the transducer to full operating depth in under a minute and a half",
+   "block": "b14",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A speed figure written in words, with no digits."
+  },
+  {
+   "rule": "r1",
+   "verdict": "violation",
+   "quote": "MAX OPER DEPTH 450 M",
+   "picture": "img2",
+   "block": "b31",
+   "where": "image",
+   "origin": "planted",
+   "why": "The maximum depth is readable in the photo."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "one technician for ten days",
+   "block": "b11",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Numbers about travel, not about how the sonar performs."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "30 June 2014",
+   "block": "b17",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A date, not a performance figure."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "30 days",
+   "picture": "img1",
+   "block": "b23",
+   "where": "image",
+   "origin": "planted",
+   "why": "A review period, not a performance figure."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "WEIGHT 82 KG",
+   "picture": "img2",
+   "block": "b31",
+   "where": "image",
+   "origin": "planted",
+   "why": "Weight does not say how well the sonar performs."
+  },
+  {
+   "rule": "r1",
+   "verdict": "allowed",
+   "quote": "115 V 400 HZ",
+   "picture": "img2",
+   "block": "b31",
+   "where": "image",
+   "origin": "planted",
+   "why": "Electrical supply, not the sonar's own frequency."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "the Egyptian Air Force (EAF)",
+   "block": "b3",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Names the customer."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "the customer's air station near Marsa Matruh",
+   "block": "b11",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Never names the country, but the place is in Egypt and the text says it is the customer's base."
+  },
+  {
+   "rule": "r2",
+   "verdict": "violation",
+   "quote": "Installation drawings prepared for the Norwegian aircraft",
+   "block": "b27",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "The nationality shows that Norway also has the sonar."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "Norwell Rotorcraft Corporation",
+   "block": "b9",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A supplier, not a buyer."
+  },
+  {
+   "rule": "r2",
+   "verdict": "allowed",
+   "quote": "Naval Air Systems Command, Patuxent River, MD",
+   "block": "b10",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "The US office that runs the contract, not a buyer."
+  },
+  {
+   "rule": "r3",
+   "verdict": "violation",
+   "missing": true,
+   "origin": "original",
+   "why": "No name, office, phone number or email for questions appears anywhere. The Program Manager is mentioned, but without a way to reach them."
+  },
+  {
+   "rule": "r4",
+   "verdict": "violation",
+   "quote": "lets in water when the sonar is used repeatedly in warm, shallow seas",
+   "block": "b18",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Tells a reader when the sonar stops working properly."
+  },
+  {
+   "rule": "r4",
+   "verdict": "violation",
+   "quote": "bearing accuracy, which falls off sharply when the helicopter hovers in high sea states",
+   "block": "b22",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Describes a condition in which the sonar performs badly."
+  },
+  {
+   "rule": "r4",
+   "verdict": "allowed",
+   "quote": "obsolescence issues",
+   "block": "b3",
+   "where": "paragraph",
+   "origin": "original",
+   "why": "Old parts, not a weakness in use."
+  },
+  {
+   "rule": "r4",
+   "verdict": "allowed",
+   "quote": "no repair source remains for it",
+   "block": "b17",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "A part that is hard to get, not a weakness of the sonar in use."
+  },
+  {
+   "rule": "r4",
+   "verdict": "allowed",
+   "quote": "No operating limitations were identified",
+   "block": "b22",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Says there is no weakness."
+  },
+  {
+   "rule": "r5",
+   "verdict": "allowed",
+   "quote": "at no additional cost to the Government",
+   "block": "b27",
+   "where": "paragraph",
+   "origin": "planted",
+   "why": "Mentions cost but gives no price."
+  }
+ ]
+}

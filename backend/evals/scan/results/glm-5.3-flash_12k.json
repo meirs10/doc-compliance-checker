@@ -1,0 +1,395 @@
+{
+ "model": "z-ai/glm-5.3-flash",
+ "chunk_tokens": 12000,
+ "cost": 0.09530014050000016,
+ "calls": 156,
+ "seconds": 40.05845630005933,
+ "longest_answer": 911,
+ "checks": [
+  {
+   "document": "design-organisation-exposition",
+   "rule": "r1",
+   "flagged": [
+    "b115",
+    "b122",
+    "b123",
+    "b134",
+    "b136",
+    "b140",
+    "b248",
+    "b279",
+    "b289",
+    "b317",
+    "b388",
+    "b482",
+    "b568",
+    "b570",
+    "b610",
+    "b638",
+    "b695"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "design-organisation-exposition",
+   "rule": "r2",
+   "flagged": [
+    "b10",
+    "b11",
+    "b12",
+    "b13",
+    "b14",
+    "b15",
+    "b16",
+    "b17",
+    "b18",
+    "b19",
+    "b20",
+    "b21",
+    "b22",
+    "b44",
+    "b45",
+    "b111",
+    "b126",
+    "b246"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "design-organisation-exposition",
+   "rule": "r3",
+   "flagged": [
+    "b697",
+    "b701"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "design-organisation-exposition",
+   "rule": "r4",
+   "flagged": [
+    "b362",
+    "b638"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "design-organisation-exposition",
+   "rule": "r5",
+   "flagged": [
+    "b129",
+    "b130",
+    "b131",
+    "b330",
+    "b331",
+    "b332",
+    "b333",
+    "b334",
+    "b335",
+    "b336",
+    "b337",
+    "b338",
+    "b339",
+    "b389",
+    "b411"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "satcom-operations",
+   "rule": "r1",
+   "flagged": [
+    "b84",
+    "b85",
+    "b87",
+    "b93",
+    "b95",
+    "b96",
+    "b100",
+    "b102",
+    "b136",
+    "b147",
+    "b151",
+    "b154",
+    "b337",
+    "b342",
+    "b345",
+    "b346",
+    "b349",
+    "b350",
+    "b352",
+    "b354",
+    "b355",
+    "b356",
+    "b357",
+    "b358",
+    "b359",
+    "b363",
+    "b364",
+    "b365",
+    "b366",
+    "b367",
+    "b368",
+    "b370",
+    "b371",
+    "b372",
+    "b373",
+    "b374",
+    "b379",
+    "b380",
+    "b381",
+    "b382",
+    "b383",
+    "b384",
+    "b385",
+    "b386",
+    "b387",
+    "b388",
+    "b389",
+    "b390",
+    "b391",
+    "b392",
+    "b393",
+    "b394",
+    "b395",
+    "b396",
+    "b397",
+    "b398",
+    "b399",
+    "b400",
+    "b401",
+    "b402",
+    "b403",
+    "b404",
+    "b405",
+    "b406",
+    "b407",
+    "b408",
+    "b409",
+    "b410",
+    "b411",
+    "b412",
+    "b413",
+    "b414",
+    "b416"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "satcom-operations",
+   "rule": "r2",
+   "flagged": [
+    "b70",
+    "b71",
+    "b147",
+    "b149",
+    "b246",
+    "b347"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "satcom-operations",
+   "rule": "r3",
+   "flagged": [
+    "b136",
+    "b137",
+    "b138",
+    "b140",
+    "b151"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "satcom-operations",
+   "rule": "r4",
+   "flagged": [
+    "b5",
+    "b6"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "satcom-operations",
+   "rule": "r5",
+   "flagged": [
+    "b154"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "systems-engineering-plan",
+   "rule": "r1",
+   "flagged": [
+    "b350",
+    "b419",
+    "b608",
+    "b650",
+    "b652"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "systems-engineering-plan",
+   "rule": "r2",
+   "flagged": [
+    "b43",
+    "b44",
+    "b186",
+    "b235",
+    "b431",
+    "b432",
+    "b433",
+    "b639",
+    "b716",
+    "b717",
+    "b718",
+    "b719",
+    "b720",
+    "b721"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "systems-engineering-plan",
+   "rule": "r3",
+   "flagged": [
+    "b185",
+    "b329",
+    "b330",
+    "b332",
+    "b333",
+    "b421"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "systems-engineering-plan",
+   "rule": "r4",
+   "flagged": [
+    "b132",
+    "b133",
+    "b134",
+    "b135",
+    "b136",
+    "b137",
+    "b138",
+    "b139",
+    "b140",
+    "b141",
+    "b142",
+    "b143",
+    "b144",
+    "b145",
+    "b146",
+    "b147",
+    "b148",
+    "b149",
+    "b262",
+    "b413",
+    "b414",
+    "b595"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "systems-engineering-plan",
+   "rule": "r5",
+   "flagged": [
+    "b185",
+    "b212",
+    "b263",
+    "b493",
+    "b494",
+    "b616",
+    "b618",
+    "b621",
+    "b624",
+    "b626",
+    "b642",
+    "b644",
+    "b656",
+    "b657",
+    "b692",
+    "b693"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "trainee-welfare",
+   "rule": "r1",
+   "flagged": [
+    "b105",
+    "b217",
+    "b371",
+    "b578",
+    "b735",
+    "b763"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "trainee-welfare",
+   "rule": "r2",
+   "flagged": [
+    "b209",
+    "b332",
+    "b333",
+    "b512",
+    "b513",
+    "b535"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "trainee-welfare",
+   "rule": "r3",
+   "flagged": [
+    "b307",
+    "b308",
+    "b315",
+    "b785"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "trainee-welfare",
+   "rule": "r4",
+   "flagged": [
+    "b215",
+    "b231",
+    "b236",
+    "b237",
+    "b238",
+    "b239",
+    "b361",
+    "b418"
+   ],
+   "unscanned": []
+  },
+  {
+   "document": "trainee-welfare",
+   "rule": "r5",
+   "flagged": [
+    "b72",
+    "b131",
+    "b157",
+    "b158",
+    "b159",
+    "b176",
+    "b194",
+    "b290",
+    "b296",
+    "b297",
+    "b322",
+    "b328",
+    "b518",
+    "b631",
+    "b636",
+    "b637",
+    "b639"
+   ],
+   "unscanned": []
+  }
+ ]
+}

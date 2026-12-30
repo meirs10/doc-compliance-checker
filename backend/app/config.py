@@ -15,11 +15,11 @@ class Settings(BaseSettings):
     openrouter_api_key: SecretStr = SecretStr("")
     openrouter_data_collection: Literal["allow", "deny"] = "deny"
 
-    smart_model: str = "anthropic/claude-opus-5.6"
-    small_model: str = "anthropic/claude-haiku-5.5"
+    smart_model: str = "google/gemini-helium"
+    small_model: str = "openai/gpt-6-luna"
     vision_model: str = "anthropic/claude-opus-5.6"
 
-    direct_path_max_tokens: int = Field(default=10_000, gt=0)
+    direct_path_max_tokens: int = Field(default=15_000, gt=0)
     llm_max_concurrency: int = Field(default=4, gt=0)
     max_upload_mb: int = Field(default=100, gt=0)
     data_dir: Path = REPO_ROOT / "data"

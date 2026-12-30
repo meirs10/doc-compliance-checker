@@ -10,15 +10,20 @@
 
 1. **Path.** `document.token_count <= settings.direct_path_max_tokens` means `direct`; otherwise `chunked`.
 2. **Direct path.** The smart LLM gets the whole document with block IDs, and one rule per call. Put the document first with `TextPart(..., cache=True)` and the rule last. The cache can be read only after the first response has started, so run one rule first and the rest in parallel.
-3. **Chunked path.**
-   - Split by section into overlapping chunks of about 3,000 tokens. Each chunk includes its heading path.
+3. **Chunked path.** The first pass is built: `chunks.py` splits the document, and `find_candidates` in `triage.py` returns the `RuleCandidates` for one rule. `verdict.py` turns them into calls to the smart LLM.
+   - Split by section into overlapping chunks of about 12,000 tokens. Each chunk includes its heading path.
    - The small LLM checks every chunk against every rule and returns the IDs of blocks that might break it, even at low confidence.
    - Merge duplicates caused by the overlap and set `candidate_count`.
    - Look up the original blocks by ID and send them, with the surrounding text, to the smart LLM.
-   - `passage` rules: judge the candidates. `document` rules: collect the evidence from all chunks, then judge it together in one call.
-4. **Verdicts.** The smart LLM returns block ID, quote, explanation and whether it is sure. Sure becomes `confirmed`, unsure becomes `needs_review`, and a rejected candidate becomes `dismissed`.
+   - Judge all evidence for a rule together in one call. Rules carry no passage or document label.
+   - What the smart LLM step must do with `RuleCandidates`:
+     - Get a verdict for every ID in `candidate_ids`, and check in code that none is missing.
+     - Read every `unscanned` chunk in full. If that fails too, the rule is `not_checked`.
+     - Accept a finding in an unflagged block of a passage, and merge findings on the same block.
+     - Always make the call, even with no candidates, and include all headings. Otherwise content the small LLM overlooked is reported as missing.
+4. **Verdicts.** The smart LLM returns block ID, quote, explanation and a confidence from 0 to 100. From `PROBLEM_FROM` it becomes `confirmed`, from `POTENTIAL_FROM` `needs_review`, and below that `dismissed`.
 5. **Validate quotes.** Normalize spaces, quotation marks and dashes, then look for the quote in its block. If it is not there, set the finding to `needs_review` and say so. Never drop it: our own check must not hide a real violation.
-6. **Images.** For a finding in an `image` block, send the original picture from `images_dir` along with its text, because code cannot confirm what a picture shows.
+6. **Images.** Not built yet; waits for session 2. For a finding in an `image` block, send the original picture from `images_dir` along with its text, because code cannot confirm what a picture shows.
 
 ## Failures
 
@@ -40,6 +45,6 @@ Extend `features/report` as needed, for example filtering by outcome and showing
 
 ## Done when
 
-- Tests with a fake LLM cover both paths, both scopes, a quote that does not match, and a failed or refused call.
+- Tests with a fake LLM cover both paths, missing content, a quote that does not match, and a failed or refused call.
 - With a real key, "The maximum detection range is 50 km" is flagged, and dates and section numbers are not.
 - The checks in `CLAUDE.md` pass.

@@ -17,7 +17,7 @@ class Settings(BaseSettings):
 
     smart_model: str = "anthropic/claude-opus-5.6"
     small_model: str = "anthropic/claude-haiku-5.5"
-    vision_model: str = "anthropic/claude-opus-5.6"
+    vision_model: str = "google/gemini-3.8-flash"
 
     direct_path_max_tokens: int = Field(default=10_000, gt=0)
     llm_max_concurrency: int = Field(default=4, gt=0)

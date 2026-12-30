@@ -81,17 +81,21 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         storage.save(rule.id, rule)
         return rule
 
-    @app.post("/api/rules/{rule_id}/refine")
-    async def refine_rule(rule_id: str) -> Rule:
-        """Draft a new guide. The rule needs approval again afterwards."""
-        rule = find_rule(rule_id)
-        try:
-            guide = await rules_component.refine_rule(rule.text, llm)
-        except LLMError as exc:
-            raise HTTPException(502, str(exc)) from exc
-        rule = rule.model_copy(update={"guide": guide, "approved": False})
-        storage.save(rule.id, rule)
-        return rule
+    @app.post("/api/rules/refine")
+    async def refine_rules() -> list[Rule]:
+        """Suggest a clearer wording for all rules that have none yet, in one LLM call."""
+        waiting = [rule for rule in storage.list(Rule) if rule.guide is None]
+        if waiting:
+            try:
+                guides = await rules_component.refine_rules([rule.text for rule in waiting], llm)
+            except LLMError as exc:
+                raise HTTPException(502, str(exc)) from exc
+            for old, guide in zip(waiting, guides, strict=True):
+                # The user may have approved or deleted the rule during the call.
+                rule = storage.get(Rule, old.id)
+                if rule and rule.guide is None:
+                    storage.save(rule.id, rule.model_copy(update={"guide": guide}))
+        return storage.list(Rule)
 
     @app.post("/api/rules/{rule_id}/approve")
     def approve_rule(rule_id: str, guide: RuleGuide) -> Rule:

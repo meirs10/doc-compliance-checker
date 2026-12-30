@@ -1,29 +1,21 @@
 # Session 1: rules handling
 
-**Goal:** turn a rule typed by the user into a guide that both LLMs can apply consistently, and let the user correct and approve it.
+**Goal:** turn rules typed as notes or requests into clearly written rules, and let the user accept, change or decline each suggestion.
 
-**You own:** `backend/app/rules`, `backend/tests/rules`, `frontend/src/features/rules`
+**You own:** `backend/app/rules`, `backend/tests/rules`, `backend/evals/rules`, `frontend/src/features/rules`
 
-**Interface to keep:** `async refine_rule(text: str, llm: LLMClient) -> RuleGuide`
+**Interface to keep:** `async refine_rules(rules: list[str], llm: LLMClient) -> list[RuleGuide]`, one per rule and in the same order
 
-## Already working
+## How it works
 
-The API can create, refine, approve, enable and delete rules. The UI has a basic editor. Refining an approved rule removes its approval, and only approved, enabled rules are used in a check.
+1. The user types one or more rules, one per line. They are saved first, so a failed LLM call loses nothing.
+2. One call sends every rule that has no suggestion yet to `RULES_MODEL`. It sees only the rules, never a document.
+3. An answer without exactly one rewrite per rule is rejected, because a suggestion could end up on the wrong rule.
+4. The user accepts the suggestion, changes it, or keeps their own wording. The result is stored in `RuleGuide.interpretation`. Only approved, enabled rules are used in a check.
+5. If the call fails, the user can ask again or approve their own wording without a suggestion.
 
-## Build
+The other lists in `RuleGuide` (`counts`, `does_not_count`, `tricky_examples`) stay empty. The first plan filled them; see `docs/decisions.md` for why that changed.
 
-1. **Refinement prompt.** Call `llm.complete_json("smart", ...)` with `RuleGuide` as the schema. The guide should:
-   - state the interpretation in one or two sentences, including any assumption made about a vague rule
-   - choose the scope: `passage` if one passage can break the rule, `document` if the whole document is needed, such as "must include a revision history"
-   - list what counts and what does not, with near misses such as dates, section numbers and part numbers
-   - give tricky examples of both kinds, including violations without digits ("fifty kilometres", "twice the previous range", "can spot a truck from across the valley")
-2. **Editing.** Let the user add, edit and remove tricky examples as well. Everything the user changed must be what gets approved.
-3. **Failures.** An `LLMError` already reaches the UI as a message and the rule stays saved. Make sure the user can retry.
+## Changing the prompt or the model
 
-The approved guide is the text both judging prompts will contain, so keep it short and specific.
-
-## Done when
-
-- These rules produce sensible guides with a real key: "No numeric performance figures", "Must include a revision history", "Do not name suppliers", and one deliberately vague rule.
-- An edited guide is stored exactly as the user approved it.
-- The checks in `CLAUDE.md` pass.
+Run the evaluation again and compare. See "Evaluation" in `README.md`.

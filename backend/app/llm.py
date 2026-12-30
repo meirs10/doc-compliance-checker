@@ -17,7 +17,7 @@ from app.config import Settings
 
 log = logging.getLogger(__name__)
 
-ModelRole = Literal["smart", "small", "vision"]
+ModelRole = Literal["smart", "small", "vision", "rules"]
 Effort = Literal["low", "medium", "high", "xhigh", "max"]
 
 RETRYABLE_CODES = {408, 429, 502, 503}
@@ -66,6 +66,7 @@ class LLMClient:
             "smart": settings.smart_model,
             "small": settings.small_model,
             "vision": settings.vision_model,
+            "rules": settings.rules_model,
         }
         self._data_collection = settings.openrouter_data_collection
         self._slots = asyncio.Semaphore(settings.llm_max_concurrency)

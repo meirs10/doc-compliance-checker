@@ -20,7 +20,6 @@ RULE = Rule(
     text="No performance figures",
     guide=RuleGuide(
         interpretation="No numbers that show performance",
-        scope="passage",
         counts=[],
         does_not_count=[],
         tricky_examples=[TrickyExample(text="It sees 77 km", violates=True, why="x")],

@@ -28,10 +28,6 @@ class Contract(BaseModel):
 
 # --- Rules -------------------------------------------------------------------
 
-RuleScope = Literal["passage", "document"]
-"""passage: one passage can break the rule ("no performance figures").
-document: only the whole document can ("must include a revision history")."""
-
 
 class TrickyExample(Contract):
     text: str
@@ -40,11 +36,10 @@ class TrickyExample(Contract):
 
 
 class RuleGuide(Contract):
-    """How to apply a rule. Drafted by the smart LLM, approved by the user, and
-    then given to both the small and the smart LLM."""
+    """The rule as the user approved it, given to both the small and the smart LLM."""
 
     interpretation: str
-    scope: RuleScope
+    """The final wording: the suggested rewrite, the user's edit of it, or their own words."""
     counts: list[str]
     does_not_count: list[str]
     tricky_examples: list[TrickyExample]

@@ -22,8 +22,13 @@
      - Accept a finding in an unflagged block of a passage, and merge findings on the same block.
      - Always make the call, even with no candidates, and include all headings. Otherwise content the small LLM overlooked is reported as missing.
 4. **Verdicts.** The smart LLM returns block ID, quote, explanation and a confidence from 0 to 100. From `PROBLEM_FROM` it becomes `confirmed`, from `POTENTIAL_FROM` `needs_review`, and below that `dismissed`.
-5. **Validate quotes.** Normalize spaces, quotation marks and dashes, then look for the quote in its block. If it is not there, set the finding to `needs_review` and say so. Never drop it: our own check must not hide a real violation.
-6. **Images.** Not built yet; waits for session 2. For a finding in an `image` block, send the original picture from `images_dir` along with its text, because code cannot confirm what a picture shows.
+5. **Validate quotes.** Normalize spaces, quotation marks and dashes, then look for the quote in its block. If it is not there, search the other blocks:
+   - Found in exactly one: correct the block ID and keep the verdict.
+   - Found in several or none: a confirmed finding becomes `needs_review` and says so. Never drop it: our own check must not hide a real violation.
+   - `missing` findings have no quote, so they skip this step.
+6. **Images.** The `image` block's text holds the OCR lines, the vision model's transcription and description, and where they disagree. Every reader that found the quote is saved in `quote_sources`. Spaces are ignored here, because OCR often drops them. A quote found only in the description needs review.
+   - Not built: sending the original picture to the smart LLM. It would add cost to each rule and was not part of the evaluation.
+   - `runner.py` stops every rule from passing when a picture is `not_checked`.
 
 ## Failures
 
@@ -37,11 +42,7 @@ Special handling for documents that produce very many candidates. The evaluation
 
 ## Report
 
-Extend `features/report` as needed, for example filtering by outcome and showing dismissed findings collapsed.
-
-## Until session 2 is merged
-
-`extract_document` returns a small sample document. Build your own `ParsedDocument` objects in tests, including one above the size limit. To try the chunked path in the app, set `DIRECT_PATH_MAX_TOKENS=1`.
+Findings that need attention come first, and lists longer than five start folded. Dismissed findings are folded under "Looked at and allowed".
 
 ## Done when
 

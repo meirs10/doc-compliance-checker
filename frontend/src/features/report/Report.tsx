@@ -20,6 +20,8 @@ const SOURCE_TEXT: Record<Finding["quote_sources"][number], string> = {
   vision_transcription: "the vision model",
   vision_description: "the vision model's description",
 };
+/** Longer lists start folded, so that one rule does not hide the others. */
+const FOLD_ABOVE = 5;
 const OUTCOMES = Object.keys(OUTCOME_TEXT) as RuleResult["outcome"][];
 
 /** One result per rule, next to the document with every finding highlighted. */
@@ -109,6 +111,7 @@ export function Report({ run }: { run: CheckRun }) {
       <div className="report">
         <ul className="cards">
           {results.map((result) => {
+            const open = result.findings.filter((f) => f.status !== "dismissed");
             const dismissed = result.findings.filter((f) => f.status === "dismissed");
             return (
               <li key={result.rule_id}>
@@ -119,7 +122,12 @@ export function Report({ run }: { run: CheckRun }) {
                 {result.not_checked_reason && (
                   <p className="muted">Not fully checked: {result.not_checked_reason}</p>
                 )}
-                {result.findings.filter((f) => f.status !== "dismissed").map(showFinding)}
+                {open.length > 0 && (
+                  <details open={open.length <= FOLD_ABOVE}>
+                    <summary>To review ({open.length})</summary>
+                    {open.map(showFinding)}
+                  </details>
+                )}
                 {dismissed.length > 0 && (
                   <details>
                     <summary>Looked at and allowed ({dismissed.length})</summary>

@@ -22,7 +22,7 @@ Run on 30 December 2026. All six setups cost $0.86 together, and no chunk failed
 
 The four documents of `evals/dataset` that are above the 15,000-token limit of the direct path, with 5 rules each. They hold 93 places where a rule is broken. A place is one block and one rule, so several labels on one block count once. Two more violations are missing content, which has no block to flag, so they are not scored.
 
-- `documents/*.json` are frozen copies, made by `prepare.py` with the app's DOCX reader. It needs `app/documents`, `evals/dataset` and `evals/pictures`, which are on the `documents` branch.
+- `documents/*.json` are frozen copies, made by `prepare.py` with the app's DOCX reader. It needs `app/documents`, `evals/dataset` and `evals/pictures`.
 - Pictures have the text they get in the app: the saved answers of Gemini 3.8 Flash and OCR from `evals/pictures`, joined by the app's own code. Every setup reads the same words.
 
 ## Scoring

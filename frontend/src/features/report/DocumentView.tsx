@@ -19,7 +19,7 @@ export function DocumentView({ runId, document, findings, focus }: Props) {
     if (!focus) return;
     container.current
       ?.querySelector(`[data-block="${CSS.escape(focus.blockId)}"]`)
-      ?.scrollIntoView({ behavior: "smooth", block: "center" });
+      ?.scrollIntoView({ block: "center" });
   }, [focus]);
 
   const open = findings.filter((finding) => finding.status !== "dismissed");

@@ -241,7 +241,10 @@ blockquote {
   font-style: italic;
 }
 .document {
-  max-height: 75vh;
+  /* Stays beside the findings while they scroll. */
+  position: sticky;
+  top: 14px;
+  max-height: calc(100vh - 28px);
   margin-top: 14px;
   padding: 12px;
   overflow: auto;
@@ -252,9 +255,6 @@ blockquote {
   padding: 4px 8px;
   border-radius: 4px;
   overflow-wrap: anywhere;
-  /* Skips layout of off-screen blocks, which keeps huge documents usable. */
-  content-visibility: auto;
-  contain-intrinsic-size: auto 32px;
 }
 .block.heading {
   font-weight: 600;
@@ -282,5 +282,9 @@ mark {
   main,
   .report {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .document {
+    position: static;
+    max-height: 75vh;
   }
 }

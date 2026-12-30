@@ -15,7 +15,7 @@ Seven real, public military documents with problems planted in them, five rules 
 | `trainee-welfare` | Policy on the welfare of recruits | 1.8 MB | 43,329 | 8 | 13 (9) | 5 | 15 | 1 |
 | **Total** | | | | | **163 (66)** | **24** | **69** | **14** |
 
-Tokens are the app's estimate before pictures are read; the text found in pictures adds to them. The first two documents stay under 10,000, so they take the direct path. The other five are read in chunks.
+Tokens are the app's estimate before pictures are read; the text found in pictures adds to them. The first three documents stay under the app's limit of 15,000, so they take the direct path. The other four are read in chunks.
 
 ## Label files
 

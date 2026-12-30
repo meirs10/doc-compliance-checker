@@ -4,7 +4,7 @@
 |---|---|---|
 | Read the whole document, no RAG | Retrieval returns the best matches and can silently skip a violation. "No violations found" is only meaningful if everything was read. | RAG pipeline. Set aside for now; it could later fetch related passages for the final verdict. |
 | Size decides the path | A strong model reading a short text in one go is simple and accurate. Accuracy drops as inputs grow, so large documents are read in small chunks. | One path for every size. |
-| Direct path limit of 15,000 tokens | Asked for every violation in a long text, a model may list some and stop. A low limit keeps the direct path to short documents. This is a starting guess. | 40,000 tokens; or going section by section on the direct path too. |
+| Direct path limit of 15,000 tokens | Asked for every violation in a long text, a model may list some and stop. A low limit keeps the direct path to short documents. The exact number was picked by judgement, because there was no time to evaluate it; see [future-work.md](future-work.md). | 40,000 tokens; or going section by section on the direct path too. |
 | Small LLM flags, smart LLM decides | The first pass aims to miss nothing (recall). The second removes false alarms (precision). | The smart LLM for everything. |
 | One rule per judging call | Results are easy to trace, retry and explain. | All rules in one prompt. |
 | An LLM rewrites the user's rules, and the user has the last word | People type rules as notes or requests. A clearly written rule is simpler for the judging LLMs. The user can accept, change or decline each suggestion, so the meaning stays theirs. | Sending the raw rule text. |

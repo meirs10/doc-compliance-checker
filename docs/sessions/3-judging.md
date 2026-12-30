@@ -17,8 +17,12 @@
    - Look up the original blocks by ID and send them, with the surrounding text, to the smart LLM.
    - `passage` rules: judge the candidates. `document` rules: collect the evidence from all chunks, then judge it together in one call.
 4. **Verdicts.** The smart LLM returns block ID, quote, explanation and whether it is sure. Sure becomes `confirmed`, unsure becomes `needs_review`, and a rejected candidate becomes `dismissed`.
-5. **Validate quotes.** Normalize spaces, quotation marks and dashes, then look for the quote in its block. If it is not there, set the finding to `needs_review` and say so. Never drop it: our own check must not hide a real violation.
-6. **Images.** For a finding in an `image` block, send the original picture from `images_dir` along with its text, because code cannot confirm what a picture shows.
+5. **Validate quotes.** Normalize spaces (OCR often drops them), quotation marks and dashes, then look for the quote in its block. If it is not there, set the finding to `needs_review` and say so. Never drop it: our own check must not hide a real violation.
+6. **Images.** `ParsedDocument.images` holds each picture's `reading`: the OCR lines, the vision model's transcription and description, and where they disagree. The `image` block's text contains all of it for the judge.
+   - Look for a quote in each of the three and save every match in `quote_sources`. A match in the description alone needs review; the contract rejects it as `confirmed`.
+   - Send the original picture from `images_dir` along with its text when there is a finding in its block, when the readers disagree, or when it was only partly checked. A picture with status `not_checked` cannot be sent.
+   - `runner.py` already stops every rule from passing when a picture is `not_checked`.
+   - An `image` block's text has several lines. The report needs `white-space: pre-wrap` to show them.
 
 ## Failures
 

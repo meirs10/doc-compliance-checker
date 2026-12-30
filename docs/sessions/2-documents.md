@@ -13,15 +13,15 @@
 3. **Other text.** Headers, footers, footnotes, text boxes and comments.
 4. **Completeness check.** Compare all the text in the raw XML with the text in the blocks. Add a warning for anything missing.
 5. **Word charts.** They usually keep their values in the file (`word/charts/*.xml`). Read them with code, not with the vision model.
-6. **Images.** Save each picture in `images_dir`, then call `llm.complete_json("vision", ...)` once per picture for its visible text, numbers, labels and a short description. The result becomes an `image` block with `image_id` set. Read identical pictures once.
+6. **Images.** Save each picture in `images_dir`, then read it with OCR and with the vision model, in parallel and without showing either the other's result. Compare them in code. Both results are kept in `ImageAsset.reading`, and each place the picture appears gets an `image` block with `image_id` set. Read identical pictures once.
 
 ## Cannot be read
 
 Claude accepts JPEG, PNG, GIF and WebP. Other formats such as EMF and WMF, embedded objects, and pictures whose vision call failed each become an `ExtractionWarning` that says where they are. One unreadable picture must not fail the document.
 
-## Ask the user
+## Decided
 
-Text deleted with tracked changes is still inside the file and can leak information. Should it be checked, reported as a warning, or ignored?
+Text deleted with tracked changes is still inside the file and can leak information. It is reported as a warning and not judged.
 
 ## Also
 

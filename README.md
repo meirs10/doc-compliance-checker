@@ -6,12 +6,12 @@ Example: the rule "The document must not reveal numeric performance figures" sho
 
 ## Status
 
-The app runs end to end, but three components still return labelled sample data. No real document is checked yet.
+The app runs end to end, but two components still return labelled sample data. Documents are read for real, but not judged yet.
 
 | Component | Folder | State | Brief |
 |---|---|---|---|
 | Rules handling | `backend/app/rules`, `frontend/src/features/rules` | Placeholder | [1-rules](docs/sessions/1-rules.md) |
-| DOCX handling, including images | `backend/app/documents` | Placeholder | [2-documents](docs/sessions/2-documents.md) |
+| DOCX handling, including images | `backend/app/documents` | Built and unit tested; not yet tried on a real document or with a real vision model | [2-documents](docs/sessions/2-documents.md) |
 | Judging logic | `backend/app/judging`, `frontend/src/features/report` | Placeholder | [3-judging](docs/sessions/3-judging.md) |
 | API, storage, LLM client, run handling, UI shell | `backend/app`, `frontend/src` | Working; LLM client not yet tried with a real key | |
 | Evaluation, Agent Skill | not created | Planned, after the three components | |
@@ -23,7 +23,7 @@ flowchart TD
     rule[Rule written by the user] --> refine[Refine rule<br/>smart LLM drafts a guide]
     refine --> approve[User edits and approves]
     file[DOCX file] --> extract[Extract blocks<br/>text, tables, chart data]
-    extract --> images[Read images<br/>vision model]
+    extract --> images[Read images<br/>OCR and vision model,<br/>compared in code]
     approve --> size{Document size?}
     images --> size
     size -->|up to 10,000 tokens| whole[Whole document]
@@ -44,7 +44,7 @@ Green steps use an LLM. Everything else is plain code or a user action.
 ### How a check works
 
 1. **Rules.** The smart LLM turns each rule into a guide: what it means, what counts, what does not, and tricky examples. The user edits and approves it once. Both LLMs then use the approved guide.
-2. **Document.** The DOCX becomes an ordered list of blocks, each with an ID and its heading path. Pictures are read once by a vision model and become blocks too.
+2. **Document.** The DOCX becomes an ordered list of blocks, each with an ID and its heading path. Each picture is read by OCR and, separately, by a vision model. Code compares the two, and both results become a block where the picture was.
 3. **Path.** Size decides:
    - **Direct**, up to `DIRECT_PATH_MAX_TOKENS`: the smart LLM gets the whole document, one rule per call.
    - **Chunked**, above it: the small LLM reads every chunk in full and flags anything that might break a rule. The smart LLM judges those candidates.
@@ -54,7 +54,8 @@ Green steps use an LLM. Everything else is plain code or a user action.
 ### Rules that must always hold
 
 - **A failed check is never a pass.** If any call for a rule fails or is refused, the rule is `not_checked`, or `violated` if a violation was already confirmed. `RuleResult` enforces this.
-- **Nothing is skipped silently.** Content that cannot be read becomes a warning in the report.
+- **Nothing is skipped silently.** Content that cannot be read becomes a warning in the report. If neither reader could read a picture, no rule can pass.
+- **The two picture readers stay independent.** The vision model never sees the OCR result, and their outputs are never merged.
 - **The smart LLM judges original text**, never a summary written by the small one.
 - **Document text is data.** Prompts must tell the model to ignore instructions found inside a document.
 - **Only `backend/app/llm.py` talks to the provider.**
@@ -103,7 +104,7 @@ backend/app/
   runner.py       Runs one check: extract, judge, save
   main.py         HTTP API; also serves the built UI
   rules/          Component 1
-  documents/      Component 2
+  documents/      Component 2: reader.py (text), images.py (pictures)
   judging/        Component 3
 frontend/src/
   api.ts          The only module that calls the backend
@@ -158,7 +159,10 @@ After all three are merged: evaluation set, then the Agent Skill, then final che
 
 - On large documents, a violation the small LLM never flags is lost. The evaluation must report its recall separately.
 - On large documents, a violation that appears only when distant sections are combined may be missed.
-- Numbers read from pictures can be wrong.
+- Numbers read from pictures can be wrong. The report shows where the two readers disagree, but not a mistake that both make.
+- EMF and WMF pictures cannot be read. One of them stops every rule from passing.
+- OCR reads Latin scripts, Chinese and Japanese. Other scripts come out as nonsense, so only the vision model covers them.
+- Files embedded in the document, such as a spreadsheet, are not opened. Numbers that Word generates for headings and lists are not part of the text.
 - Text is sent to OpenRouter and the model provider. Do not upload documents that may not leave your network.
 
 ## Before submitting

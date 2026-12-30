@@ -15,4 +15,13 @@
 | OpenRouter as the provider | One key gives access to several model vendors, so a model can be swapped in `.env`, for example if one refuses military text. | Calling one vendor directly. |
 | One `contracts.py` for all components | Components can be built separately and still fit together. Frontend types are generated from it. | Separate types per component. |
 | SQLite with JSON records | No server to install, and the records are the same objects the code uses. | PostgreSQL; plain files. |
+| Two independent readers for each picture, compared in code | The judge sees only text, so a misread number would go unnoticed. Two different kinds of reader rarely make the same mistake, and comparing them is exact and free. | One vision model; or a model that merges both results, which would hide the disagreement. |
+| RapidOCR as the first reader | Installs with pip, includes its models and runs offline. Its defaults are changed: it would shrink large pictures and drop uncertain lines. | Tesseract needs a separate install. Cloud OCR sends documents to one more company. |
+| The vision model gets each rule and its meaning, not the examples | The examples contain values such as "50 km", which it might then see in a blurry picture. The rules may only add detail to the description. | The full guide; or no rules at all. |
+| Large pictures go to the vision model as an overview plus full-size tiles | The model shrinks anything above 2,576 pixels, which can make small text unreadable. | Sending the picture as it is. |
+| Only the vision model is retried | OCR gives the same result for the same picture. A model's refusal, cut-off or malformed answer may not repeat. | Retrying both. |
+| A picture nobody could read stops every rule from passing | It could contain a violation, and a failed check is never a pass. If one reader worked, the picture is "partly checked" and does not block. | Only a warning. |
+| A quote found only in a picture's description needs review | The description is the model's wording, not text from the document. | Treating all matches the same. |
+| Text deleted with tracked changes gives a warning and is not judged | It can still be read by anyone who opens the file, but it is not part of the current text. | Judging it; ignoring it. |
+| The first table row is taken as the header | A bare "50" is useless without "Range (km)", while a wrong guess only repeats some text. The exception is a two-column table that starts with a value, such as "Range, 50 km". | Trusting Word's header setting, which is rarely set. |
 | Polling once a second for progress | Simple to build and explain. | Server-sent events. |

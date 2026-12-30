@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 from docx.opc.exceptions import PackageNotFoundError
+from parts import split_into_parts
 from PIL import Image, ImageOps
 
 from app.contracts import (
@@ -29,7 +30,6 @@ from app.documents.ocr import read_text
 from app.documents.reader import DocxReader, Picture
 from app.judging.chunks import render_blocks
 from app.tokens import estimate_tokens
-from parts import split_into_parts
 
 UNREADABLE = "application/octet-stream"
 """Media type of a picture that could not be opened, such as some EMF drawings."""

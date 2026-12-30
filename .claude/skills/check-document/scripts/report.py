@@ -12,6 +12,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from parts import split_into_parts
 from pydantic import BaseModel, ConfigDict, Field, ValidationError, model_validator
 
 from app.contracts import (
@@ -23,7 +24,6 @@ from app.contracts import (
     ParsedDocument,
     RuleResult,
 )
-from parts import split_into_parts
 
 PROBLEM_FROM = 75
 POTENTIAL_FROM = 10

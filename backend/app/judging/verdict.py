@@ -10,7 +10,16 @@ from dataclasses import dataclass, field, replace
 
 from pydantic import BaseModel, model_validator
 
-from app.contracts import Block, Finding, FindingStatus, ParsedDocument, Rule, RuleResult
+from app.contracts import (
+    Block,
+    Finding,
+    FindingStatus,
+    ImageReading,
+    ParsedDocument,
+    QuoteSource,
+    Rule,
+    RuleResult,
+)
 from app.judging.chunks import render_blocks
 from app.judging.triage import RuleCandidates, describe_rule
 from app.llm import Effort, LLMBadOutput, LLMClient, LLMError, TextPart
@@ -263,29 +272,61 @@ def to_result(
     rule: Rule, verdict: Verdict, document: ParsedDocument, potential_from: int = POTENTIAL_FROM
 ) -> RuleResult:
     """Apply the thresholds. The surest findings come first."""
-    texts = {block.id: block.text for block in document.blocks}
     surest_first = sorted(verdict.problems, key=lambda problem: -problem.confidence)
-    findings = [_to_finding(rule, problem, texts, potential_from) for problem in surest_first]
+    findings = [_to_finding(rule, problem, document, potential_from) for problem in surest_first]
     return RuleResult.from_findings(rule.id, findings, verdict.failure)
 
 
 def _to_finding(
-    rule: Rule, problem: Problem, texts: dict[str, str], potential_from: int
+    rule: Rule, problem: Problem, document: ParsedDocument, potential_from: int
 ) -> Finding:
+    block_id, sources, doubt = problem.block_id, [], None
+    if block_id:
+        block = _find_block(block_id, problem.quote, document.blocks)
+        if block is None:
+            doubt = "This quote was not found word for word in the document."
+        else:
+            block_id = block.id
+            reading = next((i.reading for i in document.images if i.id == block.image_id), None)
+            if reading:
+                sources = _quote_sources(problem.quote, reading)
+                if not {"ocr", "vision_transcription"} & set(sources):
+                    doubt = "These words describe a picture. They were not read in it."
+
     status = _status(problem.confidence, potential_from)
-    explanation = problem.explanation
-    if problem.block_id and not contains_quote(texts.get(problem.block_id, ""), problem.quote):
+    if doubt and status == "confirmed":
         # Our own check must not hide a real violation, so it is never dropped.
-        status = "needs_review" if status == "confirmed" else status
-        explanation += " (This quote was not found word for word in the document.)"
+        status = "needs_review"
     return Finding(
         rule_id=rule.id,
-        kind="quote" if problem.block_id else "missing",
+        kind="quote" if block_id else "missing",
         status=status,
-        explanation=explanation,
-        block_id=problem.block_id,
+        explanation=f"{problem.explanation} ({doubt})" if doubt else problem.explanation,
+        block_id=block_id,
         quote=problem.quote,
+        quote_sources=sources,
     )
+
+
+def _find_block(block_id: str, quote: str, blocks: list[Block]) -> Block | None:
+    """The block that holds the quote: the one the model named or, if the quote is
+    not there, the only other one that has it. With several, the place is unclear."""
+    holders = [b for b in blocks if contains_quote(b.text, quote, ignore_spaces=bool(b.image_id))]
+    named = [block for block in holders if block.id == block_id]
+    if named or len(holders) == 1:
+        return (named or holders)[0]
+    return None
+
+
+def _quote_sources(quote: str, reading: ImageReading) -> list[QuoteSource]:
+    """Which readers of a picture found the quote."""
+    texts: dict[QuoteSource, str] = {}
+    if reading.ocr:
+        texts["ocr"] = "\n".join(line.text for line in reading.ocr)
+    if reading.vision:
+        texts["vision_transcription"] = reading.vision.transcription
+        texts["vision_description"] = reading.vision.description
+    return [name for name, text in texts.items() if contains_quote(text, quote, ignore_spaces=True)]
 
 
 def _status(confidence: int, potential_from: int) -> FindingStatus:
@@ -294,8 +335,12 @@ def _status(confidence: int, potential_from: int) -> FindingStatus:
     return "needs_review" if confidence >= potential_from else "dismissed"
 
 
-def contains_quote(text: str, quote: str) -> bool:
-    return _normalize(quote) in _normalize(text)
+def contains_quote(text: str, quote: str, *, ignore_spaces: bool = False) -> bool:
+    """`ignore_spaces` is for pictures, because OCR often drops spaces."""
+    text, quote = _normalize(text), _normalize(quote)
+    if ignore_spaces:
+        text, quote = text.replace(" ", ""), quote.replace(" ", "")
+    return quote in text
 
 
 _SAME_CHARACTER = str.maketrans(

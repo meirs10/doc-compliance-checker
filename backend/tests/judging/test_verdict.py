@@ -4,7 +4,18 @@ from collections.abc import Callable
 import pytest
 from pydantic import ValidationError
 
-from app.contracts import Block, ParsedDocument, Rule, RuleGuide, RuleResult
+from app.contracts import (
+    Block,
+    ImageAsset,
+    ImageReading,
+    OcrLine,
+    ParsedDocument,
+    Rule,
+    RuleGuide,
+    RuleResult,
+    VisionReading,
+)
+from app.documents.images import reading_text
 from app.judging import judge_document
 from app.judging.triage import Flagged, Passage, RuleCandidates
 from app.judging.verdict import (
@@ -135,6 +146,52 @@ def test_a_quote_that_does_not_match_needs_review_and_is_kept(block_id):
 
     assert result.findings[0].status == "needs_review"
     assert "not found" in result.findings[0].explanation
+
+
+@pytest.mark.parametrize(
+    ("holders", "block_id", "status"),
+    [(["b2"], "b2", "confirmed"), (["b2", "b3"], "b0", "needs_review")],
+)
+def test_a_quote_cited_to_the_wrong_block_moves_only_if_the_place_is_clear(
+    holders, block_id, status
+):
+    document = make_document()
+    for block in document.blocks:
+        block.text = "It weighs 82 kg." if block.id in holders else "Other text."
+
+    [finding] = result_of(Verdict([problem("b0", 95, quote="82 kg")]), document).findings
+
+    assert (finding.block_id, finding.status) == (block_id, status)
+
+
+@pytest.mark.parametrize(
+    ("quote", "sources", "status"),
+    [
+        ("MAX DEPTH 450 M", ["ocr", "vision_transcription"], "confirmed"),
+        ("SERIAL 0118", ["vision_transcription"], "confirmed"),
+        ("a sonar plate", ["vision_description"], "needs_review"),
+        ("The vision model found", [], "needs_review"),
+    ],
+)
+def test_a_quote_from_a_picture_names_its_readers(quote, sources, status):
+    reading = ImageReading(
+        ocr=[OcrLine(text="MAXDEPTH 450M", confidence=0.99, low_confidence=False)],
+        vision=VisionReading(
+            transcription="MAX DEPTH 450 M\nSERIAL 0118",
+            description="The type plate of a sonar plate",
+            unreadable=[],
+        ),
+    )
+    document = make_document(1)
+    document.images = [
+        ImageAsset(id="i", filename="i.png", media_type="image/png", reading=reading)
+    ]
+    text = reading_text(reading) + "\nThe vision model found"
+    document.blocks[0] = Block(id="b0", kind="image", text=text, image_id="i")
+
+    [finding] = result_of(Verdict([problem("b0", 95, quote=quote)]), document).findings
+
+    assert (finding.quote_sources, finding.status) == (sources, status)
 
 
 def test_a_missing_item_has_no_quote_to_check():

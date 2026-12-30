@@ -14,11 +14,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path.cwd()))
 
+from app.contracts import ImageReading  # noqa: E402
 from app.documents.compare import find_disagreements  # noqa: E402
 from app.documents.images import reading_text  # noqa: E402
 from app.documents.reader import DocxReader  # noqa: E402
-
-from app.contracts import ImageReading  # noqa: E402
 from app.tokens import estimate_tokens  # noqa: E402
 
 DATASET = Path("evals/dataset")

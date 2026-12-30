@@ -1,5 +1,12 @@
 import { useEffect, useState } from "react";
-import { api, errorMessage, type CheckRun, type ParsedDocument, type RuleResult } from "../../api";
+import {
+  api,
+  errorMessage,
+  type CheckRun,
+  type Finding,
+  type ParsedDocument,
+  type RuleResult,
+} from "../../api";
 import { DocumentView, type Focus } from "./DocumentView";
 
 const OUTCOME_TEXT: Record<RuleResult["outcome"], string> = {
@@ -7,6 +14,11 @@ const OUTCOME_TEXT: Record<RuleResult["outcome"], string> = {
   needs_review: "Needs review",
   not_checked: "Not checked",
   passed: "Passed",
+};
+const SOURCE_TEXT: Record<Finding["quote_sources"][number], string> = {
+  ocr: "OCR",
+  vision_transcription: "the vision model",
+  vision_description: "the vision model's description",
 };
 const OUTCOMES = Object.keys(OUTCOME_TEXT) as RuleResult["outcome"][];
 
@@ -46,6 +58,27 @@ export function Report({ run }: { run: CheckRun }) {
   const findings = results.flatMap((result) => result.findings);
   const ruleText = new Map(run.rules.map((rule) => [rule.id, rule.text]));
 
+  function showFinding(finding: Finding) {
+    return (
+      <div key={finding.id} className={`finding ${finding.status}`}>
+        {finding.status === "confirmed" && <span className="tag violated">Problem</span>}
+        {finding.status === "needs_review" && (
+          <span className="tag needs_review">Potential problem</span>
+        )}
+        {finding.quote && <blockquote>{finding.quote}</blockquote>}
+        <p>{finding.explanation}</p>
+        {finding.quote_sources.length > 0 && (
+          <p className="muted">
+            From a picture, read by {finding.quote_sources.map((s) => SOURCE_TEXT[s]).join(" and ")}
+          </p>
+        )}
+        {finding.block_id && (
+          <button onClick={() => setFocus({ blockId: finding.block_id! })}>Show in document</button>
+        )}
+      </div>
+    );
+  }
+
   return (
     <section>
       <h2>{run.filename}</h2>
@@ -75,28 +108,27 @@ export function Report({ run }: { run: CheckRun }) {
       )}
       <div className="report">
         <ul className="cards">
-          {results.map((result) => (
-            <li key={result.rule_id}>
-              <div className="row">
-                <strong>{ruleText.get(result.rule_id)}</strong>
-                <span className={`tag ${result.outcome}`}>{OUTCOME_TEXT[result.outcome]}</span>
-              </div>
-              {result.not_checked_reason && (
-                <p className="muted">Not fully checked: {result.not_checked_reason}</p>
-              )}
-              {result.findings.map((finding) => (
-                <div key={finding.id} className={`finding ${finding.status}`}>
-                  {finding.quote && <blockquote>{finding.quote}</blockquote>}
-                  <p>{finding.explanation}</p>
-                  {finding.block_id && (
-                    <button onClick={() => setFocus({ blockId: finding.block_id! })}>
-                      Show in document
-                    </button>
-                  )}
+          {results.map((result) => {
+            const dismissed = result.findings.filter((f) => f.status === "dismissed");
+            return (
+              <li key={result.rule_id}>
+                <div className="row">
+                  <strong>{ruleText.get(result.rule_id)}</strong>
+                  <span className={`tag ${result.outcome}`}>{OUTCOME_TEXT[result.outcome]}</span>
                 </div>
-              ))}
-            </li>
-          ))}
+                {result.not_checked_reason && (
+                  <p className="muted">Not fully checked: {result.not_checked_reason}</p>
+                )}
+                {result.findings.filter((f) => f.status !== "dismissed").map(showFinding)}
+                {dismissed.length > 0 && (
+                  <details>
+                    <summary>Looked at and allowed ({dismissed.length})</summary>
+                    {dismissed.map(showFinding)}
+                  </details>
+                )}
+              </li>
+            );
+          })}
         </ul>
         {document && (
           <DocumentView

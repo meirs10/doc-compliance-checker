@@ -228,6 +228,10 @@ progress {
   background: transparent;
   color: inherit;
 }
+.finding + .finding,
+details > .finding {
+  margin-top: 8px;
+}
 .finding.dismissed {
   opacity: 0.6;
 }
@@ -254,6 +258,9 @@ blockquote {
 }
 .block.heading {
   font-weight: 600;
+}
+.block.image {
+  white-space: pre-wrap;
 }
 .block.flagged {
   outline: 1px solid var(--red);

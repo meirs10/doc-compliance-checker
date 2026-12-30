@@ -25,6 +25,9 @@ def _engine() -> RapidOCR:
             # The defaults would drop lines below 0.5 and shrink pictures above 2,000 pixels.
             "Global.text_score": 0.0,
             "Global.max_side_len": 100_000,
+            # By default OCR takes every core. That is slower, and it holds up the
+            # rest of the app, including new connections to the vision model.
+            "EngineConfig.onnxruntime.intra_op_num_threads": 4,
         }
     )
 

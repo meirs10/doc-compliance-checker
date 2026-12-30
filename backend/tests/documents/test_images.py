@@ -1,5 +1,7 @@
 import asyncio
 import io
+import sys
+from pathlib import Path
 
 import pytest
 from PIL import Image
@@ -8,8 +10,8 @@ from app.contracts import OcrLine, Rule, RuleGuide, TrickyExample, VisionReading
 from app.documents import extract_document, images
 from app.documents.images import read_picture, reading_text
 from app.documents.ocr import read_text
-from app.documents.reader import Picture
-from app.documents.vision import MAX_PATCHES, PATCH, picture_parts
+from app.documents.reader import DocxReader, Picture
+from app.documents.vision import TILE_SIDE, picture_parts
 from app.llm import ImagePart, LLMError, LLMRefused, LLMTruncated, TextPart
 from tests.documents.conftest import encoded, picture
 
@@ -146,6 +148,21 @@ def test_bmp_is_converted_so_that_it_can_be_read_and_shown(tmp_path, ocr):
     assert Image.open(tmp_path / image.filename).format == "PNG"
 
 
+def test_emf_drawing_is_read_on_windows_and_reported_elsewhere(tmp_path, ocr, monkeypatch):
+    reader = DocxReader(Path(__file__).parents[2] / "evals/dataset/systems-engineering-plan.docx")
+    reader.read()
+    drawing = reader.pictures["img14"].data
+    if sys.platform == "win32":
+        image = read(tmp_path, FakeLLM(ANSWER), drawing)
+        assert (image.reading.status, image.media_type) == ("checked", "image/png")
+        assert Image.open(tmp_path / image.filename).width == 1953
+
+    monkeypatch.setattr(images.sys, "platform", "linux")
+    reading = read(tmp_path, FakeLLM(ANSWER), drawing).reading
+    assert reading.status == "not_checked"
+    assert "only be read on Windows" in reading.problems[0]
+
+
 def test_only_the_first_page_being_read_is_not_hidden(tmp_path, ocr):
     buffer = io.BytesIO()
     picture("A").save(buffer, "TIFF", save_all=True, append_images=[picture("B")])
@@ -162,16 +179,16 @@ def test_text_on_a_transparent_background_stays_visible(ink):
 
 
 def test_small_picture_is_sent_unchanged():
-    image = picture("A", size=(1900, 1900))
+    image = picture("A", size=(1500, 1500))
     (part,) = picture_parts(image)
     assert Image.open(io.BytesIO(part.data)).size == image.size
 
 
-@pytest.mark.parametrize("size", [(5000, 3500), (300, 6000), (2500, 2500)])
-def test_large_picture_is_covered_by_tiles_the_model_will_not_shrink(size):
+@pytest.mark.parametrize("size", [(5000, 3500), (300, 6000), (1600, 900)])
+def test_large_picture_is_covered_by_tiles(size):
     parts = [p for p in picture_parts(picture("A", size=size)) if isinstance(p, ImagePart)]
     sizes = [Image.open(io.BytesIO(part.data)).size for part in parts]
-    assert all(-(-w // PATCH) * -(-h // PATCH) <= MAX_PATCHES for w, h in sizes)
+    assert max(map(max, sizes)) <= TILE_SIDE
     tiles = sizes[1:]  # The first one is the reduced overview.
     assert sum(w * h for w, h in tiles) >= size[0] * size[1]
 

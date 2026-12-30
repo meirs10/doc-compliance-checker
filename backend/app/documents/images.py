@@ -3,6 +3,7 @@
 import asyncio
 import io
 import logging
+import sys
 from pathlib import Path
 
 from PIL import Image, ImageOps, ImageStat
@@ -18,7 +19,10 @@ log = logging.getLogger(__name__)
 
 # Formats a browser and the vision model can open, saved as they are.
 SAVED_AS_IS = {"PNG": "png", "JPEG": "jpeg", "MPO": "jpeg", "GIF": "gif", "WEBP": "webp"}
-CONVERTED_TO_PNG = {"BMP", "TIFF"}
+CONVERTED_TO_PNG = {"BMP", "TIFF", "WMF"}
+DRAWING_DPI = 200
+"""EMF and WMF hold drawing commands. At this size a page-wide drawing is about
+1,700 pixels, enough for small text and still sent to the model in one piece."""
 
 
 class UnreadablePicture(Exception):
@@ -30,7 +34,7 @@ async def read_picture(
 ) -> ImageAsset:
     try:
         image, filename, media_type, problems = await asyncio.to_thread(
-            _open_and_save, image_id, picture, images_dir
+            open_and_save, image_id, picture, images_dir
         )
     except UnreadablePicture as exc:
         filename = f"{image_id}.bin"
@@ -68,7 +72,7 @@ def _failure(reader: str, error: BaseException) -> str:
     return f"{reader} failed: {reason}"
 
 
-def _open_and_save(
+def open_and_save(
     image_id: str, picture: Picture, images_dir: Path
 ) -> tuple[Image.Image, str, str, list[str]]:
     try:
@@ -76,6 +80,10 @@ def _open_and_save(
         kind = original.format or ""
         if kind not in SAVED_AS_IS.keys() | CONVERTED_TO_PNG:
             raise UnreadablePicture(f"{kind} pictures are not supported.")
+        if kind == "WMF":  # Pillow's name for EMF too.
+            if sys.platform != "win32":
+                raise UnreadablePicture("EMF and WMF pictures can only be read on Windows.")
+            original.load(dpi=DRAWING_DPI)
         frames = getattr(original, "n_frames", 1) if kind != "MPO" else 1
         image = _flatten(ImageOps.exif_transpose(original))
     except UnreadablePicture:

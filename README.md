@@ -11,10 +11,10 @@ The app runs end to end, but two components still return labelled sample data. D
 | Component | Folder | State | Brief |
 |---|---|---|---|
 | Rules handling | `backend/app/rules`, `frontend/src/features/rules` | Placeholder | [1-rules](docs/sessions/1-rules.md) |
-| DOCX handling, including images | `backend/app/documents` | Built and unit tested; not yet tried on a real document or with a real vision model | [2-documents](docs/sessions/2-documents.md) |
+| DOCX handling, including images | `backend/app/documents` | Built; tried in the app with a real vision model on a document with 20 pictures | [2-documents](docs/sessions/2-documents.md) |
 | Judging logic | `backend/app/judging`, `frontend/src/features/report` | Placeholder | [3-judging](docs/sessions/3-judging.md) |
-| API, storage, LLM client, run handling, UI shell | `backend/app`, `frontend/src` | Working; LLM client not yet tried with a real key | |
-| Evaluation | `backend/evals/dataset` | Dataset ready: 7 documents, 35 rules, 163 labelled violations. Not yet run with a real model | [dataset](backend/evals/dataset/README.md) |
+| API, storage, LLM client, run handling, UI shell | `backend/app`, `frontend/src` | Working; LLM client tried with a real key for pictures only | |
+| Evaluation | `backend/evals` | Picture reading is [evaluated](#evaluation-results). Judging is not yet: the dataset is ready, with 7 documents, 35 rules and 163 labelled violations | [dataset](backend/evals/dataset/README.md) |
 | Agent Skill | not created | Planned, after the three components | |
 
 ## Architecture
@@ -89,9 +89,34 @@ All settings live in `.env`; see [.env.example](.env.example).
 |---|---|---|
 | `SMART_MODEL` | `anthropic/claude-opus-5.6` | Drafts guides and gives verdicts |
 | `SMALL_MODEL` | `anthropic/claude-haiku-5.5` | Scans chunks of large documents |
-| `VISION_MODEL` | `anthropic/claude-opus-5.6` | Reads pictures |
+| `VISION_MODEL` | `google/gemini-3.8-flash` | Reads pictures |
 | `DIRECT_PATH_MAX_TOKENS` | `10000` | Size limit of the direct path. A starting guess, to be tuned by evaluation |
 | `OPENROUTER_DATA_COLLECTION` | `deny` | Uses only providers that do not collect prompts |
+
+## Evaluation results
+
+### Reading pictures
+
+Three vision models each read the 43 pictures of the [dataset](backend/evals/dataset/README.md) once, on 30 December 2026. OCR read them too.
+
+| | OCR | Haiku 5.5 | Gemini 3.8 Flash | Muse Spark 1.3 |
+|---|---|---|---|---|
+| Labelled texts copied | 30 of 30 | 30 of 30 | 30 of 30 | 30 of 30 |
+| Pictures without an answer in the first run | 0 | 7 | 0 | 0 |
+| Median seconds per picture | not measured | 17 | 22 | 30 |
+| Cost of all 43 pictures | free | $0.04 | $0.27 | $0.70 |
+
+**The app uses Gemini 3.8 Flash.** The labelled texts are too easy to separate the models, so the choice comes from comparing the main disagreements with the pictures by eye:
+
+- **Gemini** made the fewest mistakes on readable text. Its weakness is that it never says something is unreadable: in one blurry table it made up a row of tiny numbers.
+- **Haiku** misread more, but said what it was unsure of in 13 pictures. Its seven missing answers were lost connections; asked again, all seven worked, and the table uses those answers.
+- **Muse** changed readable text, such as "2 megabits" to "1 megabyte".
+
+One run each cannot show small differences, and Opus 5.6 was not tested. Details and how to repeat it: [backend/evals/pictures](backend/evals/pictures/README.md).
+
+### Judging
+
+Not run yet.
 
 ## Code map
 
@@ -161,7 +186,7 @@ After all three are merged: evaluation set, then the Agent Skill, then final che
 - On large documents, a violation the small LLM never flags is lost. The evaluation must report its recall separately.
 - On large documents, a violation that appears only when distant sections are combined may be missed.
 - Numbers read from pictures can be wrong. The report shows where the two readers disagree, but not a mistake that both make.
-- EMF and WMF pictures cannot be read. One of them stops every rule from passing.
+- EMF and WMF pictures can only be read when the app runs on Windows. Elsewhere, one of them stops every rule from passing.
 - OCR reads Latin scripts, Chinese and Japanese. Other scripts come out as nonsense, so only the vision model covers them.
 - Files embedded in the document, such as a spreadsheet, are not opened. Numbers that Word generates for headings and lists are not part of the text.
 - Text is sent to OpenRouter and the model provider. Do not upload documents that may not leave your network.

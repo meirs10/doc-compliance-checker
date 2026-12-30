@@ -55,12 +55,9 @@ This is one large picture. The details overlap, so transcribe text that appears 
 them once.
 """
 
-# Claude shrinks a picture above either limit, which can make small text unreadable.
-MAX_SIDE = 2576
-MAX_PATCHES = 4784
-PATCH = 28
-
-TILE_SIDE = 1900  # The largest round size within both limits.
+# Gemini spends about the same number of tokens on a picture of any size, so small text
+# in a large one gets lost. In a test, tiles of this size kept what one picture lost.
+TILE_SIDE = 1500
 TILE_OVERLAP = 200  # So text on a tile's edge is whole in the next one.
 MAX_BYTES = 3_500_000  # Some providers accept 5 MB after base64 encoding.
 
@@ -88,8 +85,7 @@ def _rules_text(rules: list[Rule]) -> str:
 def picture_parts(image: Image.Image) -> list[TextPart | ImagePart]:
     """The picture as it is, or a reduced overview plus full-size tiles."""
     width, height = image.size
-    patches = -(-width // PATCH) * -(-height // PATCH)
-    if max(width, height) <= MAX_SIDE and patches <= MAX_PATCHES:
+    if max(width, height) <= TILE_SIDE:
         return [_encode(image)]
 
     overview = image.copy()
